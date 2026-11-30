@@ -2,7 +2,8 @@
 title: EVO Vault Architecture
 type: concept
 tags: ["EVO","doctrine"]
-sources: ["EVO/smartdocs/raw/deprecated/doctrine-unmatched/EVO Vault Architecture.md"]
+sources:
+  - source-materials/mirrors/doctrine/EVO Vault Architecture.md
 updated: 2026-07-24
 ---
 
@@ -361,4 +362,4 @@ By treating user information as user-owned capabilities instead of model-owned k
 
 ## Related
 
-^[{rel}]
+^[source-materials/mirrors/doctrine/EVO Vault Architecture.md]
