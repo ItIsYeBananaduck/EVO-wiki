@@ -1,7 +1,7 @@
 ---
 title: MOC Intelligence Identity
 type: concept
-tags: ["EVO","EXO","ECHO","doctrine"]
+tags: ["EVO","EXO","ECHO","EVE","doctrine"]
 sources: ["EVO-foundation/docs/adr/0019-evo-exo-echo-identity-doctrine.md"]
 updated: 2026-11-30
 ---
@@ -10,14 +10,17 @@ updated: 2026-11-30
 
 ## Purpose
 
-Navigation and relationship map for the three intelligence identity classes EVO OS
-hosts: **EVO**, **EXO**, and **ECHO**. This document does not restate any of the
-three classes' own canonical doctrine — it exists to show how they relate, and to
-point to the document that actually defines each one, so that relationship is
-recorded once rather than re-derived (or silently diverged on) every time a future
-round touches more than one of them.
+Navigation and relationship map for the four intelligence identity classes EVO OS
+hosts: **EVO**, **EXO**, **ECHO**, and **EVE**. This document does not restate any
+class's own canonical doctrine — it exists to show how they relate, and to point to
+the document that actually defines each one, so that relationship is recorded once
+rather than re-derived (or silently diverged on) every time a future round touches
+more than one of them. **EVE is not a new class invented this round** — it is a
+pre-existing, established intelligence class (`ADR-002 - Authority Separation
+Doctrine (Alice vs EVE).md`, Status: Accepted), recovered and added to this map,
+the same disposition ECHO received in a prior round.
 
-## The three classes, each defined elsewhere
+## The four classes, each defined elsewhere
 
 - **EVO** — the one persistent personal intelligence per individual. Canonical
   decision record: `EVO-foundation/docs/adr/0019-evo-exo-echo-identity-doctrine.md`
@@ -48,13 +51,34 @@ round touches more than one of them.
   **Several points of tension between this recovered doctrine and the owner's own
   recent phrasing, and between it and the current model-independent foundation
   architecture, are reported — not resolved — in
-  `EVO-foundation/EVO_ECHO_FOUNDATION_CONFLICTS.md`**: the acronym expansion given
-  in recent instruction does not match the recovered files; the doctrine's own
-  "one Echo, many recipient-scoped variants" framing differs in vocabulary from
-  "multiple ECHOs"; a distinct "loss of cognitive function" activation trigger
-  (beyond inactivity) was not located in the files read; and the recovered
-  architecture specifies a named model vendor plus a per-person training step,
-  in tension with the foundation's model-independent, non-training design.
+  `EVO-foundation/EVO_ECHO_FOUNDATION_CONFLICTS.md`**: the "one Echo, many
+  recipient-scoped variants" framing differs in vocabulary from "multiple ECHOs";
+  a distinct loss-of-cognitive-function activation trigger (beyond inactivity)
+  is confirmed as a real requirement whose verification/activation mechanics are
+  unresolved; and the recovered architecture specifies a named model vendor plus
+  a per-person training step, recorded as a candidate for supersession by the
+  model-independent foundation. **The acronym "Echoed Cognition of Human Origin,"
+  as found in every recovered doctrine file, is the preserved canonical name.**
+- **EVE** — the organization-owned evaluation, analytics, and reporting
+  intelligence. **Pre-existing, established doctrine**, not invented this round.
+  Canonical root: `ADR-002 - Authority Separation Doctrine (Alice vs EVE).md`
+  (Status: Accepted) — "Alice = User-Aligned, EVE = Institution-Aligned...
+  structurally and operationally distinct." Hard, unmodifiable-without-a-new-ADR
+  invariants: "Alice cannot report student identity to EVE. EVE cannot
+  reconstruct identity from reports. No central mapping key exists. Identity
+  rotation is mandatory between report cycles." Layered reporting
+  (`District EVE Architecture.md`, `School EVE Architecture.md`): data flows
+  Student App → Teacher EVE → School EVE → District EVE, each level receiving
+  only aggregated, bucketed, identity-rotated, non-reversible data from the one
+  below — District EVE explicitly "does NOT access student identities,"
+  operates only on School Summaries, and **"all outputs remain on
+  district-controlled infrastructure... independent from centralized identity
+  systems."** This is the established precedent for "organization-controlled
+  infrastructure, distinct from an LSC-Tech-hosted intelligence cloud"
+  (`EVO-foundation/EVO_INTELLIGENCE_SOVEREIGNTY_AND_ECOSYSTEM_SERVICES.md`).
+  **EVE never has unrestricted access to individual EVO identities or private
+  knowledge** — the identity-rotation and no-mapping-key invariants above are
+  the enforced mechanism, not a stated intention.
 
 ## Why ECHO belongs to EVOmind specifically
 
@@ -75,7 +99,7 @@ conversational/traditional journaling feature (`User Journal System.md`,
 draws on the latter. The two systems are not interchangeable, and no document in
 this wiki or in `EVO-foundation` should conflate them.
 
-## Relationships between the three classes
+## Relationships between the four classes
 
 - **EVO ↔ EXO**: oversight, not peerage. EVO creates and governs EXOs; an EXO never
   acts as an independent party the user deals with unsupervised.
@@ -86,10 +110,23 @@ this wiki or in `EVO-foundation` should conflate them.
 - **EXO ↔ ECHO**: no relationship. Neither communicates with the other, by the
   same communication barrier that isolates ECHO from every other identity
   (EVO, EXO, or another ECHO).
+- **EVO ↔ EVE**: observation under strict identity isolation, not oversight and
+  not peerage. EVE never communicates with, oversees, or is overseen by an
+  individual's EVO — it receives only aggregated, identity-rotated signal
+  derived from activity an EVO (or the application layer around it) produces,
+  through the layered Teacher/School/District EVE reporting chain, never a
+  direct relationship to any one EVO.
+- **EXO ↔ EVE, ECHO ↔ EVE**: no established relationship — EVE's own doctrine
+  defines it against Alice/EVO specifically (individual-vs-institution); nothing
+  recovered extends it to EXO or ECHO, and nothing here invents such a
+  relationship.
 - **Visual architecture**: EVO's evolving form, EXO's permanent orb/blob form, and
   ECHO's frozen final form are intended to share one deterministic,
   capability-aware animation architecture — recorded as a future product
-  requirement only (ADR 0019), not designed or implemented anywhere yet.
+  requirement only (ADR 0019), not designed or implemented anywhere yet. No
+  established visual-form doctrine for EVE was located during this round's
+  recovery (consistent with EVE being analytics/reporting, not a conversational
+  or embodied identity in the same sense as the other three).
 
 ## Shared architectural foundation
 
