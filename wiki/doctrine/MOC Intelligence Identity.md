@@ -46,8 +46,8 @@ the same disposition ECHO received in a prior round.
   source EVO), and `Echo_System_Spec.md`/`Echo_Production_Spec.md`. New
   supplemental requirements (visual inheritance, no evolution, action-prop
   animation restriction, no execution/new-knowledge/cross-identity-communication)
-  are recorded in `EVO-foundation/docs/adr/0019-evo-exo-echo-identity-doctrine.md`'s
-  updated ECHO section as additions to, never replacements of, the documents above.
+  are recorded in `Echo_5_Visual_and_Execution_Supplement.md` as additions to,
+  never replacements of, the documents above.
   **Several points of tension between this recovered doctrine and the owner's own
   recent phrasing, and between it and the current model-independent foundation
   architecture, are reported — not resolved — in
@@ -75,7 +75,7 @@ the same disposition ECHO received in a prior round.
   district-controlled infrastructure... independent from centralized identity
   systems."** This is the established precedent for "organization-controlled
   infrastructure, distinct from an LSC-Tech-hosted intelligence cloud"
-  (`EVO-foundation/EVO_INTELLIGENCE_SOVEREIGNTY_AND_ECOSYSTEM_SERVICES.md`).
+  (`EVO_Intelligence_Sovereignty_and_Ecosystem_Services.md (this wiki; EVO-foundation/EVO_INTELLIGENCE_SOVEREIGNTY_AND_ECOSYSTEM_SERVICES.md holds only its technical implications)`).
   **EVE never has unrestricted access to individual EVO identities or private
   knowledge** — the identity-rotation and no-mapping-key invariants above are
   the enforced mechanism, not a stated intention.
@@ -133,10 +133,10 @@ this wiki or in `EVO-foundation` should conflate them.
 All three classes operate through the **same harness** — the same identity
 architecture, governance primitives, and deterministic operational guarantees —
 with different capability boundaries layered on top, never three separate
-mechanisms. See `EVO-foundation/EVO_INTELLIGENCE_HARNESS_DOCTRINE.md` (model-
+mechanisms. See `EVO_Intelligence_Harness_Doctrine.md (this wiki; EVO-foundation/EVO_INTELLIGENCE_HARNESS_DOCTRINE.md holds only its technical implications)` (model-
 independent intelligence identity; model replacement must not replace identity,
 invalidate acquired Talents, or expand execution authority) and
-`EVO-foundation/EVO_PERMANENT_CONTEXT_AND_NAVIGATION_DOCTRINE.md` (the three
+`EVO_Permanent_Context_and_Navigation_Doctrine.md (this wiki; EVO-foundation/EVO_PERMANENT_CONTEXT_AND_NAVIGATION_DOCTRINE.md holds only its technical implications)` (the three
 permanently resident context components — Soul, Personality, Navigation — every
 one of the three classes carries, each within its own boundary; Soul's EVO-specific
 content includes protecting the user from inappropriate EXO actions, the
