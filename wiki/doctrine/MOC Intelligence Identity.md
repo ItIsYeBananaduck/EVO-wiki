@@ -91,6 +91,22 @@ this wiki or in `EVO-foundation` should conflate them.
   capability-aware animation architecture — recorded as a future product
   requirement only (ADR 0019), not designed or implemented anywhere yet.
 
+## Shared architectural foundation
+
+All three classes operate through the **same harness** — the same identity
+architecture, governance primitives, and deterministic operational guarantees —
+with different capability boundaries layered on top, never three separate
+mechanisms. See `EVO-foundation/EVO_INTELLIGENCE_HARNESS_DOCTRINE.md` (model-
+independent intelligence identity; model replacement must not replace identity,
+invalidate acquired Talents, or expand execution authority) and
+`EVO-foundation/EVO_PERMANENT_CONTEXT_AND_NAVIGATION_DOCTRINE.md` (the three
+permanently resident context components — Soul, Personality, Navigation — every
+one of the three classes carries, each within its own boundary; Soul's EVO-specific
+content includes protecting the user from inappropriate EXO actions, the
+concrete mechanism behind this document's own "EVO oversees authorized EXOs"
+relationship above). Both are canonical doctrine, not implementation records —
+no code implements either document yet.
+
 ## What this document does not do
 
 It does not redefine, weaken, or supersede any existing ECHO doctrine. It does not
