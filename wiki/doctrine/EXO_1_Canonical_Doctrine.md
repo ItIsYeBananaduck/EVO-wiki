@@ -71,7 +71,16 @@ moment this document exists.
 - The permanent orb/blob form, EVO's own evolving form, and ECHO's frozen final
   form are intended to share one deterministic, capability-aware animation
   architecture — recorded as a **future product requirement only** (ADR 0019),
-  not designed or implemented by this document.
+  not designed or implemented by this document. `EVO_Visual_Evolution_Doctrine.md`
+states the three modes for EVO and leaves the permanent orb as EXO's form.
+
+## Related
+
+- [[MOC Intelligence Identity.md]]
+- [[EVO_Visual_Evolution_Doctrine.md]]
+- [[EVO_Intelligence_Harness_Doctrine.md]]
+
+^[wiki/reconciliation/phase-one/RECONCILIATION_MATRIX.md]
 
 ## Open questions this document does not resolve
 

@@ -94,6 +94,17 @@ mechanism itself (LoRA weight-delta federation) is what ships, or whether it is
 superseded by something built against the harness doctrine
 (`EVO_INTELLIGENCE_HARNESS_DOCTRINE.md`)'s model-independent design. Recorded as
 an open decision (`EVO_ARCHITECTURAL_DECISIONS_PENDING.md`), not resolved here.
+Phase One's EVOmind exclusion of aggregate user data
+(`EVOmind_Aggregation_Exclusion.md`) does not answer this Fly.io question.
+That exclusion was not found in the mesh code the audit read.
+
+## Related
+
+- [[EVOmind_Aggregation_Exclusion.md]]
+- [[EVO_Selective_Participation_Doctrine.md]]
+- [[EVOLoRA Mesh.md]]
+
+^[wiki/reconciliation/phase-one/RECONCILIATION_MATRIX.md]
 
 Other named collective-learning artifacts found by filename but not read in
 full during this round's recovery — `Shard Confidence Weighting.md`, `Template

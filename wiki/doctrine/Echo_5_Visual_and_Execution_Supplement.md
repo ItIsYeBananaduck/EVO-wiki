@@ -32,4 +32,13 @@ with anything established.
 See `EVO-foundation/EVO_ECHO_FOUNDATION_CONFLICTS.md` for open questions this
 supplement does not resolve (the acronym disposition, the
 loss-of-cognitive-function activation trigger, the model-vendor supersession
-candidacy).
+candidacy). `EVO_Visual_Evolution_Doctrine.md` does not change ECHO's frozen
+final form.
+
+## Related
+
+- [[Echo_1_Canonical_Philosophy.md]]
+- [[EVO_Visual_Evolution_Doctrine.md]]
+- [[MOC Intelligence Identity.md]]
+
+^[wiki/reconciliation/phase-one/RECONCILIATION_MATRIX.md]

@@ -130,10 +130,13 @@ this wiki or in `EVO-foundation` should conflate them.
 
 ## Shared architectural foundation
 
-All three classes operate through the **same harness** — the same identity
-architecture, governance primitives, and deterministic operational guarantees —
-with different capability boundaries layered on top, never three separate
-mechanisms. See `EVO_Intelligence_Harness_Doctrine.md (this wiki; EVO-foundation/EVO_INTELLIGENCE_HARNESS_DOCTRINE.md holds only its technical implications)` (model-
+All three classes in the EVO, EXO, and ECHO set operate through the **same
+harness** — the same identity architecture, governance primitives, and
+deterministic operational guarantees — with different capability boundaries
+layered on top, never three separate mechanisms. EVE is a fourth class, added
+above, and is not folded into that sentence. Whether EVE shares this harness
+is open. Foundation ADR 0019 is Proposed and says four classes share it. See
+`wiki/reconciliation/phase-one/UNRESOLVED_DECISION_REGISTER.md`. See `EVO_Intelligence_Harness_Doctrine.md (this wiki; EVO-foundation/EVO_INTELLIGENCE_HARNESS_DOCTRINE.md holds only its technical implications)` (model-
 independent intelligence identity; model replacement must not replace identity,
 invalidate acquired Talents, or expand execution authority) and
 `EVO_Permanent_Context_and_Navigation_Doctrine.md (this wiki; EVO-foundation/EVO_PERMANENT_CONTEXT_AND_NAVIGATION_DOCTRINE.md holds only its technical implications)` (the three
@@ -143,6 +146,23 @@ content includes protecting the user from inappropriate EXO actions, the
 concrete mechanism behind this document's own "EVO oversees authorized EXOs"
 relationship above). Both are canonical doctrine, not implementation records —
 no code implements either document yet.
+
+## Phase One
+
+`EVO_Identity_Doctrine.md`, `EVO_Visual_Evolution_Doctrine.md`, and the other
+pages named from `wiki/reconciliation/phase-one/RECONCILIATION_MATRIX.md` record
+the current product direction beside this map. They do not replace this map.
+
+## Related
+
+- [[EVO_Identity_Doctrine.md]]
+- [[EVO_Intelligence_Harness_Doctrine.md]]
+- [[EVO_Permanent_Context_and_Navigation_Doctrine.md]]
+- [[EXO_1_Canonical_Doctrine.md]]
+- [[Echo_1_Canonical_Philosophy.md]]
+- [[ADR-002 - Authority Separation Doctrine (Alice vs EVE).md]]
+
+^[wiki/reconciliation/phase-one/RECONCILIATION_MATRIX.md]
 
 ## What this document does not do
 

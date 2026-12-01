@@ -50,4 +50,14 @@ from it.
 **What this is not**: an established, validated, or clinically-supported
 physiological-to-emotional mapping. No such mapping is established by this
 page or by any doctrine recovered so far. Testing this hypothesis, if and when
-authorized, is a future research activity, not a current product claim.
+authorized, is a future research activity, not a current product claim. The
+read-only audit of legacy EVO at `845047c3e8eb1dfa99729c08ae4335007b651244`
+found no Therapy Mode runtime.
+
+## Related
+
+- [[EVOmind — Signal Model.md]]
+- [[EVOmind_Aggregation_Exclusion.md]]
+- [[Alice-Limits.md]]
+
+^[wiki/reconciliation/phase-one/RECONCILIATION_MATRIX.md]

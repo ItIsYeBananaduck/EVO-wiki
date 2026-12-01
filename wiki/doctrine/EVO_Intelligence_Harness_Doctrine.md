@@ -93,6 +93,21 @@ harness mechanism in each case, not by three different mechanisms:
   external action, new knowledge acquisition, and communication with any other
   identity.
 
+## Phase One
+
+This page still names three classes. EVE's membership is not decided here.
+`wiki/reconciliation/phase-one/UNRESOLVED_DECISION_REGISTER.md` item U1.
+`EVO_Identity_Doctrine.md` states the one-EVO rule this harness has to carry.
+
+## Related
+
+- [[MOC Intelligence Identity.md]]
+- [[EVO_Identity_Doctrine.md]]
+- [[EVO_Permanent_Context_and_Navigation_Doctrine.md]]
+- [[EXO_1_Canonical_Doctrine.md]]
+
+^[wiki/reconciliation/phase-one/RECONCILIATION_MATRIX.md]
+
 ## What this document does not claim
 
 It does not claim `EVOModelAbstraction` already implements every guarantee above

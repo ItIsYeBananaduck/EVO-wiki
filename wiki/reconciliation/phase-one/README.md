@@ -1,0 +1,23 @@
+---
+title: "Phase One reconciliation records"
+type: page
+tags: ['evo', 'reconciliation']
+updated: 2026-12-01
+---
+
+# Phase One reconciliation records
+
+These pages are reconciliation records for owner review. They are not doctrine.
+Do not promote them into `wiki/doctrine/`, and do not copy them into
+`wiki/source-materials/mirrors/doctrine/`.
+
+Accepted product doctrine from this round lives in the new and updated pages
+under `wiki/doctrine/` named by [[RECONCILIATION_MATRIX.md]].
+
+- [[RECONCILIATION_MATRIX.md]] — affected documents, conflicts, superseded requirements, retained doctrine, pinned revisions
+- [[UNRESOLVED_DECISION_REGISTER.md]] — ambiguities that still need the owner
+- [[RECOMMENDED_IMPLEMENTATION_SEQUENCE.md]] — foundation requirements, then later application work
+- [[EVOLORA_MESH_WIKI_RECOVERY_NOTES.md]] — wiki weighting rules, cited mesh code, and the audit's keep-versus-LoRA split, none of it adopted as a new formula
+
+`EVO-foundation` was read at the pinned revision and was not modified. Code-level
+recovery of EVOLoRA Mesh algorithms is a separate pass.
