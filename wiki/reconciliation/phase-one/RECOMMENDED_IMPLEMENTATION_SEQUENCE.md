@@ -75,8 +75,10 @@ be written.
   intelligence. No readiness threshold until there is research. Not a reward.
 - Journal experience: read, read aloud, discuss, correct, add context, confirm,
   morning delivery of an entry that already exists, access from every
-  application. `User Journal System.md` and `Work Journal System.md` stay in
-  force. See `HISTORICAL_JOURNAL_RECOVERY.md`.
+  application. `User Journal System.md` and `Work Journal System.md` are
+  historical. Their functions are preserved in the shared Journal, associated
+  knowledge bases, Methods and Talents, and execution evidence. See
+  `HISTORICAL_JOURNAL_RECOVERY.md`.
 - Curator behavior stays topic compression and Archive maintenance, with a
   possible extension to Journal and knowledge bases where reliability permits.
   `curator.js` and `distiller.js` are evidence, not the selected
@@ -88,9 +90,10 @@ be written.
   one EVO. EVOlearn's existing template-selection thresholds stay in
   `wiki/doctrine/Simple Template Weighting + Exploration.md` and are not copied
   into other apps.
-- Therapy Mode as a local, session-scoped, one-way reporting aid. Still not a
-  clinical actor. Still not authorized as an implementation by the hypothesis
-  page.
+- Therapy Mode as restricted asymmetric bidirectional communication in an
+  authorized local session. The one-way requirement is superseded. Still not a
+  clinical actor. Still not authorized as a runtime. Effectiveness of
+  prediction and regulation assessment stays research.
 - Future EVOconnect EVO-to-EVO presence, avatar visibility, and smart-glasses
   overlays. Permission-controlled, and not dependencies of the initial
   applications.

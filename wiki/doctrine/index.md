@@ -17,13 +17,14 @@ table rows are unchanged, including their status. A historical status of
 `active` or `unmatched` does not mean every sentence in that file is the
 current rule.
 
-The ten rows appended at the end of the table, status `current`, are the
-Phase One pages. They are the current statement of the subjects they name.
+The current rows appended at the end of the table, status `current`, are the
+Phase One pages, including `EVO_OS_Resource_Coordination_Doctrine.md`. They are
+the current statement of the subjects they name.
 Precedence when a sentence conflicts is
 `wiki/reconciliation/phase-one/AUTHORITY_MAP.md`.
 
-Historical pages remain in force except for these sentences, and the historical
-files are not edited:
+Historical pages remain in force except for these sentences and the journal
+disposition below, and the historical files are not edited:
 
 - `Alice Identity Doctrine.md` reflection sentences ("you, but clearer" and the
   related reflection lines) yield to `EVO_Identity_Doctrine.md`.
@@ -32,8 +33,13 @@ files are not edited:
 - `EVOmind — Adapter Behavior.md` silence counted as confirmation yields to
   `EVO_Journal_Doctrine.md`.
 
-`User Journal System.md` and `Work Journal System.md` are not superseded and
-not retired.
+`User Journal System.md` and `Work Journal System.md` are historical. They are
+superseded as separate architectural components. Their table cells are
+unchanged. Their page text is not rewritten and they are not deleted. Their
+functionality is preserved in the shared EVO Journal, associated knowledge
+bases, Methods and Talents, and execution evidence. The individual-owned
+EVOmind Journal remains separate. See `EVO_Journal_Doctrine.md` and
+`wiki/reconciliation/phase-one/AUTHORITY_MAP.md`.
 
 | file | topic | source_path | last_checked | status |
 |---|---|---|---|---|
@@ -516,6 +522,7 @@ not retired.
 | [[Curator_Cognitive_Role.md]] | curator | — | 2026-12-01 | current |
 | [[Application_Intelligence_Profiles.md]] | intelligence | — | 2026-12-01 | current |
 | [[EVOmind_Aggregation_Exclusion.md]] | evomind | — | 2026-12-01 | current |
+| [[EVO_OS_Resource_Coordination_Doctrine.md]] | resources | — | 2026-12-01 | current |
 
 ## Not doctrine — ingested artifacts
 

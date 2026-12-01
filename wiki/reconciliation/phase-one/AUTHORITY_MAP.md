@@ -28,6 +28,7 @@ lsctech-wiki source file.
 - `wiki/doctrine/Curator_Cognitive_Role.md`
 - `wiki/doctrine/Application_Intelligence_Profiles.md`
 - `wiki/doctrine/EVOmind_Aggregation_Exclusion.md`
+- `wiki/doctrine/EVO_OS_Resource_Coordination_Doctrine.md`
 
 Also current, and already on `main` before this branch: the Intelligence
 Identity map, the harness page, permanent context, EXO, Echo supplements, the
@@ -40,10 +41,8 @@ Every historical row in `wiki/doctrine/index.md` keeps the status it already
 had. Remaining in force means the page is still the statement of what it
 says, except for the superseded sentences listed below.
 
-In particular, these stay in force as written and are not superseded or retired:
+In particular, these stay in force as written:
 
-- `wiki/doctrine/User Journal System.md`
-- `wiki/doctrine/Work Journal System.md`
 - `wiki/doctrine/Alice Journal System.md`, including its correction record and
   its refusal of one-off noise. Where the current Journal page names a
   superseded sentence, it names that sentence. It does not retire this file.
@@ -78,9 +77,13 @@ The files are not edited. Only these sentences yield to the current page.
 | `Alice Identity Doctrine.md` | "you, but clearer"; "you, but less overwhelmed"; "you, but with memory and perspective"; "Alice reflects the user at a clearer state, not a different identity"; "Alice is a personalized, evolving extension layer." | `EVO_Identity_Doctrine.md` |
 | `Alice-Evolution-Spec.md` | Cosmetic only. No structural mutation. Change triggered by an adaptive-phase milestone. | `EVO_Visual_Evolution_Doctrine.md` |
 | `EVOmind — Adapter Behavior.md` | A valid pattern is one "confirmed or unchallenged by the user," where unchallenged is read as confirmed. | `EVO_Journal_Doctrine.md`. Silence is not confirmation. |
+| `User Journal System.md` and `Work Journal System.md` | Their status as separate current architectural components. The pages stay. They are not deleted. | `EVO_Journal_Doctrine.md`. Functionality is preserved in the shared EVO Journal, associated knowledge bases, Methods and Talents, and execution evidence. The EVOmind Journal stays separate. |
+| Therapy Mode page, earlier one-way sentence | Strictly one-way reporting. | `EVOmind_Therapy_Mode_and_Research_Hypothesis.md`. Restricted asymmetric bidirectional communication inside an authorized local session. Effectiveness of prediction and regulation assessment stays research. |
 
-`User Journal System.md` and `Work Journal System.md` are not in this table.
-Their comparison is `HISTORICAL_JOURNAL_RECOVERY.md`.
+`User Journal System.md` and `Work Journal System.md` yield as architecture.
+Their comparison, including the unique functions and which destination covers
+which, is `HISTORICAL_JOURNAL_RECOVERY.md`. The index table cells for those
+files are unchanged.
 
 ## Shared harness
 

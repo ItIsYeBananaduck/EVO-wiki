@@ -17,6 +17,22 @@ individual's personal patterns, observations, context, history, and feedback.
 Aggregate user data is excluded from personalized behavioral, physiological,
 and emotional interpretation. It is not admitted at a reduced weight.
 
+Approved on 5:23 PM CT, 1 December 2026, in addition to that exclusion:
+
+- EVOmind establishes an initial personal baseline through extensive
+  onboarding.
+- Conversational journaling supports longitudinal understanding through
+  recurring patterns, contextual relationships, behavioral changes, and the
+  individual's feedback.
+- The baseline evolves as EVO's understanding of the individual improves.
+  This page states no numeric baseline formula.
+- Established psychological knowledge and authorized professional guidance may
+  inform education and supportive approaches. Personal evidence determines the
+  interpretation of the individual's behavioral signals. That is not a third
+  evidence class and it is not a weight on aggregate user data.
+- Clinical and diagnostic limits in `Alice-Limits.md`, the Signal Model, and
+  Adapter Behavior stay in force. They are not weakened.
+
 The read-only audit did not find this exclusion in earlier doctrine or in
 legacy or foundation code. `availability.dart` lines 46–86, at legacy EVO
 `845047c3e8eb1dfa99729c08ae4335007b651244`, still sets GU to 1 for several
@@ -43,11 +59,13 @@ rule and does not turn "confidence-weighted" into a coefficient.
 relationship blame, no coaching how to respond, and no acting as a therapist.
 Those limits stay in force inside EVOmind, including in Therapy Mode.
 
-`EVOmind_Therapy_Mode_and_Research_Hypothesis.md` lines 18–33: Therapy Mode, as
-the owner described it, is local, session-scoped, and one-way toward a
-therapist, still bound by Alice-Limits. The audit found no runtime. The page
-does not authorize implementation. Lines 37–48: the baseline hypothesis is not
-a validated physiological-to-emotional mapping.
+`EVOmind_Therapy_Mode_and_Research_Hypothesis.md`: Therapy Mode is restricted
+asymmetric bidirectional communication inside an explicitly authorized local
+session. The earlier one-way requirement is superseded. Alice-Limits still
+binds it. The audit found no runtime. The page does not authorize one. A
+single observation does not establish a confirmed pattern. The effectiveness
+of prediction and regulation assessment stays research. The baseline
+hypothesis is not a validated physiological-to-emotional mapping.
 
 `EVOmind — Adapter Behavior.md` lines 64–72 and 197–203: no adaptation on raw
 signals, unresolved ambiguity, or a single emotional event. A user correction
@@ -58,15 +76,13 @@ of the page stays.
 
 ## What this page does not decide
 
-No third evidence class is created. Still open, for the owner:
-
-- established psychological knowledge
-- guidance from the individual's own professional
-- tentative Therapy Mode observations
-
-Those are not aggregate EVO user data, and they are not answered by the
-exclusion. The constraints in the section above still apply. The open item is
-`wiki/reconciliation/phase-one/UNRESOLVED_DECISION_REGISTER.md`.
+Clinical limits stay closed: no diagnosis, no clinical advice, no acting as a
+therapist. Aggregate user data stays excluded. Established psychological
+knowledge and authorized professional guidance may inform education and
+support, and personal evidence still determines interpretation. That decision
+is recorded above. It does not create a third evidence class. Therapy Mode's
+session rules are on `EVOmind_Therapy_Mode_and_Research_Hypothesis.md`. The
+effectiveness of prediction and regulation assessment stays research.
 
 EVE's institutional aggregates stay cohort reporting under identity isolation.
 They are not a feed into EVOmind's model of one person.

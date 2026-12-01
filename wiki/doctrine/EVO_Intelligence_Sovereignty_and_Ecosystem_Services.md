@@ -95,6 +95,12 @@ EVOmind's exclusion of aggregate user data is approved and is not a down-weight
 (`EVOmind_Aggregation_Exclusion.md`). The audit found `availability.dart` still
 enabling GU. That conflict is recorded and not resolved here.
 
+Apple Private Cloud Compute is not an approved architectural dependency and
+not an approved exception to the local sovereignty stated above. Eligibility,
+user-paid allowances, quotas, throughput, privacy boundaries, authorization,
+background execution, and local fallback are a later technical evaluation.
+Nothing in this wiki treats it as required.
+
 ## Related
 
 - [[EVOmind_Aggregation_Exclusion.md]]

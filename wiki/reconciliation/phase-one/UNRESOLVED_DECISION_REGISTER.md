@@ -12,7 +12,7 @@ Technical architecture is engineering evaluation. Research is empirical
 validation. Physical database layout, model selection, concurrency, schema
 design, and a numeric visual-evolution threshold are not owner questions.
 
-Closed by the owner on 1:17 PM CT, 1 December 2026, and no longer open:
+Closed by the owner on 1:17 PM CT, 1 December 2026, and still closed:
 
 - Shared harness for EVO, EXO, ECHO, and EVE, each class keeping its own
   boundaries. The earlier U1 is closed.
@@ -23,13 +23,51 @@ Closed by the owner on 1:17 PM CT, 1 December 2026, and no longer open:
   interpretation. Exclude, do not down-weight.
 - Vault, Archive, Credential Store, and execution storage are logical
   responsibilities. They are not approved physical databases or package names.
-- User Journal System and Work Journal System are not superseded and not retired.
 - The relevance-count lock is a defect, not a requirement.
 - Adaptive intelligence does not depend on LoRA, GGUF layouts, or ENF, VOICE,
   and META.
 
+Also closed by the owner at 5:23 PM CT, 1 December 2026:
+
+- `User Journal System.md` and `Work Journal System.md` are historical. They
+  are superseded as separate architectural components. Their page text is not
+  rewritten and they are not deleted. Their functionality is preserved in the
+  shared EVO Journal, associated knowledge bases, Methods and Talents, and
+  execution evidence. The shared Journal covers understanding the individual
+  and learning about EVO's own behavior, reasoning, effectiveness, and
+  professional capabilities. Professional learning is not exclusively owned by
+  historical Connect. EVO authors the Journal. The individual may challenge,
+  correct, contextualize, or request deletion without directly rewriting
+  EVO's historical interpretation. The individual-owned EVOmind Journal remains
+  separate. This replaces the earlier closed line that said the two journals
+  are not superseded.
+- EVOmind establishes an initial personal baseline through extensive
+  onboarding. Conversational journaling supports longitudinal understanding
+  through recurring patterns, contextual relationships, behavioral changes,
+  and individual feedback. The baseline evolves as understanding improves.
+  Established psychological knowledge and authorized professional guidance may
+  inform education and supportive approaches. Personal evidence determines the
+  interpretation of the individual's behavioral signals. Aggregate user data
+  stays excluded. Clinical and diagnostic limits stay in force. No numeric
+  baseline formula. No third evidence class. This closes the previous P2.
+- Therapy Mode is restricted, asymmetric, bidirectional communication inside
+  an explicitly authorized local session, with the therapist permissions and
+  prohibitions on `EVOmind_Therapy_Mode_and_Research_Hypothesis.md`. The
+  historical one-way requirement is superseded. Effectiveness of prediction
+  and regulation assessment remains research (R3). No runtime is authorized.
+- Governed EVO-to-EVO communication, as principles only, on
+  `EVO_Selective_Participation_Doctrine.md`. Transport protocols, background
+  execution mechanisms, permission schemas, and direct professional knowledge
+  base access are not decided.
+- An Anchor Node improves availability. It is not mandatory for an ordinary
+  user.
+- Apple Private Cloud Compute is not an approved architectural dependency and
+  not an approved exception to intelligence sovereignty.
+
 Conflicts between these decisions and the code are listed at the end. They are
-not resolved.
+not resolved. Approved doctrine, research hypotheses, and implementation
+candidates stay in the three sections below. A research item is not an
+approved mechanism.
 
 ## 1. Product doctrine requiring owner decisions
 
@@ -60,45 +98,23 @@ The eventual engine must be independently testable without a language model.
 Deterministic weighting must require no inference. That requirement is decided.
 The implementation is not.
 
-### P2. What may inform EVOmind besides the individual's own data
+### P6. Remaining professional authorization
 
-Aggregate EVO user data is excluded. That part is decided.
+Governed EVO-to-EVO communication is approved as principles: necessity-driven,
+resource-aware, narrowly scoped, revocable, and protective of personal
+knowledge. The following are explicitly not finalized and are not owner
+decisions to force in this pass:
 
-Still open, and not a third evidence class:
+- transport protocols
+- background execution mechanisms
+- permission schemas
+- direct professional Knowledge Base access
+- any grant mechanism beyond narrowly scoped revocable authorization as a
+  principle
+- any explicit cross-person professional grant
 
-- Established psychological knowledge, as a body of professional literature.
-- Guidance from the individual's own professional.
-- Tentative Therapy Mode observations.
-
-Constraints that already exist and are not an answer to those three:
-
-- `Alice-Limits.md` lines 21–26: no diagnosis, no clinical advice, no
-  relationship blame, no coaching "how to respond," no acting as a therapist.
-- `EVOmind — Signal Model.md` lines 29–35: signals do not define meaning.
-  Meaning comes from baseline comparison, context, and user feedback. Lines
-  64–66: baseline is a rolling, confidence-weighted model of the user's normal,
-  with no formula. Lines 155–163: deviation is relative to that baseline.
-  Lines 228–235: do not treat derived signals as truth, do not train on
-  unresolved ambiguity, do not override the user with a signal inference.
-- `EVOmind — Adapter Behavior.md` lines 64–72 and 197–203: no adaptation on raw
-  signals, unresolved ambiguity, or a single emotional event. User correction
-  overrides interpretation. The adapters it describes are LoRA-style. No code
-  for them was found. Silence is not confirmation
-  (`EVO_Journal_Doctrine.md`).
-- `EVOmind_Therapy_Mode_and_Research_Hypothesis.md` lines 18–33: local,
-  session-scoped, one-way to a therapist, still bound by Alice-Limits, no
-  runtime, and the page does not authorize implementation. Lines 37–48: the
-  baseline hypothesis is not a validated physiological-to-emotional mapping.
-
-### P3. User Journal System and the MOC citation
-
-`User Journal System.md` describes an Alice-maintained durable-observation
-layer the user cannot directly edit. `MOC Intelligence Identity.md` cites that
-file in the paragraph that defines the user-owned EVOmind Journal. Both stay.
-They are not collapsed. Whether those two descriptions are one store is open.
-`Work Journal System.md` stays in force as Connect-owned work learning. It is
-not an open retirement question. The comparison is
-`HISTORICAL_JOURNAL_RECOVERY.md`.
+If engineering later designs those, it does so after the owner closes the
+product question. They are not listed below as decided technical work.
 
 ### P4. EXO governance the EXO page already left open
 
@@ -170,6 +186,35 @@ capabilities by sharing the harness.
 ECHO's historical model-vendor training stack, and any remaining Qwen-specific
 path, are implementation. The weighting engine does not depend on them.
 
+### T7. EVO OS implementation
+
+Whether EVO OS can coordinate resources as
+`EVO_OS_Resource_Coordination_Doctrine.md` states, and whether cooperative
+suspension, unloading, and restoration are achievable, is engineering. Do not
+assume control of third-party application memory or of all physical RAM.
+The performance benefit is also research (R6).
+
+### T8. Hive, Swarm, Anchor, and leases against the spec
+
+`HISTORICAL_DISTRIBUTED_AND_EVO_OS_RECOVERY.md` records historical intent.
+Implementation and validation are pending the read-only EVO audit. This
+register does not resolve them. Hive and Swarm of one owner's devices are not
+cross-ownership EVO-to-EVO collaboration.
+
+### T9. Private Cloud Compute, later evaluation only
+
+Eligibility, user-paid allowances, quotas, throughput, privacy boundaries,
+authorization, background execution, and local fallback for Apple Private
+Cloud Compute are a later technical evaluation. PCC is not in any runtime. It
+is not an approved dependency and not an approved sovereignty exception.
+
+### Explicitly not finalized now
+
+Transport protocols, background execution mechanisms, permission schemas, and
+direct professional Knowledge Base access are not decided and are not owner
+decisions to force in this pass. They are named under P6. They are not
+implementation candidates to start.
+
 ## 3. Research questions requiring empirical validation
 
 ### R1. Visual-evolution readiness
@@ -185,19 +230,46 @@ user data exists, and a source with no relevant signal contributes zero.
 The number that would count as sufficient is not in the wiki and is not
 invented. The code's lock at zero is a defect (T4), not a research result.
 
-### R3. Therapy Mode hypothesis
+### R3. Therapy Mode effectiveness
 
-Personal baselines may interpret emotional state differently from population
-correlations. The Therapy Mode page says this is not a validated mapping.
-Testing it, if authorized later, is research. Tentative observations from that
-work stay inside P2 until the owner decides their status. No runtime is
-authorized by this register.
+The effectiveness of the underlying behavioral prediction and of regulation
+assessment remains research. The session rules are approved product doctrine.
+They do not approve a prediction mechanism. No runtime is authorized.
 
 ### R4. Curator reliability for Journal and knowledge bases
 
 Whether the role is reliable enough to maintain the Journal and knowledge
 bases is an empirical question. The product permission to do so where
 reliability permits is already stated. This item does not pick a model.
+
+### R5. EVOtraining professional workload benchmark
+
+A future benchmarking requirement. Not results. Not an approved
+implementation. Do not run it in this repository.
+
+Initial reference environment: a single Anchor Node, including the owner's
+M2 Pro Mac mini with 16 GB of unified memory. Evaluate representative
+workloads of 100, 500, 700, and 1,000 clients.
+
+Measure end-to-end processing time; inference latency and throughput; memory
+pressure and thermal behavior; context and token requirements; concurrent
+versus sequential execution; plan quality and validation failures; data
+freshness; performance with other applications running; and performance with
+resources made available through cooperative suspension.
+
+Compare four modes: deterministic processing, single-node inference, Swarm
+execution, and collaborative EVO-to-EVO execution. A collaborative candidate,
+not an approved mechanism: a trainer's EVO supplies phase templates and
+programming constraints to an individual's EVO, which prepares a candidate
+using knowledge it already holds locally. Trainer authority and individual
+privacy must be preserved.
+
+### R6. EVO OS performance benefit
+
+Whether cooperative state preservation, suspension, unloading, and restoration
+reduce memory pressure while EVO and the individual work at the same time
+requires engineering and empirical validation. It is not an owner number.
+T7 is the implementation question. This item is the measurement.
 
 ## Approved doctrine the code does not implement
 

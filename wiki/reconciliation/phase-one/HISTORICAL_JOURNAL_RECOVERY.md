@@ -7,19 +7,33 @@ updated: 2026-12-01
 
 # Historical journal recovery
 
-`User Journal System.md` and `Work Journal System.md` stay in force. They are
-not superseded and they are not retired. An earlier draft of
-`EVO_Journal_Doctrine.md` treated a peer User Journal, and a replacement entry
-that drops the original, as superseded. That disposition is withdrawn. It is
-not a decision.
+The original purpose of `User Journal System.md` and `Work Journal System.md`
+is recovered below and is not deleted. On 5:23 PM CT, 1 December 2026 the
+owner approved this disposition: those two journals are superseded as separate
+architectural components. Their page text is not rewritten and they are not
+deleted. Their underlying functionality is preserved in the shared EVO Journal,
+associated knowledge bases, Methods and Talents, and execution evidence.
+
+The shared EVO Journal encompasses both understanding the individual and
+learning about EVO's own behavior, reasoning, effectiveness, and professional
+capabilities. Professional learning is no longer exclusively owned by the
+historical Connect application. EVO authors its own Journal. The individual
+may challenge, correct, contextualize, or request deletion of knowledge
+without directly rewriting EVO's historical interpretation. The
+individual-owned EVOmind Journal remains a separate component.
+
+An earlier draft of this note said the two specs stay in force and are not
+superseded. That draft is replaced by the disposition above. The comparison of
+unique functions stays.
 
 Pages below are quoted from this branch. Historical files were not edited.
 They match `78149956df2989729ab373423c058274d93e2215` for these two specs.
 Runtime evidence is legacy EVO `845047c3e8eb1dfa99729c08ae4335007b651244`.
 
-`MOC Intelligence Identity.md` groups `User Journal System.md` with the
-user-owned EVOmind Journal. This note does not collapse that citation into the
-page's own text, and it does not collapse the page into the EVO Journal.
+The Intelligence Identity map previously grouped `User Journal System.md` with
+the EVOmind Journal. That citation is corrected on the map so the EVOmind
+Journal is not the User Journal. This note does not collapse the recovered
+User Journal text into the EVOmind Journal.
 
 ## User Journal System, as written
 
@@ -84,7 +98,7 @@ Principle: how Alice learns to work better, not who the user is.
 | Neighbor | What it is, on the pages that define it |
 |---|---|
 | Shared EVO Journal | EVO's reflective first-person journal. One user-scoped journal, ADR 0003. What EVO learned about the individual and about EVO's own behavior. Original interpretation, correction, and current understanding stay distinct. `EVO_Journal_Doctrine.md`, `Alice Journal System.md`. |
-| EVOmind Journal | The individual's own conversational and traditional journal. ECHO is curated from it. `MOC Intelligence Identity.md`. The MOC cites `User Journal System.md` in that paragraph. The User Journal page itself describes an Alice-maintained layer the user cannot directly edit. |
+| EVOmind Journal | The individual's own conversational and traditional journal. ECHO is curated from it. `MOC Intelligence Identity.md` no longer cites `User Journal System.md` as that journal. The User Journal page itself still describes an Alice-maintained layer. That page is historical architecture. |
 | Personal knowledge bases | The individual's knowledge, lifecycle, and access boundary. `EVO_Dynamic_Knowledge_Bases_Doctrine.md`. Not a journal of observations Alice keeps about the person. |
 | Professional knowledge bases | Professional and client-specific knowledge, separated from personal knowledge. Not Connect's work-learning journal. |
 | Methods and Talents | Authorized capabilities. Navigation and reconciliation must not silently rewrite them. |
@@ -99,80 +113,82 @@ in the revisions read.
 ## User Journal against those neighbors
 
 Functions that are on the User Journal page and are not the same object as the
-neighbors. Losing the spec would lose these, even if a neighbor keeps a
-similar sentence:
+neighbors. The approved disposition preserves them. It does not drop them.
 
-- An Alice-maintained durable profile of this person: preferences, recurring
-  goals, stable patterns, communication style, friction points, tone cues, and
-  behavior signals, as a memory layer rather than a reflective essay.
-- Sources that explicitly cross EVOtraining logs, EVOmind logs and journal
-  entries, EVOlearn history, and selective Connect. The shared EVO Journal does
-  not list that source set. The EVOmind Journal does not list it either.
-- Write gates tied to repetition, stability, cross-session usefulness, and a
-  correction that changes understanding of the user, plus the matching refusal
-  of one-off moments, temporary mood, low-signal notes, and session-only context.
-- User authority limited to view, delete, and challenge, with a prohibition on
-  direct edit. The shared EVO Journal lets the individual correct and add
-  context and requires the original interpretation to remain. Those are not the
-  same control. The EVOmind Journal is the individual's own journal.
-- Challenge handling that revises by a new or replacement entry, does not let
-  the user manually rewrite the old understanding, and sends the reasoning
-  failure to the Work Journal. The shared Journal's rule that original
-  interpretation stays distinct is a different rule. This note does not replace
-  either rule with the other.
-- The stated purpose: understand this user without an opaque or user-edited blob.
+- An Alice-maintained durable profile of this person is understanding of the
+  individual. The owner placed that in the shared EVO Journal.
+- Sources that are logs remain execution evidence. The User Journal page
+  already refuses to store one-off and session-only noise as the memory itself.
+- Write gates for repetition, stability, cross-session usefulness, and a
+  correction that changes understanding stay as Journal write discipline on
+  `EVO_Journal_Doctrine.md`, which already refuses schedule-filling entries.
+- The individual may challenge, correct, contextualize, or request deletion.
+  The individual does not directly rewrite EVO's historical interpretation.
+  That replaces both "may not directly edit" and a replacement entry that
+  drops the original, without deleting the historical page.
+- A reasoning failure about how EVO worked is EVO's learning about its own
+  reasoning. The owner placed that in the same shared Journal, not in a
+  Connect-owned Work Journal.
+- The purpose of understanding this person without an opaque or user-edited
+  blob is the Journal EVO authors.
 
-The MOC's citation is a real map, and the page's purpose is a different
-description. Both stay. This round does not decide they are one store.
+The owner also named associated knowledge bases, Methods, and Talents as
+places where underlying functionality is preserved. This note does not assign
+a preference, a tone cue, or a behavior signal to a particular base, Method,
+or Talent. The owner did not make that assignment.
 
-Overlap that is not identity: `Alice Journal System.md` also refuses one-off
-noise and temporary context, and it records corrections without deleting logs.
-That overlap does not make the User Journal a duplicate of the Alice Journal.
-The Alice Journal is reflective cognition, including what Alice learned about
-her own effectiveness. The User Journal is the durable observation layer about
-the user, and it points reasoning failures at the Work Journal.
+The EVOmind Journal stays the individual's own journal. It is not the
+destination for the User Journal's Alice-maintained profile.
 
-Personal knowledge bases would not keep the write gates, the no-direct-edit
-rule, the challenge-to-Work-Journal link, or the "Alice maintains this" voice.
-Methods and Talents would turn observations into authorized capabilities.
-Execution records would keep the logs the User Journal is not supposed to be.
+The original unique list, kept so it is not lost from this recovery:
+
+- Preferences, recurring goals, stable patterns, communication style, friction
+  points, tone cues, and behavior signals.
+- Sources: EVOtraining logs, EVOmind logs and journal entries, EVOlearn
+  history, and selective Connect. Logs among those sources stay execution
+  evidence. The interpreted observations are Journal material, as the owner
+  placed understanding of the individual in the shared Journal.
+- Write gates: repetition, stability, cross-session usefulness, a correction
+  that changes understanding; refusal of one-off moments, temporary mood,
+  low-signal notes, and session-only context.
+- The historical control was view, delete, and challenge, with no direct edit,
+  and a new or replacement entry whose reasoning failure went to the Work
+  Journal. Current doctrine keeps challenge, correction, context, and a
+  request to delete, and keeps the original interpretation. It does not keep a
+  separate Work Journal as the outlet.
+
+Overlap with `Alice Journal System.md` remains: both refuse one-off noise, and
+both keep a correction from deleting the underlying evidence. That overlap
+does not make the historical User Journal page the EVOmind Journal.
 
 ## Work Journal against those neighbors
 
-Functions that would be lost if this spec were retired:
+Functions on the Work Journal page. The approved disposition preserves them
+in the shared EVO Journal as EVO's learning about its own behavior, reasoning,
+effectiveness, and professional capabilities. Professional learning is not
+exclusively owned by Connect.
 
-- A Connect-owned memory of how to do work, explicitly not a memory of who the
-  user is.
-- The subject list: workflow patterns, agent behavior, prompt and issue
-  structure, execution failures, reusable heuristics, reasoning mistakes and
-  corrections.
-- Sources the other journals do not name: Connect execution logs, task
-  outcomes, GitHub issue and PR patterns, external agent observations, and user
-  corrections of an incorrect inference.
-- Write gates for repeatable workflows, repeated agent success or failure,
-  a reasoning flaw worth remembering, and a reusable heuristic, plus the
-  refusal of single-run noise, raw logs without interpretation, and vague lessons.
-- Connect's ownership of formation, refinement, and promotion, with other apps
-  allowed to benefit without owning the journal.
-- The User Journal's outlet for a reasoning failure. That link exists only if
-  the Work Journal exists as specified.
+- Workflow patterns, agent behavior, prompt and issue structure, execution
+  failures, reusable heuristics, and reasoning mistakes. The interpreted
+  lesson is Journal material. Raw logs stay execution evidence, which is what
+  the historical page already refused to copy without interpretation.
+- Sources named on the page: Connect execution logs, task outcomes, GitHub
+  issue and PR patterns, external agent observations, and corrections of an
+  incorrect inference. This note does not invent a new store for each source.
+- Write gates for repeatable workflows, repeated agent success or failure, a
+  reasoning flaw worth remembering, and a reusable heuristic, plus the refusal
+  of single-run noise, raw logs without interpretation, and vague lessons.
+- Other applications may still benefit. Connect is not the exclusive owner of
+  how those lessons are formed.
 
-The shared EVO Journal includes "what EVO learned about its own behavior and
-effectiveness." That sentence is about the personal intelligence's reflection.
-It does not give Connect ownership, GitHub and agent-observation sources, or
-the separation from "who the user is." Folding the Work Journal into the EVO
-Journal would drop those.
-
-The EVOmind Journal is the individual's reflective material. It is not work
-heuristics. Personal and professional knowledge bases are domain knowledge, not
-lessons about agent failure. Methods and Talents are capabilities; a heuristic
-is not a Method until something else authorizes that promotion, and this spec
-does not do so. Execution records are the raw logs this page says not to copy
-without interpretation. The interpreted, reusable layer above those logs is the
-Work Journal.
+The owner named associated knowledge bases, Methods, and Talents as additional
+preservation destinations. A heuristic is not automatically a Method or a
+Talent. This note does not promote one. The EVOmind Journal is not the
+destination for this work-learning.
 
 ## What this note does not do
 
-It does not merge the two specs into the EVO Journal or into knowledge bases.
-It does not change the MOC paragraph. It does not mark either file superseded
-in `wiki/doctrine/index.md`. It does not choose a schema.
+It does not edit the historical pages. It does not delete them. It does not
+assign a field to a named knowledge base, Method, or Talent beyond the
+destinations the owner named. It does not choose a schema.
+

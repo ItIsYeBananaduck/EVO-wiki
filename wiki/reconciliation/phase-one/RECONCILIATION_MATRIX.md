@@ -69,18 +69,19 @@ Records, not doctrine: this folder.
 | Affected | `wiki/doctrine/EVO_Intelligence_Sovereignty_and_Ecosystem_Services.md`, `EVO — Subscription & Capability Philosophy.md` |
 | Conflict | None that required a historical page to be rewritten. |
 | Superseded | Nothing. |
-| Retained | Local personal intelligence does not depend on LSC Tech cloud. Subscription does not monetize the existence of the intelligence. Future EVO-to-EVO presence, avatar visibility, and smart-glasses overlays are optional and are not dependencies of the initial applications. |
+| Retained | Local personal intelligence does not depend on LSC Tech cloud. Subscription does not monetize the existence of the intelligence. Future EVO-to-EVO presence, avatar visibility, and smart-glasses overlays are optional and are not dependencies of the initial applications. Governed EVO-to-EVO communication is approved as principles only: necessity-driven, resource-aware, narrowly scoped, revocable, asynchronous when needed, and protective of personal knowledge. An Anchor Node improves availability and is not mandatory for an ordinary user. Apple Private Cloud Compute is not an approved dependency and not an approved sovereignty exception. |
+| Not decided | Transport protocols, background execution mechanisms, permission schemas, and direct professional Knowledge Base access. P6. |
 
 ## 4. EVO Journal
 
 | | |
 |---|---|
 | Affected | `wiki/doctrine/Alice Journal System.md`, `Journal Entry Schema.md`, `User Journal System.md`, `MOC Intelligence Identity.md`. Foundation ADR 0003. |
-| Conflict | `EVOmind — Adapter Behavior.md` treats an unchallenged pattern as confirmed. `MOC Intelligence Identity.md` cites `User Journal System.md` beside the user-owned EVOmind Journal. The User Journal page describes an Alice-maintained layer the user cannot directly edit. |
-| Superseded | Silence-as-confirmation, for current product doctrine. Nothing else in the User Journal or Work Journal specs. |
-| Retained | One user-scoped Journal (ADR 0003). Alice Journal System's first-person reflective voice, meaning-driven creation, and correction-does-not-delete-history. `User Journal System.md` and `Work Journal System.md` stay in force and are not retired. EVOmind Journal stays the individual's journal and is ECHO's source. Living Notes stay Connect knowledge. Prose may be regenerated from structured knowledge (ADR 0012). The comparison of unique functions is `HISTORICAL_JOURNAL_RECOVERY.md`. |
+| Conflict | `EVOmind — Adapter Behavior.md` treats an unchallenged pattern as confirmed. The historical User Journal and Work Journal were separate components. The MOC previously cited the User Journal page as the EVOmind Journal. |
+| Superseded | Silence-as-confirmation, for current product doctrine. `User Journal System.md` and `Work Journal System.md` as separate architectural components. Their page text is not rewritten and they are not deleted. |
+| Retained | One user-scoped Journal (ADR 0003). Alice Journal System's first-person reflective voice, meaning-driven creation, and correction-does-not-delete-history. Understanding the individual, and EVO's learning about its own behavior, reasoning, effectiveness, and professional capabilities, live in the shared EVO Journal. Professional learning is not exclusively owned by historical Connect. EVO authors the Journal. The individual may challenge, correct, contextualize, or request deletion without rewriting EVO's historical interpretation. The EVOmind Journal stays the individual's journal and is ECHO's source. Living Notes stay Connect knowledge. Prose may be regenerated from structured knowledge (ADR 0012). Unique functions and destinations are `HISTORICAL_JOURNAL_RECOVERY.md`. |
 | Evidence, not a decision | The only journal runtime found is `packages/domains/training/lib/src/training_journal_generator.dart`. Domain is always `training`. Alice voice. ADR 0003 and the EVOmind Journal have no runtime. That does not shrink the Journal to training. |
-| Not decided | Whether the MOC citation and the User Journal page are one store. P3. |
+| Not decided | Nothing about whether the two historical journals are still current architecture. That is closed. |
 
 ## 5. Knowledge reconciliation
 
@@ -139,14 +140,14 @@ Records, not doctrine: this folder.
 | Affected | `wiki/doctrine/EVOmind — Signal Model.md`, `EVOmind — Adapter Behavior.md`, `EVOmind_Therapy_Mode_and_Research_Hypothesis.md`, `Alice-Limits.md`, `Reporting - Statistical Neutrality.md` |
 | Conflict | The exclusion is approved. The audit did not find it in prior doctrine or code. `availability.dart` still turns GU on. |
 | Superseded | Reading "unchallenged" as confirmed, for current product doctrine. Not a reduced weight for aggregate data. |
-| Retained | Understanding through personal patterns, observations, context, history, and feedback. Baseline-relative meaning (Signal Model). Alice-Limits clinical boundary. Therapy Mode as the owner's description: local, session-scoped, one-way. No Therapy Mode runtime was found. The research hypothesis stays a hypothesis. EVE's cohort aggregates stay institution-side and are not an EVOmind feed. |
-| Not decided | Established psychological knowledge, a named professional's guidance, and tentative Therapy Mode observations. P2. No third evidence class. |
+| Retained | Understanding through personal patterns, observations, context, history, and feedback. An initial personal baseline from extensive onboarding, evolving as understanding improves, with no numeric formula. Established psychological knowledge and authorized professional guidance may inform education and support. Personal evidence determines interpretation of behavioral signals. Aggregate user data stays excluded. Baseline-relative meaning (Signal Model). Alice-Limits clinical boundary. Therapy Mode is restricted asymmetric bidirectional communication in an authorized local session. The one-way requirement is superseded. No Therapy Mode runtime was found and none is authorized. The effectiveness of prediction and regulation assessment stays research. EVE's cohort aggregates stay institution-side and are not an EVOmind feed. |
+| Not decided | Nothing in the previous P2. That question is closed. Clinical limits are not reopened. |
 
 ## Not changed, and why
 
 - Historical files under `wiki/doctrine/` that also live in `wiki/source-materials/mirrors/doctrine/` were not edited. Supersession of specific sentences is recorded in the authority map and the new pages.
 - Nothing was copied into `wiki/source-materials/mirrors/doctrine/`. The new pages have no lsctech-wiki source. Copying them into the mirror would invent one. The exact later update is `COORDINATED_MIRROR_UPDATE.md`.
-- `wiki/doctrine/index.md` was updated in this PR: an Authority section was added, and ten `current` rows were appended. Existing row cells were not rewritten. The lsctech-wiki index was not updated.
+- `wiki/doctrine/index.md` was updated in this PR: an Authority section records the journal supersession, and current rows were appended, including `EVO_OS_Resource_Coordination_Doctrine.md`. Existing row cells were not rewritten. The lsctech-wiki index was not updated.
 - `EVO-foundation`, legacy `EVO`, and `Smart-Context-System` were not modified. No code was repaired. Conflicts between approved doctrine and the code are in the register.
 - Implementation specs, audit reports, and `SUPERTONIC_2_*` files were not promoted into doctrine.
 
@@ -162,4 +163,4 @@ Not resolved. Listed so a later technical review can see them.
 
 ## Index
 
-The ten current rows are in `wiki/doctrine/index.md`. They are not waiting on a later append inside this wiki. The matching lsctech-wiki append is not done. See `COORDINATED_MIRROR_UPDATE.md` and `AUTHORITY_MAP.md`.
+The current rows are in `wiki/doctrine/index.md`. They are not waiting on a later append inside this wiki. The matching lsctech-wiki append is not done. See `COORDINATED_MIRROR_UPDATE.md` and `AUTHORITY_MAP.md`. Historical Hive, Swarm, Anchor, lease, and EVO OS intent is recovered in `HISTORICAL_DISTRIBUTED_AND_EVO_OS_RECOVERY.md` with implementation and validation still pending.

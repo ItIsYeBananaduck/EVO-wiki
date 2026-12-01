@@ -24,9 +24,14 @@ product description of this Journal (there called the Alice Journal): Alice-owne
 cognition, first person, about the individual, not authored by the individual,
 distinct from EVOmind conversational journaling and from Connect Living Notes.
 Those pages stay as written. Where this page and those two pages disagree, this
-page is current product doctrine. That sentence does not cover
-`User Journal System.md` or `Work Journal System.md`. Those two specs stay in
-force. See `wiki/reconciliation/phase-one/HISTORICAL_JOURNAL_RECOVERY.md`.
+page is current product doctrine.
+
+`User Journal System.md` and `Work Journal System.md` are historical. As of
+5:23 PM CT on 1 December 2026 they are superseded as separate architectural
+components. Their page text is not rewritten and they are not deleted. Their
+underlying functionality is preserved in this Journal, in associated knowledge
+bases, in Methods and Talents, and in execution evidence. The comparison is
+`wiki/reconciliation/phase-one/HISTORICAL_JOURNAL_RECOVERY.md`.
 
 ## What the Journal is
 
@@ -35,13 +40,18 @@ about its individual and about EVO's own development. It is not a report
 addressed to the individual. The historical voice rule is the same rule: EVO
 speaks as "I" and refers to the individual in the third person.
 
-An entry captures:
+An entry captures both sides of one Journal:
 
 - what EVO learned about its individual
 - observed patterns and possible interpretations
 - uncertainty and incomplete understanding
-- what EVO learned about its own behavior and effectiveness
+- what EVO learned about its own behavior, reasoning, effectiveness, and
+  professional capabilities
 - opportunities to support its individual better
+
+EVO authors this Journal. Professional learning is not exclusively owned by
+the historical Connect application. The individual's EVOmind Journal remains a
+separate, individual-owned component.
 
 ## When an entry exists
 
@@ -64,30 +74,22 @@ The individual can:
 - read the entry
 - have EVO read it aloud
 - discuss its contents naturally
-- correct misunderstandings
-- provide additional context
+- challenge, correct, or add context
+- request deletion of knowledge
 - confirm a revised understanding
-- revisit and correct a historical entry at any age
+- revisit a historical entry at any age
 
+The individual does not directly rewrite EVO's historical interpretation.
 A correction is an additional learning event associated with the original entry.
 Three things stay distinct: the original interpretation, the subsequent
 correction, and the current understanding. Logs and other evidence stay as
 evidence. A correction changes interpretation. It does not rewrite the event,
 and it does not erase the original interpretation.
 
-`User Journal System.md` describes a durable-observation layer Alice
-maintains about the individual. The user may view, delete, and challenge, and
-may not directly edit. A challenge revises that layer by a new or replacement
-entry, and the reasoning failure is logged in the Work Journal. That spec
-remains in force. It is not retired, and it is not declared a duplicate of
-this Journal. `Work Journal System.md` remains in force: Connect-owned memory
-of how to do work, explicitly not a memory of who the user is. The comparison,
-and the functions that would be lost if either spec were dropped, is
-`wiki/reconciliation/phase-one/HISTORICAL_JOURNAL_RECOVERY.md`.
-
-`MOC Intelligence Identity.md` cites `User Journal System.md` in the paragraph
-that identifies the user-owned EVOmind Journal. That citation stays. This page
-does not decide the citation and the User Journal page are the same store.
+The durable observations in `User Journal System.md` and the work-learning in
+`Work Journal System.md` are preserved inside this architecture. They are not
+still-current separate journals. The individual-owned EVOmind Journal is not
+one of them.
 
 ## Confirmation
 
@@ -109,9 +111,9 @@ constraints stay.
 ## Two journals that are not this one
 
 The individual's EVOmind Journal is the user-owned conversational and traditional
-journal. `MOC Intelligence Identity.md` and `User Journal System.md`'s
-distinction from conversational journaling stay in force. ECHO is curated from
-the EVOmind Journal, not from this EVO Journal. The two are not interchangeable.
+journal. It is not `User Journal System.md` and it is not this EVO Journal.
+ECHO is curated from the EVOmind Journal. The two journals are not
+interchangeable.
 
 Connect Living Notes stay user-owned Connect knowledge. They are not EVO Journal
 entries.

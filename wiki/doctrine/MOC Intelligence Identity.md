@@ -90,14 +90,18 @@ curated from actually lives. See `EVOmind_Canonical_Definition.md` and
 `EVOmind_Echo_Compiler_Architecture.md`.
 
 **This reflective material is the user-owned EVOmind Journal — not the same
-system as the system-wide, cross-application EVO Journal.** The EVO Journal
+system as the system-wide, cross-application EVO Journal, and not the historical
+User Journal.** The EVO Journal
 (`EVO-foundation/docs/adr/0003-shared-journal-contracts.md`; `IdNamespace.journal`
 in code) is EVO's own cumulative knowledge store, user-keyed and contributed to by
-every EVO application. The EVOmind Journal is a distinct, EVOmind-specific
-conversational/traditional journaling feature (`User Journal System.md`,
-`Journal Entry Schema.md`, and the conversational-journaling specification). ECHO
-draws on the latter. The two systems are not interchangeable, and no document in
-this wiki or in `EVO-foundation` should conflate them.
+every EVO application. It now also holds the understanding of the individual and
+EVO's learning about its own behavior that `User Journal System.md` and
+`Work Journal System.md` specified as separate components. Those two pages are
+historical. They are superseded as separate architecture. Their text is not
+rewritten. The EVOmind Journal is the individual's own conversational and
+traditional journal. ECHO draws on that journal. It does not draw on the
+historical User Journal as if that page were still the current store. The EVO
+Journal and the EVOmind Journal are not interchangeable.
 
 ## Relationships between the four classes
 
