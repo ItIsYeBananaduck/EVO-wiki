@@ -47,3 +47,8 @@ updated: 2026-07-20
 - Recorded Apple Private Cloud Compute as not an approved dependency and not an approved sovereignty exception.
 - Added `EVO_OS_Resource_Coordination_Doctrine.md` as doctrine of intent, with implementation unvalidated, and `wiki/reconciliation/phase-one/HISTORICAL_DISTRIBUTED_AND_EVO_OS_RECOVERY.md` for Hive, Swarm, Anchor, leases, and EVO OS, labeled historical intent versus pending implementation and validation.
 - Added the EVOtraining workload benchmark and EVO OS performance benefit as research requirements. Neither was run. The lsctech-wiki mirror was not updated.
+
+## 2026-12-01 update | Read-only EVO distributed audit
+- Folded the read-only audit of legacy EVO `845047c3` into `wiki/reconciliation/phase-one/HISTORICAL_DISTRIBUTED_AND_EVO_OS_RECOVERY.md`. Wiki intent stays the intent. Code citations are evidence of what the code does, not an owner decision.
+- The code that exists coordinates one EVO across its own devices. Collaboration across independently owned EVOs is not implemented. Swarm, bidding, the persistent desktop Anchor runtime, hive-ticket crash-resume, and Pane Pack suspend/restore were not found. `AliceAnchorResolver` is avatar geometry. Apple Private Cloud Compute was absent.
+- The single global lease, the task-scoped leaseholder, the dual live/background lease, and the unused `packages/hive` lease plus in-memory claim store stay distinct and unresolved. T8 is now evaluation of those gaps. P1, P4, P5, and P6 stay open.

@@ -196,17 +196,39 @@ The performance benefit is also research (R6).
 
 ### T8. Hive, Swarm, Anchor, and leases against the spec
 
-`HISTORICAL_DISTRIBUTED_AND_EVO_OS_RECOVERY.md` records historical intent.
-Implementation and validation are pending the read-only EVO audit. This
-register does not resolve them. Hive and Swarm of one owner's devices are not
-cross-ownership EVO-to-EVO collaboration.
+The read-only audit of legacy EVO at
+`845047c3e8eb1dfa99729c08ae4335007b651244` is folded into
+`HISTORICAL_DISTRIBUTED_AND_EVO_OS_RECOVERY.md`. Implementation and validation
+are no longer waiting on that audit. T8 remains technical evaluation of the
+gaps. This register does not resolve them.
+
+The code that exists is one EVO coordinating its own devices. Collaboration
+across independently owned EVOs is not implemented. The audit is evidence of
+what the code does. It is not approval that the code matches the wiki, and it
+is not an owner decision.
+
+Still open as engineering, not closed by the audit:
+
+- Anchor Node runtime as a persistent desktop process is not implemented.
+  `AliceAnchorResolver` is avatar pixel geometry, not that runtime.
+- Swarm is not implemented. Bidding is not implemented. Crash-resume of hive
+  tickets is not implemented. Pane Packs and cooperative suspend/restore are
+  not implemented.
+- Four lease descriptions stay distinct and unresolved: the historical single
+  global execution lease, the historical task-scoped leaseholder, the running
+  dual live/background lease, and the unused `packages/hive` `HiveLease`
+  together with the in-memory claim store.
+- `enableWanMailboxSync` already being true, placeholder battery and thermal
+  advertisements, and `NoOpHiveTransport` are not treated as intended
+  architecture.
 
 ### T9. Private Cloud Compute, later evaluation only
 
 Eligibility, user-paid allowances, quotas, throughput, privacy boundaries,
 authorization, background execution, and local fallback for Apple Private
-Cloud Compute are a later technical evaluation. PCC is not in any runtime. It
-is not an approved dependency and not an approved sovereignty exception.
+Cloud Compute are a later technical evaluation. The audit of EVO at
+`845047c3` found no PCC source. PCC is not in any runtime. It is not an
+approved dependency and not an approved sovereignty exception.
 
 ### Explicitly not finalized now
 
@@ -286,3 +308,8 @@ Recorded for the later technical review. Not resolved here.
   or GT proposed something else.
 - Credential Store is the product name for secrets. The historical page and
   the legacy package still say Vault. They were not renamed.
+- Against intent already recorded for Hive, Swarm, and EVO OS, the audit of
+  EVO at `845047c3` did not find an Anchor Node runtime as a persistent
+  desktop process, a Swarm implementation, bidding, crash-resume of hive
+  tickets, or Pane Packs and cooperative suspend/restore. Those gaps stay in
+  T8. They are not new doctrine and they are not resolved.

@@ -160,7 +160,8 @@ Not resolved. Listed so a later technical review can see them.
 - EVOmind excludes aggregate user data. `availability.dart` still enables GU.
 - `WeightedSelection` requires a weighted choice. `MeshEngine.select` returns the first candidate.
 - Credential Store is the product name for secrets. The historical page and the legacy package still say Vault.
+- The audit of EVO at `845047c3` did not find an Anchor Node runtime as a persistent desktop process, a Swarm implementation, bidding, crash-resume of hive tickets, or Pane Packs and cooperative suspend/restore. `AliceAnchorResolver` is avatar pixel geometry. Those gaps are recorded in the recovery note. They are not resolved.
 
 ## Index
 
-The current rows are in `wiki/doctrine/index.md`. They are not waiting on a later append inside this wiki. The matching lsctech-wiki append is not done. See `COORDINATED_MIRROR_UPDATE.md` and `AUTHORITY_MAP.md`. Historical Hive, Swarm, Anchor, lease, and EVO OS intent is recovered in `HISTORICAL_DISTRIBUTED_AND_EVO_OS_RECOVERY.md` with implementation and validation still pending.
+The current rows are in `wiki/doctrine/index.md`. They are not waiting on a later append inside this wiki. The matching lsctech-wiki append is not done. See `COORDINATED_MIRROR_UPDATE.md` and `AUTHORITY_MAP.md`. Historical Hive, Swarm, Anchor, lease, and EVO OS intent is recovered in `HISTORICAL_DISTRIBUTED_AND_EVO_OS_RECOVERY.md`. The read-only EVO audit at `845047c3` is folded in as evidence. The gaps remain unresolved technical evaluation.
