@@ -44,25 +44,25 @@ them.
    retired). References across bases. Navigation must not widen access or
    execution authority. Personal, professional, client-specific, and
    organizational knowledge stay separated. No numeric relevance score.
-5. **Name the three vault responsibilities in contracts** without renaming
-   `EVOVault` or migrating data. Conversation-turn storage, disclosure of
-   secrets, and execution-evidence / manifest storage are different jobs
-   (`wiki/doctrine/Smart_Context_Storage_Boundaries.md`). U4 in the unresolved
-   register decides later whether they split.
-6. **Evidence governance, after U5.** Do not write the weighting contract
-   until the owner answers U5. The wiki rule is two factors. The legacy mesh
-   code is three factors, a static numeric table, a relevance counter that
-   stays at zero, a weighted `blend`, and a `select` that returns the first
-   candidate. None of those numbers is adopted here, and the formula is not
-   made adaptive. The audit's keep-versus-LoRA split is input to that
-   decision, not the decision. EVOmind's exclusion of aggregate user data is
-   the Phase One direction and was not found in code; it is a filter, not a
-   smaller coefficient (`wiki/doctrine/EVOmind_Aggregation_Exclusion.md`).
-   Hold U2 and U3 before any EVOmind evidence source or any federation client
-   is specified. Hold U6 before a Curator contract.
-7. **Do not implement past an unresolved decision.** U1 (EVE on the personal
-   harness) has to be answered before EVE is given Soul, Personality, or
-   Navigation residency.
+5. **Name the logical stores in contracts** without renaming `EVOVault` or
+   migrating data. Vault is original turns. Archive is hot-loadable compressed
+   topics. Credential Store is secrets and authentication material. Execution
+   storage is records, outputs, manifests, and evidence
+   (`wiki/doctrine/Smart_Context_Storage_Boundaries.md`). Physical layout is
+   technical evaluation, not an owner decision.
+6. **Evidence governance after the formula is approved.** The owner is leaning
+   toward `base × relevance × availability` and has not approved it. Do not
+   declare it canonical. Do not copy the recovered authority table in as an
+   approved constant, and do not make that table adaptive. Do not preserve the
+   relevance-count lock. The engine must be testable without a language model,
+   and deterministic weighting must not require inference. Categorical policies
+   stay separate from numeric blends until each recovered constraint is
+   reviewed. EVOmind's exclusion of aggregate user data is approved and is a
+   filter, not a coefficient. Hold the open EVOmind evidence questions before
+   any new EVOmind evidence source is specified.
+7. **Shared harness, different boundaries.** EVO, EXO, ECHO, and EVE share one
+   harness. Do not give EVE EVO's capabilities, knowledge, or deployment, and
+   do not weaken ECHO. No EVE visual form is specified.
 
 ## Later application enhancements
 
@@ -75,11 +75,12 @@ be written.
   intelligence. No readiness threshold until there is research. Not a reward.
 - Journal experience: read, read aloud, discuss, correct, add context, confirm,
   morning delivery of an entry that already exists, access from every
-  application.
-- Curator behavior, after U6. The HTTP compressor and Distiller in
-  Smart-Context-System are evidence of an existing prototype, not the selected
-  implementation. Archive maintenance stays the original job. Foreground
-  performance wins.
+  application. `User Journal System.md` and `Work Journal System.md` stay in
+  force. See `HISTORICAL_JOURNAL_RECOVERY.md`.
+- Curator behavior stays topic compression and Archive maintenance, with a
+  possible extension to Journal and knowledge bases where reliability permits.
+  `curator.js` and `distiller.js` are evidence, not the selected
+  implementation. Model and concurrency wait on technical evaluation.
 - Dynamic knowledge bases in use, including EVOlearn learning, research, and
   temporary bases, and reversible lifecycle transitions inside an authorized
   retention policy. Permanent deletion stays authorized.
@@ -94,8 +95,9 @@ be written.
   overlays. Permission-controlled, and not dependencies of the initial
   applications.
 - Collective learning for applications other than EVOmind's behavioral
-  understanding, only after U3 is decided. The on-device boundary for raw
-  personal adapters stays either way.
+  understanding is an engineering choice. Fly.io is not required. The
+  weighting engine does not depend on LoRA. EVOmind still excludes aggregate
+  user data.
 
 ## Explicitly out of this sequence
 

@@ -48,10 +48,10 @@ Records, not doctrine: this folder.
 | | |
 |---|---|
 | Affected | `wiki/doctrine/Alice Identity Doctrine.md`, `Single Alice Illusion.md`, `EVO Wiki — One Alice, Many Rooms.md`, `MOC Intelligence Identity.md`, `EVO_Permanent_Context_and_Navigation_Doctrine.md`, `EVO_Intelligence_Harness_Doctrine.md`, `EXO_1_Canonical_Doctrine.md`, `Echo_1_Canonical_Philosophy.md`, `ADR-002 - Authority Separation Doctrine (Alice vs EVE).md` |
-| Conflict | Alice Identity Doctrine says EVO's predecessor "reflects the user" ("you, but clearer"). Phase One says EVO is a distinct adaptive intelligence aligned with the individual. |
-| Superseded | Those reflection sentences, for current product doctrine only. The historical file is not edited. |
-| Retained | One intelligence across apps and devices. No authority over the person. Soul is LSC Tech-authored. Personality is user-defined, subordinate to Soul, and confers no execution authority. Four classes stay distinct. Historical "Alice" is not renamed in old pages. The founder may name his own EVO Alice. |
-| Not decided | Whether EVE shares the personal harness. Wiki harness text names three classes. Foundation ADR 0019 is Proposed and says four. U1. |
+| Conflict | Alice Identity Doctrine says the predecessor "reflects the user" ("you, but clearer"). The harness page named three classes. ADR 0019 is Proposed and says four. |
+| Superseded | Those reflection sentences, for current product doctrine only. The historical file is not edited. The three-class limit on the harness is superseded by the shared four-class harness. |
+| Retained | One intelligence across apps and devices. No authority over the person. Soul is LSC Tech-authored. Personality is user-defined, subordinate to Soul, and confers no execution authority. Four classes stay distinct. Historical "Alice" is not renamed in old pages. The founder may name his own EVO Alice. ECHO's limits and EVE's anonymity, rotation, isolation, and ADR-002 separation stay. No EVE visual form is invented. |
+| Decided | EVO, EXO, ECHO, and EVE share one underlying harness. Each keeps its own ownership, capability, authorization, knowledge, and deployment boundaries. Sharing the harness is not identical capability and not unrestricted access. |
 
 ## 2. Visual evolution
 
@@ -76,10 +76,11 @@ Records, not doctrine: this folder.
 | | |
 |---|---|
 | Affected | `wiki/doctrine/Alice Journal System.md`, `Journal Entry Schema.md`, `User Journal System.md`, `MOC Intelligence Identity.md`. Foundation ADR 0003. |
-| Conflict | `EVOmind — Adapter Behavior.md` treats an unchallenged pattern as confirmed. `User Journal System.md` can be read as a second Alice-owned journal whose challenge path replaces the entry. |
-| Superseded | Silence-as-confirmation. A peer User Journal beside the one EVO Journal. A replacement entry that drops the original interpretation. |
-| Retained | One user-scoped Journal (ADR 0003). Alice Journal System's first-person reflective voice, meaning-driven creation, and correction-does-not-delete-history. EVOmind Journal stays the individual's journal and is ECHO's source. Living Notes stay Connect knowledge. Prose may be regenerated from structured knowledge (ADR 0012). |
+| Conflict | `EVOmind — Adapter Behavior.md` treats an unchallenged pattern as confirmed. `MOC Intelligence Identity.md` cites `User Journal System.md` beside the user-owned EVOmind Journal. The User Journal page describes an Alice-maintained layer the user cannot directly edit. |
+| Superseded | Silence-as-confirmation, for current product doctrine. Nothing else in the User Journal or Work Journal specs. |
+| Retained | One user-scoped Journal (ADR 0003). Alice Journal System's first-person reflective voice, meaning-driven creation, and correction-does-not-delete-history. `User Journal System.md` and `Work Journal System.md` stay in force and are not retired. EVOmind Journal stays the individual's journal and is ECHO's source. Living Notes stay Connect knowledge. Prose may be regenerated from structured knowledge (ADR 0012). The comparison of unique functions is `HISTORICAL_JOURNAL_RECOVERY.md`. |
 | Evidence, not a decision | The only journal runtime found is `packages/domains/training/lib/src/training_journal_generator.dart`. Domain is always `training`. Alice voice. ADR 0003 and the EVOmind Journal have no runtime. That does not shrink the Journal to training. |
+| Not decided | Whether the MOC citation and the User Journal page are one store. P3. |
 
 ## 5. Knowledge reconciliation
 
@@ -95,11 +96,11 @@ Records, not doctrine: this folder.
 | | |
 |---|---|
 | Affected | `wiki/doctrine/EVO Vault Architecture.md`, `EVO — MemoryBrief and Conversation Memory.md`, `EVO_Permanent_Context_and_Navigation_Doctrine.md` |
-| Conflict | Three implementations use "vault" for three jobs. See `Smart_Context_Storage_Boundaries.md`. |
-| Superseded | Nothing by rename. Packages stay named as they are. |
-| Retained | Product direction: Vault is original turns, Archive is hot-loadable compressed topics, Smart Context is what is presented at inference. Journal and knowledge bases are not those components. |
-| Evidence | Legacy `packages/core/lib/src/vault/evo_vault.dart` stores encrypted credentials, not turns. Foundation `RecordKind` is `TURN`, `STEP_OUTPUT`, and `DERIVED_ARTIFACT` (audit: unused), plus `ContextManifest` and `StepExecutionEvidence`. Smart-Context-System `db.js` calls raw segments the vault and reads checkpoints as the archive. |
-| Not decided | Whether those stores later split. U4. |
+| Conflict | Three implementations use "vault" for different jobs. The historical page uses Vault for secrets. |
+| Superseded | Nothing by rename. Packages stay named as they are. `EVO Vault Architecture.md` is not renamed. |
+| Retained | Logical responsibilities: Vault is original turns, Archive is hot-loadable compressed topics, Credential Store is secrets and authentication material, execution storage is records, outputs, manifests, and evidence. Atomicity, ownership, authorization, persistence, and recovery stay. Journal and knowledge bases are not those components. |
+| Evidence | Legacy `packages/core/lib/src/vault/evo_vault.dart` stores encrypted credentials, not turns. Foundation `RecordKind` is `TURN`, `STEP_OUTPUT`, and `DERIVED_ARTIFACT` (audit: unused by the conversation runtime), plus `ContextManifest` and `StepExecutionEvidence`. Smart-Context-System `db.js` calls raw segments the vault and reads checkpoints as the archive. |
+| Not an owner question | Physical database organization. Technical evaluation. The earlier U4 is that item. |
 
 ## 7. Curator
 
@@ -108,9 +109,9 @@ Records, not doctrine: this folder.
 | Affected | No prior wiki Curator page. Marketing test records are not doctrine. |
 | Conflict | Owner conception is a local role. The only code found is an HTTP compressor. |
 | Superseded | Nothing historical in the wiki. |
-| Retained | Original job: compress topics and maintain the Archive, including concurrently with the primary EVO in the original conception. Internal role, not a fifth class. Implementation is unvalidated. Background work yields to foreground limits. |
+| Retained | Original job: compress topics and maintain the Archive. Possible extension to Journal and knowledge-base maintenance where reliability permits. Internal role, not a fifth class. |
 | Evidence | `packages/smart-context-daemon/src/curator.js` (`fallbackCuration`, `maxChars = 800`) and `distiller.js`. Legacy EVO does not call it. |
-| Not decided | U6. The 800-character fallback is not a product limit. |
+| Not an owner question | Model, concurrency, and transport. Technical evaluation. Reliability of the Journal and knowledge-base extension is research. |
 
 ## 8 and 9. Knowledge bases
 
@@ -126,43 +127,39 @@ Records, not doctrine: this folder.
 | | |
 |---|---|
 | Affected | `wiki/doctrine/EVOLoRA Mesh.md`, `Effective Weight.md`, `Authority vs Influence.md`, `EVOLORA_MESH_ARCHITECTURE.md`, `Cold Start Safety.md`, `User LoRA Silence Condition.md`, `Simple Template Weighting + Exploration.md`, `Shard Confidence Weighting.md`, `EVO — MemoryBrief and Conversation Memory.md` |
-| Conflict | Wiki: two factors, qualitative authority. Code: three factors, a static numeric table, a relevance counter that stays at 0, `blend` as a weighted average, `select` returning `candidates.first`. Cold Start Safety is not what the code does. Architecture page still describes ENF/VOICE and example scales; the mesh page and `lora_kind.dart` say ENF/VOICE were removed. |
-| Superseded | Nothing numeric, and not the two-factor rule. Choosing would be a guess. U5. |
-| Retained | Profiles do not create a second EVO or personality. User preference and safety are priorities and are not coefficients. The formula is not made adaptive. EVOlearn template thresholds and Swarm shard precedence stay in their own pages and are not generalized. MemoryBrief's 70/30 retrieval weights stay a historical implementation. On-device personal data versus deltas, and the open Fly.io question, stay as in the prior report §5 and `EVO_Intelligence_Sovereignty_and_Ecosystem_Services.md`. |
-| Evidence | Paths in `EVOLORA_MESH_WIKI_RECOVERY_NOTES.md`. Audit split, not an owner decision: four evidence classes, static table, three-factor product, role gates, numeric blend, and decision records can be stated without LoRA. llama.cpp scale, GGUF paths, and ENF/VOICE/META cannot. `lora_kind.dart` has U, T, GU, GT only. META was not found there. |
+| Conflict | Wiki: two factors, qualitative authority. Code: three factors, a static numeric table, a relevance counter that stays at 0, `blend` as a weighted average, `select` returning `candidates.first`. Cold Start Safety is not what the code does. Architecture page still describes ENF/VOICE and example scales; the mesh page and `lora_kind.dart` say ENF/VOICE were removed. `packages/mesh` `WeightedSelection` requires weighted selection. The test file describes an older API. |
+| Superseded | Nothing numeric. The relevance-count lock is a defect and is not a requirement. ENF, VOICE, META, GGUF paths, and llama.cpp scales are not the model-independent engine. Fly.io is not required. |
+| Retained | Profiles do not create a second EVO or personality. User preference and safety are priorities and are not coefficients. The authority table is not made adaptive. The full recovered table and each category's original constraint are in `EVOLORA_MESH_WIKI_RECOVERY_NOTES.md`, labeled historical recovered values. Intended cold start stays the wiki pages: global systems dominate until sufficient user data exists, and a silent source contributes zero. EVOlearn template thresholds, Swarm shard precedence, the readiness scorer, and MemoryBrief 70/30 stay in their own places. The engine must be testable without a language model. Deterministic weighting must require no inference. |
+| Not decided | Final approval of the three-factor formula. The owner is leaning toward it. Each categorical policy, reviewed one at a time. Missing-row contexts. P1. |
 
 ## 11. EVOmind aggregation
 
 | | |
 |---|---|
 | Affected | `wiki/doctrine/EVOmind — Signal Model.md`, `EVOmind — Adapter Behavior.md`, `EVOmind_Therapy_Mode_and_Research_Hypothesis.md`, `Alice-Limits.md`, `Reporting - Statistical Neutrality.md` |
-| Conflict | Phase One excludes aggregate user data from EVOmind's personalized behavioral understanding. The audit did not find that exclusion in prior doctrine or code. `availability.dart` still turns GU on. |
+| Conflict | The exclusion is approved. The audit did not find it in prior doctrine or code. `availability.dart` still turns GU on. |
 | Superseded | Reading "unchallenged" as confirmed, for current product doctrine. Not a reduced weight for aggregate data. |
-| Retained | Baseline-relative meaning (Signal Model). Alice-Limits clinical boundary. Therapy Mode as the owner's description on its page: local, session-scoped, one-way. The audit found no Therapy Mode runtime. The research hypothesis stays a hypothesis. EVE's cohort aggregates stay institution-side and are not an EVOmind feed. Prior-report EVE invariants (identity rotation, no central mapping key) stay. |
-| Not decided | U2. No page distinguishes established psychological knowledge, or a named professional's guidance, from aggregate EVO user data. |
+| Retained | Understanding through personal patterns, observations, context, history, and feedback. Baseline-relative meaning (Signal Model). Alice-Limits clinical boundary. Therapy Mode as the owner's description: local, session-scoped, one-way. No Therapy Mode runtime was found. The research hypothesis stays a hypothesis. EVE's cohort aggregates stay institution-side and are not an EVOmind feed. |
+| Not decided | Established psychological knowledge, a named professional's guidance, and tentative Therapy Mode observations. P2. No third evidence class. |
 
 ## Not changed, and why
 
-- Historical files under `wiki/doctrine/` that also live in `wiki/source-materials/mirrors/doctrine/` were not edited. Supersession is recorded in the new pages. Editing them would fork the lsctech-wiki identity.
-- `wiki/doctrine/index.md` was not given new rows. It matches the lsctech-wiki submodule pin. Rows for the new pages need a coordinated lsctech-wiki update. They are not appended here.
-- Nothing was copied into `wiki/source-materials/mirrors/doctrine/`. The new pages have no lsctech-wiki source. Copying them into the mirror would invent one.
-- `EVO-foundation`, legacy `EVO`, and `Smart-Context-System` were not modified. The foundation impact assessment and the code-level mesh port are separate passes.
+- Historical files under `wiki/doctrine/` that also live in `wiki/source-materials/mirrors/doctrine/` were not edited. Supersession of specific sentences is recorded in the authority map and the new pages.
+- Nothing was copied into `wiki/source-materials/mirrors/doctrine/`. The new pages have no lsctech-wiki source. Copying them into the mirror would invent one. The exact later update is `COORDINATED_MIRROR_UPDATE.md`.
+- `wiki/doctrine/index.md` was updated in this PR: an Authority section was added, and ten `current` rows were appended. Existing row cells were not rewritten. The lsctech-wiki index was not updated.
+- `EVO-foundation`, legacy `EVO`, and `Smart-Context-System` were not modified. No code was repaired. Conflicts between approved doctrine and the code are in the register.
 - Implementation specs, audit reports, and `SUPERTONIC_2_*` files were not promoted into doctrine.
 
-## Index rows to append later, not in this PR
+## Approved doctrine the code does not do
 
-When lsctech-wiki and this wiki are updated together, append these rows to
-`wiki/doctrine/index.md`. Do not rewrite existing rows.
+Not resolved. Listed so a later technical review can see them.
 
-| file | topic | source_path | last_checked | status |
-|---|---|---|---|---|
-| [[EVO_Identity_Doctrine.md]] | identity | — | 2026-12-01 | active |
-| [[EVO_Visual_Evolution_Doctrine.md]] | visual | — | 2026-12-01 | active |
-| [[EVO_Selective_Participation_Doctrine.md]] | participation | — | 2026-12-01 | active |
-| [[EVO_Journal_Doctrine.md]] | journal | — | 2026-12-01 | active |
-| [[EVO_Knowledge_Reconciliation_Doctrine.md]] | knowledge | — | 2026-12-01 | active |
-| [[EVO_Dynamic_Knowledge_Bases_Doctrine.md]] | knowledge | — | 2026-12-01 | active |
-| [[Smart_Context_Storage_Boundaries.md]] | smart-context | — | 2026-12-01 | active |
-| [[Curator_Cognitive_Role.md]] | curator | — | 2026-12-01 | active |
-| [[Application_Intelligence_Profiles.md]] | intelligence | — | 2026-12-01 | active |
-| [[EVOmind_Aggregation_Exclusion.md]] | evomind | — | 2026-12-01 | active |
+- Shared harness for four classes. The harness page says no code implements it.
+- Cold start lets global sources dominate. The relevance lock zeroes GU and GT.
+- EVOmind excludes aggregate user data. `availability.dart` still enables GU.
+- `WeightedSelection` requires a weighted choice. `MeshEngine.select` returns the first candidate.
+- Credential Store is the product name for secrets. The historical page and the legacy package still say Vault.
+
+## Index
+
+The ten current rows are in `wiki/doctrine/index.md`. They are not waiting on a later append inside this wiki. The matching lsctech-wiki append is not done. See `COORDINATED_MIRROR_UPDATE.md` and `AUTHORITY_MAP.md`.

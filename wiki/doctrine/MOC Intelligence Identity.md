@@ -130,22 +130,20 @@ this wiki or in `EVO-foundation` should conflate them.
 
 ## Shared architectural foundation
 
-All three classes in the EVO, EXO, and ECHO set operate through the **same
-harness** — the same identity architecture, governance primitives, and
-deterministic operational guarantees — with different capability boundaries
-layered on top, never three separate mechanisms. EVE is a fourth class, added
-above, and is not folded into that sentence. Whether EVE shares this harness
-is open. Foundation ADR 0019 is Proposed and says four classes share it. See
-`wiki/reconciliation/phase-one/UNRESOLVED_DECISION_REGISTER.md`. See `EVO_Intelligence_Harness_Doctrine.md (this wiki; EVO-foundation/EVO_INTELLIGENCE_HARNESS_DOCTRINE.md holds only its technical implications)` (model-
-independent intelligence identity; model replacement must not replace identity,
-invalidate acquired Talents, or expand execution authority) and
-`EVO_Permanent_Context_and_Navigation_Doctrine.md (this wiki; EVO-foundation/EVO_PERMANENT_CONTEXT_AND_NAVIGATION_DOCTRINE.md holds only its technical implications)` (the three
-permanently resident context components — Soul, Personality, Navigation — every
-one of the three classes carries, each within its own boundary; Soul's EVO-specific
-content includes protecting the user from inappropriate EXO actions, the
-concrete mechanism behind this document's own "EVO oversees authorized EXOs"
-relationship above). Both are canonical doctrine, not implementation records —
-no code implements either document yet.
+EVO, EXO, ECHO, and EVE operate through one underlying harness — the same
+identity architecture, governance primitives, and deterministic operational
+guarantees — with each class keeping its own governed ownership, capability,
+authorization, knowledge, and deployment boundaries. Sharing the harness does
+not imply identical capabilities or unrestricted access. EVE remains
+organization-owned, with anonymity, identity rotation, organizational
+isolation, and ADR-002 authority separation. No visual form for EVE is
+established. See `EVO_Intelligence_Harness_Doctrine.md` and
+`EVO_Identity_Doctrine.md`. See `EVO_Permanent_Context_and_Navigation_Doctrine.md` for Soul, Personality,
+and Navigation. Soul's EVO-specific content includes protecting the user from
+inappropriate EXO actions, which is the mechanism behind "EVO oversees
+authorized EXOs" above. A model swap does not replace identity, invalidate
+Talents, or expand execution authority. These pages are canonical doctrine.
+The harness page says no code implements that harness yet.
 
 ## Phase One
 

@@ -31,60 +31,64 @@ Personality still does not confer execution authority
 
 ## Evidence governance
 
-The wiki states one rule, in `Effective Weight.md` and `EVOLoRA Mesh.md`:
+The model-independent weighting engine is to be preserved. It must not depend
+on LoRA adapters, model-weight modification, GGUF layouts, or ENF, VOICE, and
+META.
 
-`effective_weight = authority_weight × relevance`
+The wiki states `effective_weight = authority_weight × relevance` in
+`Effective Weight.md` and `EVOLoRA Mesh.md`. The legacy engine at
+`845047c3e8eb1dfa99729c08ae4335007b651244` states
+`effectiveInfluence = baseWeight × relevance × availability`
+(`mesh_engine.dart` lines 29–47). Any zero factor forces influence 0.
 
-Relevance of zero means influence of zero. Those pages describe authority as
-high or medium. They do not publish a numeric authority table.
+The owner is leaning toward that three-factor product, because role and
+evidence eligibility matter for application profiles. That lean is not final
+approval. This page does not declare either formula canonical. The authority
+table is not made adaptive.
 
-The legacy mesh code states a different rule. At `ItIsYeBananaduck/EVO`
-`845047c3e8eb1dfa99729c08ae4335007b651244`,
-`flutter_app/lib/features/evolora_mesh/mesh_engine.dart` lines 29–47 set
-`effectiveInfluence = baseWeight × relevance × availability`.
-`policy_weights.dart` lines 13–56 hold `PolicyWeights.defaultWeights`, a static
-numeric table. This page does not copy that table and does not choose it over
-the wiki rule. The choice is
-`wiki/reconciliation/phase-one/UNRESOLVED_DECISION_REGISTER.md` item U5.
+`PolicyWeights.defaultWeights` (`policy_weights.dart` lines 13–56) is a static
+table of historical recovered values. The full table, the relevance formula,
+the role gates, the blend, and each category's original constraint are in
+`wiki/reconciliation/phase-one/EVOLORA_MESH_WIKI_RECOVERY_NOTES.md`. Those
+numbers are not approved constants. The relevance count that stays at 0 is an
+implementation defect. It is not a canonical requirement. Intended cold start
+remains `Cold Start Safety.md`: global systems dominate until sufficient user
+data exists, and a source with no relevant signal contributes zero even when
+its authority is high. The defect zeroes GU and GT as well, so that page does
+not happen in the code.
 
-Neither statement makes the formula adaptive. "Global rules fade as user
-confidence increases," in `Effective Weight.md`, describes relevance changing
-with evidence. It does not authorize a second formula.
+The eventual engine must be independently testable without a language model.
+Deterministic weighting must require no inference. That is a requirement on
+the engine. It is not an implementation, and this page does not write one.
 
-The recovery, with paths, is
-`wiki/reconciliation/phase-one/EVOLORA_MESH_WIKI_RECOVERY_NOTES.md`. The audit's
-keep-versus-LoRA split recorded there is evidence, not an owner decision. In
-short:
+Categorical decisions are a separate mechanism from numeric weighted averages.
+`MeshEngine.select` returns `candidates.first`. `packages/mesh`
+`WeightedSelection` requires weighted selection. That gap is a defect. It does
+not make "highest weight" the rule for every category. Each recovered category
+constraint is in the notes for review.
 
-- The wiki states two factors. The code states three. This page does not
-  choose. Both are model-independent in the sense that neither sentence
-  requires a LoRA file. The historical engine that ran the three-factor product
-  was a LoRA mesh. U5 holds the choice.
-- Illustrative stack scales in `EVOLORA_MESH_ARCHITECTURE.md` (for example 0.7
-  and 0.3) are an example, not a numeric rule. The static table in
-  `policy_weights.dart` is also not copied.
-- `Simple Template Weighting + Exploration.md` is an EVOlearn template-selection
-  constraint with its own existing thresholds. Those thresholds stay in that
-  page. They are not generalized into this formula.
-- `Shard Confidence Weighting.md` is a Swarm merge rule. It is a different
-  mechanism.
+In short:
+
+- User preference and safety stay priorities. They are not coefficients.
+- Illustrative scales in `EVOLORA_MESH_ARCHITECTURE.md` (for example 0.7 and
+  0.3) are an example, not this table.
+- `Simple Template Weighting + Exploration.md` keeps its EVOlearn thresholds
+  on that page.
+- `Shard Confidence Weighting.md` is a Swarm merge rule.
 - `EVO — MemoryBrief and Conversation Memory.md` records a 70/30 hybrid
-  retrieval implementation. That is historical conversational retrieval, not
-  this formula.
-- EVOmind does not apply aggregate user data at a reduced weight. It excludes
-  that data from personalized behavioral understanding
+  retrieval implementation. That is historical conversational retrieval.
+- The readiness scorer in legacy EVO is EVOtraining readiness. It is not this
+  table. Deload is not treated as an ordinary working pattern
+  (`Alice Journal System.md`).
+- EVOmind excludes aggregate user data. It does not down-weight it
   (`EVOmind_Aggregation_Exclusion.md`).
 
-The objective is model-independent evidence governance that can run on Apple
-Foundation Models and on other local providers. `EVO_Intelligence_Harness_Doctrine.md`
-already says a model swap does not replace identity, invalidate Talents, or
-expand authority. A profile is subject to that rule.
+`Cold Start Safety.md` adds no numeric definition of sufficient, and this page
+adds none.
 
-`Cold Start Safety.md` says global systems dominate until sufficient user data
-exists. The mesh code does not do that: its relevance count stays at zero, so
-influence stays at zero. `User LoRA Silence Condition.md` says a user adapter
-with no relevant signal contributes nothing. How cold start should behave is
-part of U5. This page adds no threshold for "sufficient."
+A profile still does not create another EVO. A model swap does not replace
+identity, invalidate Talents, or expand authority
+(`EVO_Intelligence_Harness_Doctrine.md`).
 
 ## Related
 

@@ -23,8 +23,10 @@ package or write path is claimed to exist.
 product description of this Journal (there called the Alice Journal): Alice-owned
 cognition, first person, about the individual, not authored by the individual,
 distinct from EVOmind conversational journaling and from Connect Living Notes.
-Those pages stay as written. Where this page and those pages disagree, this page
-is current product doctrine.
+Those pages stay as written. Where this page and those two pages disagree, this
+page is current product doctrine. That sentence does not cover
+`User Journal System.md` or `Work Journal System.md`. Those two specs stay in
+force. See `wiki/reconciliation/phase-one/HISTORICAL_JOURNAL_RECOVERY.md`.
 
 ## What the Journal is
 
@@ -73,12 +75,19 @@ correction, and the current understanding. Logs and other evidence stay as
 evidence. A correction changes interpretation. It does not rewrite the event,
 and it does not erase the original interpretation.
 
-`User Journal System.md` describes a durable-observation store whose challenge
-path is "a new or replacement entry" and whose user "may not directly edit
-entries." That store is not a second EVO Journal. Its rule against writing
-one-off noise is retained as a write constraint on this Journal. A replacement
-that leaves only the replacement, and drops the original interpretation, is
-superseded.
+`User Journal System.md` describes a durable-observation layer Alice
+maintains about the individual. The user may view, delete, and challenge, and
+may not directly edit. A challenge revises that layer by a new or replacement
+entry, and the reasoning failure is logged in the Work Journal. That spec
+remains in force. It is not retired, and it is not declared a duplicate of
+this Journal. `Work Journal System.md` remains in force: Connect-owned memory
+of how to do work, explicitly not a memory of who the user is. The comparison,
+and the functions that would be lost if either spec were dropped, is
+`wiki/reconciliation/phase-one/HISTORICAL_JOURNAL_RECOVERY.md`.
+
+`MOC Intelligence Identity.md` cites `User Journal System.md` in the paragraph
+that identifies the user-owned EVOmind Journal. That citation stays. This page
+does not decide the citation and the User Journal page are the same store.
 
 ## Confirmation
 
@@ -142,6 +151,7 @@ understanding is not required to be a LoRA adapter. See
 - [[Alice Journal System.md]]
 - [[Journal Entry Schema.md]]
 - [[User Journal System.md]]
+- [[Work Journal System.md]]
 - [[MOC Intelligence Identity.md]]
 - [[EVOmind_Canonical_Definition.md]]
 - [[Living Notes — Connect Knowledge System.md]]

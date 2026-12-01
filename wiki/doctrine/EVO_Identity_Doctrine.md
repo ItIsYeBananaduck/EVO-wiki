@@ -69,26 +69,31 @@ does not add a third layer of values, and it does not move authority out of Soul
 
 ## The four classes
 
-Relationship map: `MOC Intelligence Identity.md`. This page does not restate each
-class.
+Relationship map: `MOC Intelligence Identity.md`.
 
-- **EVO** — the one persistent personal intelligence. Always local. This page.
-- **EXO** — specialized intelligence created within EVO OS, overseen by EVO.
-  `EXO_1_Canonical_Doctrine.md`. Permanent orb. No character evolution.
-- **ECHO** — authorized legacy derived from a specific individual's EVO.
-  `Echo_1_Canonical_Philosophy.md` and its companions, plus
-  `Echo_5_Visual_and_Execution_Supplement.md`. Echo reflects. It does not evolve
+EVO, EXO, ECHO, and EVE share one underlying intelligence harness. Each class
+keeps its own governed ownership, capability, authorization, knowledge, and
+deployment boundaries. Sharing the harness does not give them identical
+capabilities or unrestricted access.
+
+- **EVO** remains individual-owned. Always local. This page.
+- **EXO** remains a delegated specialist, created within EVO OS and overseen by
+  EVO. `EXO_1_Canonical_Doctrine.md`. Permanent orb. No character evolution.
+- **ECHO** remains a preserved legacy intelligence without ongoing knowledge
+  acquisition or execution authority. `Echo_1_Canonical_Philosophy.md` and
+  `Echo_5_Visual_and_Execution_Supplement.md`. It reflects. It does not evolve
   and it does not continue the living EVO.
-- **EVE** — organization-owned evaluation, analytics, and reporting.
-  `ADR-002 - Authority Separation Doctrine (Alice vs EVE).md` (Status: Accepted).
-  Institution-aligned. No unrestricted access to an individual's EVO identity or
-  private knowledge.
+- **EVE** remains organization-owned and operates within authorized
+  organizational infrastructure.
+  `ADR-002 - Authority Separation Doctrine (Alice vs EVE).md` (Status:
+  Accepted). Anonymity, identity rotation, organizational isolation, and
+  ADR-002 authority separation stay. No unrestricted access to an individual's
+  EVO identity or private knowledge. No visual form is defined for EVE here.
 
-`EVO_Intelligence_Harness_Doctrine.md` states the shared harness for EVO, EXO,
-and ECHO. `EVO-foundation` ADR 0019 (Status: Proposed, at the pinned foundation
-revision) says all four classes share that harness. Those two statements are not
-collapsed here. The difference is recorded in
-`wiki/reconciliation/phase-one/UNRESOLVED_DECISION_REGISTER.md`.
+The earlier disagreement between the three-class harness text and foundation
+ADR 0019 is closed. ADR 0019's status on the foundation revision is still
+Proposed. The product decision is this section. ECHO's limits and EVE's
+separation are not weakened by the shared harness.
 
 ## Related
 

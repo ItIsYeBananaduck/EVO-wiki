@@ -75,29 +75,34 @@ discipline this research program's provider-evaluation rounds already establishe
 — this doctrine does not grant a pass to skip that evaluation for a future model
 swap.
 
-## EVO, EXO, ECHO — distinct classes, shared foundation, different boundaries
+## EVO, EXO, ECHO, and EVE — one harness, different boundaries
 
-Per ADR 0019 and `MOC Intelligence Identity.md`: all three identity classes sit on
-the **same** harness (the same identity architecture, the same governance
-primitives, the same deterministic operational guarantees) — this is what "shared
-architectural foundation" means, concretely, not a loose analogy. What differs
-between them is their **capability boundary**, enforced by the same kind of
-harness mechanism in each case, not by three different mechanisms:
+EVO, EXO, ECHO, and EVE sit on one underlying intelligence harness: the same
+identity architecture, governance primitives, and deterministic operational
+guarantees. Sharing that harness does not give them identical capabilities or
+unrestricted access. Each class keeps its own governed ownership, capability,
+authorization, knowledge, and deployment boundaries. The boundary is enforced
+by that harness, not by a separate mechanism per class.
 
-- **EVO**: always-local inference; unrestricted (within its own owner's
-  authorization) knowledge accumulation; oversees EXOs.
-- **EXO**: local or explicitly-authorized external inference; harness-restricted
-  knowledge/execution scope; no intimate personal knowledge.
-- **ECHO**: no live inference-sourcing question at all in the same sense (it
-  reflects over already-compiled material); harness-enforced prohibition on
-  external action, new knowledge acquisition, and communication with any other
-  identity.
+- **EVO**: individual-owned. Always-local inference. Knowledge accumulation
+  within its owner's authorization. Oversees EXOs.
+- **EXO**: a delegated specialist. Local inference, or external inference only
+  when explicitly authorized. Harness-restricted knowledge and execution. No
+  intimate personal knowledge.
+- **ECHO**: a preserved legacy intelligence. No ongoing knowledge acquisition,
+  no execution authority, no communication with any other identity. It reflects
+  over already compiled material.
+- **EVE**: organization-owned. Operates within authorized organizational
+  infrastructure. Anonymity, identity rotation, organizational isolation, and
+  ADR-002 authority separation stay. EVE does not receive an individual's
+  private EVO knowledge by sharing the harness. No visual form for EVE is
+  stated here.
 
 ## Phase One
 
-This page still names three classes. EVE's membership is not decided here.
-`wiki/reconciliation/phase-one/UNRESOLVED_DECISION_REGISTER.md` item U1.
-`EVO_Identity_Doctrine.md` states the one-EVO rule this harness has to carry.
+The shared harness is decided. `EVO_Identity_Doctrine.md` states the one-EVO
+rule and the class boundaries this harness has to carry. ECHO's limits and
+EVE's separation are not weakened.
 
 ## Related
 

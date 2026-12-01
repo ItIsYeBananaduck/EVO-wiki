@@ -36,10 +36,9 @@ authorization.
 The Curator is an internal cognitive role. It is not a fifth intelligence class
 and it is not a separate persistent identity beside EVO, EXO, ECHO, and EVE.
 
-Its implementation may be deterministic operations, a specialized local model,
-or scheduled inference on the primary model. Which of those is suitable is a
-validation question. This page does not select one, and it does not select a
-model.
+Its implementation, including model, concurrency, and whether the work is
+deterministic operations or scheduled inference, is an engineering evaluation.
+This page does not select one.
 
 Background maintenance respects foreground performance and the device's
 resource limits. It does not extend knowledge-base relevance merely by
@@ -50,29 +49,24 @@ inspecting it (`EVO_Dynamic_Knowledge_Bases_Doctrine.md`).
 The audit found a Curator only in `ItIsYeBananaduck/Smart-Context-System`
 `b9692ebe0c63865cd2a72e18528dcd7ef00acdf8`:
 
-- `packages/smart-context-daemon/src/curator.js` — an HTTP compressor
-  (`OpenAICompatibleProvider` calls `fetch`). If the provider chain is
-  exhausted, `fallbackCuration` keeps at most 800 characters of the segment
-  (`maxChars = 800`). That 800 is the fallback in that file. This page does
-  not adopt it as a product limit.
+- `packages/smart-context-daemon/src/curator.js` — an HTTP compressor.
+  If the provider chain is exhausted, `fallbackCuration` keeps at most 800
+  characters of the segment (`maxChars = 800`). That 800 is the fallback in
+  that file. This page does not adopt it as a product limit.
 - `packages/smart-context-daemon/src/distiller.js` — `Distiller` reads
-  checkpoints and vault segments into a `knowledge_store`. Its confidence
-  numbers stay in that file. They are not doctrine.
+  checkpoints into a `knowledge_store`. Its confidence numbers stay in that
+  file. They are not doctrine.
 
 A code search of legacy EVO at `845047c3e8eb1dfa99729c08ae4335007b651244` did
-not find a Curator call. The only hits were unrelated text. Legacy EVO does
-not call this Curator.
+not find a Curator call. Legacy EVO does not call this Curator. Marketing test
+records are not doctrine.
 
-No wiki Curator page existed before this one. The marketing test records
-(`wiki/marketing/smart-context-test-record.md`,
-`wiki/marketing/smart-context-test-record-2026-08-21-first-trial.md`) describe
-a cloud-model trial. They are not doctrine.
-
-The owner conception preserved above is a local role. The code that exists is
-an HTTP compressor in another repository. Which of those a later contract
-starts from is unresolved
-(`wiki/reconciliation/phase-one/UNRESOLVED_DECISION_REGISTER.md`). This page
-does not pick a model or a transport.
+That compressor is preserved as implementation evidence of topic compression
+and Archive maintenance. It is not selected. Model, concurrency, and transport
+are engineering evaluation, in the technical section of
+`wiki/reconciliation/phase-one/UNRESOLVED_DECISION_REGISTER.md`. Whether the
+role is reliable enough to maintain the Journal and knowledge bases is a
+research question there. This page does not pick a model.
 
 ## Related
 

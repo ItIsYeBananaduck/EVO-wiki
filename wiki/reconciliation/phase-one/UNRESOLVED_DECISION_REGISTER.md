@@ -1,167 +1,215 @@
 ---
-title: "Phase One unresolved decision register"
+title: "Phase One decision register"
 type: page
 tags: ['evo', 'reconciliation']
 updated: 2026-12-01
 ---
 
-# Unresolved decision register
+# Decision register
 
-Only questions this reconciliation could not settle without guessing. Each one
-blocks a later contract or would change a boundary. Research tasks the owner
-already deferred, and open questions already written on a canonical page that
-this round did not reopen, are listed at the end so they are not mistaken for
-new decisions.
+Three categories only. Product doctrine is what still needs the owner.
+Technical architecture is engineering evaluation. Research is empirical
+validation. Physical database layout, model selection, concurrency, schema
+design, and a numeric visual-evolution threshold are not owner questions.
 
-Pinned revisions: `wiki/reconciliation/phase-one/RECONCILIATION_MATRIX.md`.
+Closed by the owner on 1:17 PM CT, 1 December 2026, and no longer open:
 
-## U1. Does EVE share the personal intelligence harness?
+- Shared harness for EVO, EXO, ECHO, and EVE, each class keeping its own
+  boundaries. The earlier U1 is closed.
+- Fly.io is not needed. "Whether Fly.io remains the backend" is not an open
+  question. The historical sentence in `EVOLORA_MESH_ARCHITECTURE.md` still
+  names Fly.io. That file was not edited.
+- EVOmind excludes aggregate user data from personalized behavioral
+  interpretation. Exclude, do not down-weight.
+- Vault, Archive, Credential Store, and execution storage are logical
+  responsibilities. They are not approved physical databases or package names.
+- User Journal System and Work Journal System are not superseded and not retired.
+- The relevance-count lock is a defect, not a requirement.
+- Adaptive intelligence does not depend on LoRA, GGUF layouts, or ENF, VOICE,
+  and META.
 
-`wiki/doctrine/EVO_Intelligence_Harness_Doctrine.md` and
-`wiki/doctrine/EVO_Permanent_Context_and_Navigation_Doctrine.md` describe the
-shared harness, Soul, Personality, and Navigation for EVO, EXO, and ECHO.
+Conflicts between these decisions and the code are listed at the end. They are
+not resolved.
 
-`EVO-foundation` `docs/adr/0019-evo-exo-echo-identity-doctrine.md` (Status:
-**Proposed**, revision `90fe93ea90ae83247e5f3449807e14581a6cd355`) says all four
-classes, including EVE, share that harness and `EVO_IDENTITY_ARCHITECTURE.md`.
+## 1. Product doctrine requiring owner decisions
 
-`wiki/doctrine/ADR-002 - Authority Separation Doctrine (Alice vs EVE).md`
-(Status: Accepted) keeps EVE institution-aligned and structurally distinct.
-`wiki/doctrine/EVO_Intelligence_Sovereignty_and_Ecosystem_Services.md` gives EVE
-organization-controlled hosting, which is a different hosting category from
-the individual's local EVO.
+### P1. Weighting formula, not yet canonical
 
-Phase One reconciles EVE as the fourth class and does not move it onto the
-personal harness. Owner confirmation is required before a foundation contract
-treats EVE as a harness peer of EVO.
+The owner is leaning toward `base × relevance × availability` because role and
+evidence eligibility matter for application profiles. That is not final
+approval. The two-factor wiki rule remains the wiki statement. The static
+authority table is shown for review in
+`EVOLORA_MESH_WIKI_RECOVERY_NOTES.md` as historical recovered values. It is not
+approved as the canonical table, and it is not to be made adaptive.
 
-## U2. What may inform EVOmind besides the individual's own data?
+Still for the owner, after that review:
 
-`wiki/doctrine/EVOmind_Aggregation_Exclusion.md` excludes aggregate EVO user
-data from personalized behavioral, physiological, and emotional understanding.
-It does not assign that data a reduced weight.
+- Whether the three-factor product becomes the canonical rule.
+- Whether the recovered table, unchanged, becomes the authority table.
+- Each categorical policy in that note, one at a time. Highest weight is not
+  assumed to be the right rule for every category. Weekly overload's live
+  label, safety's similarity sort, and deload's STOP/CONTINUE path are
+  recovered constraints, not approved doctrine.
+- `nutritionAdjust`, `recoveryGuidance`, and `generalQuery` have no table row,
+  so base weight is 0. No original constraint was found. Whether that absence
+  is the policy is open. `planEnvelopeApply` and `planPublishSchedule` have
+  rows and no caller. No constraint was invented for them.
 
-No reviewed doctrine page distinguishes that exclusion from:
+The eventual engine must be independently testable without a language model.
+Deterministic weighting must require no inference. That requirement is decided.
+The implementation is not.
 
-- established psychological knowledge (a body of professional literature)
-- guidance from the individual's own professional
+### P2. What may inform EVOmind besides the individual's own data
 
-`wiki/doctrine/Alice-Limits.md` still forbids diagnosis, clinical advice, and
-acting as a therapist. That limit does not answer whether non-clinical use of
-established knowledge or of a named professional's guidance is allowed.
-`wiki/doctrine/EVOmind_Therapy_Mode_and_Research_Hypothesis.md` records Therapy
-Mode as local, session-scoped, and one-way, and records the baseline hypothesis
-as a hypothesis. It also does not draw this distinction.
+Aggregate EVO user data is excluded. That part is decided.
 
-Until the owner answers, implementations must exclude aggregate user data and
-must not invent a third evidence class.
+Still open, and not a third evidence class:
 
-## U3. Fly.io and LoRA federation, carried forward
+- Established psychological knowledge, as a body of professional literature.
+- Guidance from the individual's own professional.
+- Tentative Therapy Mode observations.
 
-`wiki/doctrine/EVOLORA_MESH_ARCHITECTURE.md` places weekly aggregation of user
-deltas on Fly.io. `wiki/doctrine/EVO_Intelligence_Sovereignty_and_Ecosystem_Services.md`
-records the conflict and leaves it open: whether Fly.io remains the backend,
-and whether LoRA weight-delta federation remains the mechanism under the
-model-independent harness.
+Constraints that already exist and are not an answer to those three:
 
-The prior-round report `EVO-foundation/EVO_DOCTRINE_RECONCILIATION_REPORT.md` §5
-reported the same conflict and did not resolve it. Phase One does not resolve
-it. EVOmind's exclusion of aggregate user data does not decide the mechanism
-other applications may use.
+- `Alice-Limits.md` lines 21–26: no diagnosis, no clinical advice, no
+  relationship blame, no coaching "how to respond," no acting as a therapist.
+- `EVOmind — Signal Model.md` lines 29–35: signals do not define meaning.
+  Meaning comes from baseline comparison, context, and user feedback. Lines
+  64–66: baseline is a rolling, confidence-weighted model of the user's normal,
+  with no formula. Lines 155–163: deviation is relative to that baseline.
+  Lines 228–235: do not treat derived signals as truth, do not train on
+  unresolved ambiguity, do not override the user with a signal inference.
+- `EVOmind — Adapter Behavior.md` lines 64–72 and 197–203: no adaptation on raw
+  signals, unresolved ambiguity, or a single emotional event. User correction
+  overrides interpretation. The adapters it describes are LoRA-style. No code
+  for them was found. Silence is not confirmation
+  (`EVO_Journal_Doctrine.md`).
+- `EVOmind_Therapy_Mode_and_Research_Hypothesis.md` lines 18–33: local,
+  session-scoped, one-way to a therapist, still bound by Alice-Limits, no
+  runtime, and the page does not authorize implementation. Lines 37–48: the
+  baseline hypothesis is not a validated physiological-to-emotional mapping.
 
-## U4. One store or several, behind the word "vault"
+### P3. User Journal System and the MOC citation
 
-`wiki/doctrine/Smart_Context_Storage_Boundaries.md` names the product
-responsibilities and cites three implementations that already use the word:
+`User Journal System.md` describes an Alice-maintained durable-observation
+layer the user cannot directly edit. `MOC Intelligence Identity.md` cites that
+file in the paragraph that defines the user-owned EVOmind Journal. Both stay.
+They are not collapsed. Whether those two descriptions are one store is open.
+`Work Journal System.md` stays in force as Connect-owned work learning. It is
+not an open retirement question. The comparison is
+`HISTORICAL_JOURNAL_RECOVERY.md`.
 
-- Legacy `packages/core/lib/src/vault/evo_vault.dart`: encrypted credentials,
-  not turns.
-- Foundation `EVOVault`: `TURN`, `STEP_OUTPUT`, `DERIVED_ARTIFACT` (audit:
-  unused), plus `ContextManifest` and `StepExecutionEvidence`. Broader than
-  original turns.
-- Smart-Context-System `db.js`: raw segments called vault, checkpoints read
-  as the archive.
+### P4. EXO governance the EXO page already left open
 
-Terminology clarification is decided by that page. What is not decided is
-whether a later design should split them into separate stores or keep them as
-namespaces inside the existing package. This round does not authorize a rename,
-a migration, or an abstraction change.
+Who authorizes explicitly external inference, at what granularity, and the
+policy for creating and revoking an EXO. The mechanism that records it is
+technical, below. `EXO_1_Canonical_Doctrine.md` does not answer these.
 
-## U5. Which mesh behavior is the evidence contract?
+### P5. ECHO loss-of-cognitive-function activation
 
-Not an owner decision yet. The wiki and the legacy code disagree, and the code
-disagrees with itself. This reconciliation does not pick, and it does not copy
-the numeric table into doctrine.
+The trigger remains the open question in
+`EVO-foundation/EVO_ECHO_FOUNDATION_CONFLICTS.md`, referenced from
+`Echo_5_Visual_and_Execution_Supplement.md`. This round does not invent it.
 
-Wiki, `wiki/doctrine/Effective Weight.md` and `wiki/doctrine/EVOLoRA Mesh.md`:
-`effective_weight = authority_weight × relevance`. Authority is high or medium.
-No numeric table.
+## 2. Technical architecture requiring engineering evaluation
 
-Code, legacy EVO `845047c3e8eb1dfa99729c08ae4335007b651244`:
+### T1. Physical storage
 
-- `flutter_app/lib/features/evolora_mesh/mesh_engine.dart` lines 29–47:
-  `effectiveInfluence = baseWeight × relevance × availability`.
-- `policy_weights.dart` lines 13–56: `PolicyWeights.defaultWeights` is a static
-  numeric table for U, T, GU, and GT. The numbers stay in that file.
-- `relevance.dart`: `k` defaults to 20; count 0 returns 0; otherwise
-  `min(1, log(1+count)/log(1+k))`.
-- `decision_log_store.dart` `countBy`: 30-day lookback, and a record counts
-  only when that kind's `effectiveInfluence` is already greater than 0.
-  A start at zero therefore stays at zero. Adapters do not acquire influence
-  through this counter.
-- `Cold Start Safety.md` says global systems dominate until user data exists.
-  That is not what this code does. Nothing in the engine becomes the global
-  default when every influence is zero.
-- `availability.dart` lines 46–86: availability is 0 or 1 from the account
-  role.
-- `blend` is a weighted average of parameter suggestions by
-  `effectiveInfluence`.
-- `select` returns `candidates.first` on both sides of its influence check.
-  `decide` still writes a rationale naming the contribution with the highest
-  influence, and returns that first candidate.
+Vault (original turns), Archive (hot-loadable compressed topics), Credential
+Store (secrets and authentication material), and execution storage (records,
+outputs, inference manifests, evidence) are logical responsibilities.
+`Smart_Context_Storage_Boundaries.md`. Whether they become separate databases,
+namespaces, or stay inside the existing `EVOVault` package is an engineering
+evaluation. This register does not authorize a rename, a migration, or a
+contract change. Atomicity, ownership, authorization, persistence, and recovery
+stay.
 
-The audit's note that four evidence classes, the static table, the product of
-three factors, the role gates, the numeric blend, and the decision records can
-exist without LoRA — and that llama.cpp scales, GGUF paths, and ENF/VOICE/META
-cannot — is a portability classification. It is not a choice of formula.
+The earlier U4, as an owner question about physical split, is closed by moving
+here.
 
-Questions inside this one item, all still open:
+### T2. Curator implementation
 
-- Two factors, as the wiki states, or three, as `buildContributions` states?
-- Does the static table become the authority table, or stay historical code?
-- What should cold start do, given the counter never leaves zero and the wiki
-  says global systems dominate?
-- Is the decision rule `blend`, or `candidates.first`?
+The role is decided: internal, not a class; topic compression and Archive
+maintenance; possible extension to Journal and knowledge-base maintenance where
+reliability permits. `curator.js` and `distiller.js` are evidence. Model,
+concurrency, transport, and whether a later build starts from that HTTP
+compressor are engineering evaluation. The earlier U6 is this item, not an
+owner-doctrine question. No genuine product question remains beyond the role
+already stated.
 
-## U6. Which Curator is the starting point?
+### T3. Aggregation mechanism that is not Fly.io and not LoRA
 
-`wiki/doctrine/Curator_Cognitive_Role.md` preserves the owner conception: a
-local role that compresses topics and maintains the Archive, not a fifth
-intelligence. The only implementation the audit found is
-`packages/smart-context-daemon/src/curator.js` in Smart-Context-System
-`b9692ebe0c63865cd2a72e18528dcd7ef00acdf8`, an HTTP compressor with an 800-character
-truncation fallback, plus `distiller.js`. Legacy EVO does not call it.
+Fly.io is not needed. LoRA weight-delta federation, GGUF layouts, and
+llama.cpp scales are not the weighting engine. If some applications other than
+EVOmind still aggregate derived signals, the mechanism is an engineering
+choice and must not require LoRA. Raw personal conversation and the EVOmind
+exclusion are not reopened here. The on-device boundary for raw personal
+material remains the historical privacy statement in
+`EVO_Intelligence_Sovereignty_and_Ecosystem_Services.md` until an engineering
+review proposes a replacement. This round does not design that replacement.
 
-Whether a later contract starts from that HTTP prototype, from the local-role
-conception, or from neither until a validation pass, is open. The 800-character
-fallback is not adopted here.
+### T4. Mesh defects to repair only after P1
 
-## Already open elsewhere, not re-asked
+`MeshEngine.select` returns `candidates.first`. `packages/mesh`
+`WeightedSelection` requires weighted selection. The relevance count stays 0,
+so cold start does not let global sources dominate. Those are defects against
+the intended architecture in the recovery notes. Repairing them is
+implementation. It waits on P1, and it is not done in this repository.
 
-These remain open because their own pages left them open. Phase One does not
-close them and does not add a second question.
+### T5. Harness, authorization machinery, and schema
 
-- EXO harness enforcement, external-inference authorization, and EXO lifecycle:
-  `wiki/doctrine/EXO_1_Canonical_Doctrine.md`
-- ECHO loss-of-cognitive-function activation, and the named-model training
-  stack as a candidate for supersession:
-  `EVO-foundation/EVO_ECHO_FOUNDATION_CONFLICTS.md`, referenced from
-  `wiki/doctrine/Echo_5_Visual_and_Execution_Supplement.md` and
-  `wiki/doctrine/MOC Intelligence Identity.md`
-- A token budget for Soul, Personality, and Navigation: named as unfrozen in
-  `wiki/doctrine/EVO_Permanent_Context_and_Navigation_Doctrine.md`
-- Curator starting point: asked once, as U6. The page does not also pick a
-  model.
-- A numeric definition of "sufficiently broad and deep" visual-evolution
-  understanding: the owner directed that no threshold be set without research
-  (`wiki/doctrine/EVO_Visual_Evolution_Doctrine.md`)
+One harness is decided. The code that enforces each class's boundary, the
+record shape for journal confirmation, knowledge identity, and EXO
+authorization storage, and any token budget for Soul, Personality, and
+Navigation, are engineering. No token number is set. EVE is not given EVO's
+capabilities by sharing the harness.
+
+### T6. Named-model stacks
+
+ECHO's historical model-vendor training stack, and any remaining Qwen-specific
+path, are implementation. The weighting engine does not depend on them.
+
+## 3. Research questions requiring empirical validation
+
+### R1. Visual-evolution readiness
+
+No numeric threshold. "Sufficiently broad and deep" is not defined by a count
+of applications, a subscription tier, elapsed time, or a Journal length.
+Setting a threshold requires research. It is not an owner guess.
+
+### R2. "Sufficient user data" for cold start
+
+The intended rule is qualitative: global systems dominate until sufficient
+user data exists, and a source with no relevant signal contributes zero.
+The number that would count as sufficient is not in the wiki and is not
+invented. The code's lock at zero is a defect (T4), not a research result.
+
+### R3. Therapy Mode hypothesis
+
+Personal baselines may interpret emotional state differently from population
+correlations. The Therapy Mode page says this is not a validated mapping.
+Testing it, if authorized later, is research. Tentative observations from that
+work stay inside P2 until the owner decides their status. No runtime is
+authorized by this register.
+
+### R4. Curator reliability for Journal and knowledge bases
+
+Whether the role is reliable enough to maintain the Journal and knowledge
+bases is an empirical question. The product permission to do so where
+reliability permits is already stated. This item does not pick a model.
+
+## Approved doctrine the code does not implement
+
+Recorded for the later technical review. Not resolved here.
+
+- Four classes share one harness. `EVO_Intelligence_Harness_Doctrine.md` says
+  no code implements that harness yet.
+- Cold start should let global sources dominate. The relevance lock zeroes
+  GU and GT as well.
+- EVOmind excludes aggregate user data. `availability.dart` lines 46–86 still
+  sets GU to 1 for the roles in the recovery notes.
+- Categorical decisions have their own constraints. `decide` still returns the
+  first candidate, so weekly overload's live label is the U rule even when GU
+  or GT proposed something else.
+- Credential Store is the product name for secrets. The historical page and
+  the legacy package still say Vault. They were not renamed.

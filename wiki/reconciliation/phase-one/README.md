@@ -15,9 +15,12 @@ Accepted product doctrine from this round lives in the new and updated pages
 under `wiki/doctrine/` named by [[RECONCILIATION_MATRIX.md]].
 
 - [[RECONCILIATION_MATRIX.md]] — affected documents, conflicts, superseded requirements, retained doctrine, pinned revisions
-- [[UNRESOLVED_DECISION_REGISTER.md]] — ambiguities that still need the owner
+- [[UNRESOLVED_DECISION_REGISTER.md]] — product, technical, and research questions
+- [[AUTHORITY_MAP.md]] — current pages, pages still in force, superseded sentences
+- [[HISTORICAL_JOURNAL_RECOVERY.md]] — User Journal and Work Journal, compared and not retired
+- [[COORDINATED_MIRROR_UPDATE.md]] — lsctech-wiki and mirror updates that were not performed
 - [[RECOMMENDED_IMPLEMENTATION_SEQUENCE.md]] — foundation requirements, then later application work
-- [[EVOLORA_MESH_WIKI_RECOVERY_NOTES.md]] — wiki weighting rules, cited mesh code, and the audit's keep-versus-LoRA split, none of it adopted as a new formula
+- [[EVOLORA_MESH_WIKI_RECOVERY_NOTES.md]] — recovered formulas, the authority table, and per-category constraints, labeled as historical values
 
 `EVO-foundation` was read at the pinned revision and was not modified. Code-level
 recovery of EVOLoRA Mesh algorithms is a separate pass.

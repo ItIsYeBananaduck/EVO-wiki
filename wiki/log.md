@@ -24,4 +24,12 @@ updated: 2026-07-20
 - Added current-direction pages under `wiki/doctrine/` for identity, visual evolution, selective participation, the one Journal, knowledge reconciliation, dynamic knowledge bases, Smart Context storage names, the Curator role, application profiles, and the EVOmind aggregate-data exclusion. Historical doctrine files were not rewritten. Supersession is stated in the new pages.
 - Added `wiki/reconciliation/phase-one/` (matrix, unresolved register, implementation sequence, mesh recovery notes). Those records are not doctrine and are not indexed.
 - Did not append `wiki/doctrine/index.md` and did not copy the new pages into `wiki/source-materials/mirrors/doctrine/`. Both stay identical to the lsctech-wiki pin until a coordinated update.
-- Cited, and did not adopt, the legacy mesh formula, the three vault implementations, the Smart-Context Curator, and the training-only journal runtime. Open items stay in the register.
+- Cited, and did not adopt as canonical constants, the legacy mesh formula, the authority table, the three vault implementations, the Smart-Context Curator, and the training-only journal runtime.
+
+## 2026-12-01 update | Owner review of the Phase One draft
+- Closed the shared-harness question for EVO, EXO, ECHO, and EVE. Each class keeps its own boundaries. No EVE visual form was added.
+- Appended ten current-doctrine rows and an Authority section to `wiki/doctrine/index.md`. Existing rows were not rewritten. `User Journal System.md` and `Work Journal System.md` were not marked superseded. The lsctech-wiki mirror was not updated.
+- Recorded the recovered mesh mathematics as historical values, including the full authority table and each category's original constraint. The relevance-count lock is labeled a defect. The three-factor formula is the owner's lean, not an approved canonical rule.
+- Named Vault, Archive, Credential Store, and execution storage as logical responsibilities. Physical layout moved to technical evaluation. Fly.io is not an open requirement.
+- Recovered the User Journal and Work Journal specs in `wiki/reconciliation/phase-one/HISTORICAL_JOURNAL_RECOVERY.md` and withdrew the earlier retirement of those pages.
+- Split the register into product doctrine, technical architecture, and research.
