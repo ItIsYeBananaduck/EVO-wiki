@@ -51,9 +51,10 @@ Still for the owner, after that review:
   label, safety's similarity sort, and deload's STOP/CONTINUE path are
   recovered constraints, not approved doctrine.
 - `nutritionAdjust`, `recoveryGuidance`, and `generalQuery` have no table row,
-  so base weight is 0. No original constraint was found. Whether that absence
-  is the policy is open. `planEnvelopeApply` and `planPublishSchedule` have
-  rows and no caller. No constraint was invented for them.
+  so base weight is 0. The code does not say whether that absence is unfinished
+  or an explicit zero-influence policy. That question is unresolved. It is not
+  decided here. `planEnvelopeApply` and `planPublishSchedule` have rows and no
+  caller. No constraint was invented for them.
 
 The eventual engine must be independently testable without a language model.
 Deterministic weighting must require no inference. That requirement is decided.

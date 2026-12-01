@@ -33,3 +33,8 @@ updated: 2026-07-20
 - Named Vault, Archive, Credential Store, and execution storage as logical responsibilities. Physical layout moved to technical evaluation. Fly.io is not an open requirement.
 - Recovered the User Journal and Work Journal specs in `wiki/reconciliation/phase-one/HISTORICAL_JOURNAL_RECOVERY.md` and withdrew the earlier retirement of those pages.
 - Split the register into product doctrine, technical architecture, and research.
+
+## 2026-12-01 update | Per-context mesh recovery
+- Recorded all ten `MeshContext` values from legacy EVO `845047c3` in `wiki/reconciliation/phase-one/EVOLORA_MESH_WIKI_RECOVERY_NOTES.md` and pointed `Application_Intelligence_Profiles.md` at that recovery.
+- Numeric blend is only the weekly-overload parameter path. Categorical `decide` is only safety substitution, the weekly-overload label, and deload forced stop. `candidates.first` and the relevance lock stay labeled defects.
+- A missing weight row returns base weight 0. Whether that row is unfinished or an explicit zero-influence policy is left unresolved. No constraint was added for contexts the recovery says do not have one.

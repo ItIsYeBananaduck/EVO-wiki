@@ -127,10 +127,10 @@ Records, not doctrine: this folder.
 | | |
 |---|---|
 | Affected | `wiki/doctrine/EVOLoRA Mesh.md`, `Effective Weight.md`, `Authority vs Influence.md`, `EVOLORA_MESH_ARCHITECTURE.md`, `Cold Start Safety.md`, `User LoRA Silence Condition.md`, `Simple Template Weighting + Exploration.md`, `Shard Confidence Weighting.md`, `EVO — MemoryBrief and Conversation Memory.md` |
-| Conflict | Wiki: two factors, qualitative authority. Code: three factors, a static numeric table, a relevance counter that stays at 0, `blend` as a weighted average, `select` returning `candidates.first`. Cold Start Safety is not what the code does. Architecture page still describes ENF/VOICE and example scales; the mesh page and `lora_kind.dart` say ENF/VOICE were removed. `packages/mesh` `WeightedSelection` requires weighted selection. The test file describes an older API. |
+| Conflict | Wiki: two factors. Code: three factors, a static table, a relevance counter that stays at 0, `blend` only on weekly overload, and `select` assigning `candidates.first`. `WeightedSelection` does not say how a candidate is scored. Cold Start Safety is not what the empty-history test does. No production `MeshRouter` was found. |
 | Superseded | Nothing numeric. The relevance-count lock is a defect and is not a requirement. ENF, VOICE, META, GGUF paths, and llama.cpp scales are not the model-independent engine. Fly.io is not required. |
 | Retained | Profiles do not create a second EVO or personality. User preference and safety are priorities and are not coefficients. The authority table is not made adaptive. The full recovered table and each category's original constraint are in `EVOLORA_MESH_WIKI_RECOVERY_NOTES.md`, labeled historical recovered values. Intended cold start stays the wiki pages: global systems dominate until sufficient user data exists, and a silent source contributes zero. EVOlearn template thresholds, Swarm shard precedence, the readiness scorer, and MemoryBrief 70/30 stay in their own places. The engine must be testable without a language model. Deterministic weighting must require no inference. |
-| Not decided | Final approval of the three-factor formula. The owner is leaning toward it. Each categorical policy, reviewed one at a time. Missing-row contexts. P1. |
+| Not decided | Final approval of the three-factor formula. The owner is leaning toward it. Each categorical policy, reviewed one at a time. Whether a missing weight row is unfinished or an explicit zero. P1. |
 
 ## 11. EVOmind aggregation
 

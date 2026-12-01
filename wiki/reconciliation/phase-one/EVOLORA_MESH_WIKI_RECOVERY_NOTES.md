@@ -50,7 +50,9 @@ These can be stated without an adapter or a weight edit:
 These cannot be the model-independent mechanism:
 
 - llama.cpp scale application (`MeshRouter.selectAdapters`, scale clamped
-  `0.0…2.0`, skip weights `<= 0`, skip missing GGUF files).
+  `0.0…2.0`, skip weights `<= 0`, skip missing GGUF files). No production
+  construction of `MeshRouter` was found. Adapter-scale routing must not
+  become a LoRA or GGUF dependency.
 - GGUF paths under `AliceAssets/adapters/{user,trainer,global}/*.gguf`.
 - ENF, VOICE, and META. `lora_kind.dart` lines 1–9 is only U, T, GU, GT. The
   comment says ENF and VOICE were removed because Qwen2.5 answers without them.
@@ -107,13 +109,14 @@ does not change at runtime. Not approved as doctrine.
 | `planCreateMajor` | 0.0 | 0.0 | 0.8 | 1.0 |
 | `planPublishSchedule` | 0.0 | 0.0 | 0.7 | 0.9 |
 
-`MeshContext` (`mesh_context.dart` lines 2–13) also has `nutritionAdjust`,
-`recoveryGuidance`, and `generalQuery`. They have no row. A missing row yields
-base weight `0.0` for every kind.
+`MeshContext` (`mesh_context.dart` lines 1–15) has exactly ten values. The
+seven rows above, plus `nutritionAdjust`, `recoveryGuidance`, and
+`generalQuery`. Those three have no row.
 
-No caller of `planEnvelopeApply` or `planPublishSchedule` was found outside
-`mesh_context.dart` and `policy_weights.dart` at this revision. Code search on
-`ItIsYeBananaduck/EVO` at `845047c3` returned only those two files for each name.
+`PolicyWeights.baseWeight` (`policy_weights.dart` lines 9–10) returns `0.0`
+when the context or the kind is absent. The code and the comments do not say
+whether a missing row is unfinished or an explicit zero-influence policy.
+That question is unresolved. A missing row is not classified as a policy here.
 
 ## Relevance and the count lock
 
@@ -141,21 +144,34 @@ must not be preserved as a canonical requirement.
 
 ## Intended cold start, contrasted with the lock
 
-Intended behavior, from wiki pages that were not edited:
+The wiki pages are the canonical wording. The same sentences also exist in the
+legacy repo under `smartdocs/raw/deprecated/doctrine-mirrors/`. Those copies are
+evidence only.
 
-- `Cold Start Safety.md`: global systems dominate until sufficient user data
-  exists. User-specific adaptations are suppressed early. No number defines
-  sufficient. This reconciliation adds none.
-- `User LoRA Silence Condition.md` lines 14–16: a user source with no relevant
-  signal contributes zero even if its authority is high.
-- `Effective Weight.md` lines 15–22: zero relevance forces zero weight. Cold
-  starts are safe and personalization grows. "Global rules fade as user
-  confidence increases" describes relevance changing. It does not make the
-  authority table adaptive.
+- `Cold Start Safety.md`: "New users must experience predictable, safe behavior
+  before personalization occurs. Global systems dominate until sufficient user
+  data exists. User-specific adaptations are suppressed during early phases."
+  No number defines sufficient. This reconciliation adds none.
+- `User LoRA Silence Condition.md`: "User-specific intelligence must not act
+  without sufficient experience. If the User LoRA has no relevant signal, it
+  contributes zero influence. This applies even if authority weight is high.
+  Global Trainer dominates early."
+- `Effective Weight.md`: `effective_weight = authority_weight × relevance`.
+  If relevance is 0, effective weight is 0. Cold starts are safe by default.
+  Personalization grows. "Global rules fade as user confidence increases"
+  describes relevance changing. It does not make the authority table adaptive.
+  The code adds availability as a third factor. The owner is leaning toward
+  that three-factor product. That lean is not final approval.
 
 The lock does not implement that. It zeroes every source, including GU and GT,
-so global systems do not dominate. `Cold Start Safety.md` does not happen in
-this code. That conflict is recorded. It is not repaired here.
+so global systems do not dominate. The empty-history test
+(`evolora_mesh_test.dart` lines 20–34, context `executionMicroadjust`) expects
+every `effectiveInfluence` to be 0. That expectation is the lock, not the
+intended cold start. `Cold Start Safety.md` does not happen in this code.
+That conflict is recorded. It is not repaired here.
+
+`EVOtraining — StrainSync System.md` has a separate playlist cold start. It is
+not a mesh rule.
 
 ## Role gates
 
@@ -176,10 +192,14 @@ mention ENF. The map does not.
 `effectiveInfluence × suggestedValue`, divided by the sum of influences, then
 the caller's clamp. If total influence is 0, the raw blend is 0.
 
-`WeeklyOverloadDecisionService` is the caller that both blends and clamps
-(`weekly_overload_decision_service.dart`). Per-kind suggestions
-(`_loadSuggestion` through `_restSuggestion`, lines 330–447) and clamps
-(lines 450–487), historical recovered values:
+Production code calls `blend` only from
+`WeeklyOverloadDecisionService._blendParameter`
+(`weekly_overload_decision_service.dart` lines 315–327). The mesh test also
+calls it (lines 105–113) with a fixture clamp of 0.0 to 0.4. That clamp is
+test-only.
+
+Per-kind suggestions and clamps (lines 330–487), historical recovered values.
+Hold suggestions are 0.
 
 Increase, before clamp:
 
@@ -199,118 +219,206 @@ Decrease, before clamp:
 | sets | −1.0 | −0.6 | −0.9 | −0.5 |
 | rest seconds | 18 | 12 | 25 | 10 |
 
-Clamps: increase load 0.01…0.03; decrease load −0.05…−0.02; reps ±1; sets ±1;
-rest increase −15…0; rest decrease 0…30.
+Clamps: increase load 0.01 to 0.03; decrease load −0.05 to −0.02; otherwise
+load 0. Reps and sets are 0 to 1 on increase and −1 to 0 on decrease. Rest is
+−15 to 0 on increase and 0 to 30 on decrease.
 
-With every influence at 0, `blend` returns 0, and those clamps pull 0 to a
-bound. That is what this code does. It is not an extra rule beside the table,
-and it is not approved.
+A raw blend of 0 sits outside the increase-load range and outside the
+decrease-load range. These numbers are what the service stores. They are not
+an approved rule.
 
 If the user has a trainer, `suggestedOnly` is true (line 195).
 `WeeklyOverloadPlanApplicationService.apply` (lines 83–91) stores the patch and
 does not change the plan when `suggestedOnly` is true or the week is a deload
 week.
 
-## Categorical policies, separate from the average
+## How decide and blend are actually called
 
-`MeshEngine.select` (`mesh_engine.dart` lines 50–77) returns `candidates.first`
-on both sides of its influence check when the list is non-empty. `decide`
-(lines 80–120) writes a rationale naming the highest-influence contribution and
-returns that first candidate. Empty input returns an empty decision string.
+`MeshEngine.blend` is called only by `WeeklyOverloadDecisionService._blendParameter`
+and by the mesh test. `MeshEngine.decide` is called only by
+`SafetySubstitutionService` (line 89), `WeeklyOverloadDecisionService` (line 131),
+and `DeloadForcedStopService` (line 148). `MeshEngine.select` is called only
+from `decide` (`mesh_engine.dart` lines 87–88).
 
-`packages/mesh` `WeightedSelection` (`weighted_selection.dart` lines 13–25)
-requires a weighted selection and a null result on empty input. `MeshEngine.select`
-meets the empty-input part and does not meet the weighted-choice part.
-`flutter_app/test/evolora_mesh_test.dart` still constructs `MeshEngine` with
-`availabilityPolicy` and calls `engine.select(context, candidates, descriptor)`.
-The current constructor and `select` do not have that shape. The test describes
-an older API. It was not executed.
+`select` (`mesh_engine.dart` lines 60–72) assigns `candidates.first` on both
+sides of the influence check. The comment says contributions currently apply
+equally to every candidate, and that a later version would be
+candidate-specific. `decide` (lines 103–112) writes the kind with the highest
+`effectiveInfluence` into the rationale only. Ties take the lower
+`LoRAKind.index`. The returned selection is `result.selection`, not that kind.
 
-That first-candidate return is a defect against `WeightedSelection`. It is not
-the intended architecture. It is also not a reason to treat "highest weight
-wins" as the policy for every categorical decision. Each category below is the
-original constraint found in code, for review. None is adopted as doctrine.
+`packages/mesh/lib/src/weighted_selection.dart` lines 13–24 says an
+implementation performs weighted selection and returns null when either list
+is empty. It does not say how a candidate is scored. The older test named
+`selection picks highest influence LoRA` (`evolora_mesh_test.dart` lines 37–71)
+asserts that the contribution whose influence is above 0 is U, and that the
+selected string is the only candidate `'optionA'`. It does not assert a choice
+between two candidate strings. The test's `select(context, candidates, descriptor)`
+is not the current constructor.
 
-### `weeklyOverloadDecision`
+`candidates.first` is not a canonical rule. The relevance lock is not a
+canonical rule. Highest-weighted candidate is not assumed to be the rule for
+every category. The categories below are historical recovered behavior, not
+approved doctrine.
 
-`WeeklyOverloadDecisionService` builds one proposal per kind and calls `decide`.
-Because `decide` returns the first candidate, the live label is the U rule
-(`_userProposal`, lines 237–258):
+## Each MeshContext
 
-- `increase` when completion ≥ 0.8, easy sets outnumber too-hard sets, no early
-  terminations, and no deload stop
-- `decrease` when too-hard sets ≥ 3, or early workout stops ≥ 2, or early
-  exercise stops ≥ 3, or a deload stop happened
-- otherwise `hold`
-
-GU and GT proposals are computed and logged (`_generalUserProposal` lines
-261–276, `_generalTrainerProposal` lines 279–301). They are not selected.
-T's proposal is the constant `'hold'` (line 231).
-
-Pattern flag (`_detectPattern`, lines 490–516): only for users without a
-trainer; at least 3 recent weekly-overload records in the last 4; counts
-non-increase records that had an early stop or a too-hard set; true at 2 or more.
-
-Numeric load, reps, sets, and rest use `blend`, above. The label does not.
-
-### `safetySubstitution`
-
-`SafetySubstitutionService.handleSafetyEvent` sorts candidates by
-`similarityScore` descending (lines 78–81) and then calls `decide`. The chosen
-substitute is the highest similarity id. Mesh weights are logged and do not
-change the pick. A safety reason flags the exercise, increments
-`timesTriggered`, and sets `clearCheckPending`.
-
-### `deloadForcedStop`
-
-`DeloadForcedStopService.evaluate`: if it is not a deload week or strain is
-below 100, the result is CONTINUE and the mesh is not called. If an override
-was already used, the narrative says stop but `shouldStop` is false. Otherwise
-candidates are `['STOP', 'CONTINUE']`, so `decide` returns STOP. Pattern
-detection (lines 66–69 and 156) is "U influence count for this context over 60
-days ≥ 2," and only when the user has no trainer. The relevance lock keeps that
-count at 0.
-
-`wiki/doctrine/Deload enforcement.md` is a separate statement: when a deload is
-scheduled or required, progression is suppressed and reductions are mandatory.
-It does not name this candidate list. `Alice Journal System.md` lines 271–278
-says early adapter training should avoid letting deload distort the baseline,
-and that deload may later be included only as separately labeled deload-pattern
-data. That is journal and training doctrine. It is not a mesh candidate rule.
+There are ten. None of the numbers below is an approved constant.
 
 ### `executionMicroadjust`
 
-Table row exists. `determineTrainingContext`
-(`packages/domains/training/lib/src/training_context_mapping.dart` lines 11–32)
-returns this context when the domain is `workout` and a workout is active.
-Code search found the symbol in the mesh enum, the weight table, that mapper,
-`mesh_router.dart`, `decision_record.dart`, the outdated test, and historical
-notes. No service was found that builds a candidate list or a numeric clamp for
-this context. `EVOLORA_MESH_ARCHITECTURE.md` describes it as active-workout
-real-time adjustment. That description is not a decision constraint. No original
-categorical constraint was found. None is invented here.
+Adapter-scale only. No `decide`, no `blend`, no per-kind proposal, no clamp.
+
+Router: domain `workout` and `isActiveWorkout`
+(`training_context_mapping.dart` lines 18–20; `mesh_router.dart` lines 36–37).
+`EVOLoRA_Mesh_Implementation_Plan.md` calls it "Live workout adjustments."
+That name is not a decision constraint.
+
+Row (`policy_weights.dart` lines 14–18): U 1.0, GU 0.6, GT 0.4, T 0.0. The
+zero is written in the table. No comment says what that zero means beyond the
+number.
+
+The empty-history test uses this context and expects every influence to be 0
+(`evolora_mesh_test.dart` lines 20–34). That is the lock, described above.
+
+### `safetySubstitution`
+
+Categorical, through `decide`. No `blend`, no per-kind proposal, no clamp.
+
+`SafetySubstitutionService.handleSafetyEvent`
+(`safety_substitution_service.dart` lines 48–93). The gate is
+`SafetyReason.impliesSafety` (`safety_substitution_models.dart` lines 16–29):
+pain, sharp pain, joint discomfort, cramp, and dizziness or nausea substitute
+and flag. Equipment, time, and other do not. Candidates are exercise ids
+sorted by `similarityScore` descending (lines 78–93). The live pick is the
+highest similarity, not a mesh weight. `hasTrainer` only turns GT off
+(lines 84–88; `availability.dart` lines 73–76).
+
+The test named `mesh selection picks candidate favored by GT influence`
+(`safety_substitution_service_test.dart` lines 98–138) expects `'second'`.
+In that fixture `'second'` is the higher similarity (0.6 versus 0.5). The
+seeded record gives GT influence 1.0 and does not attach either id to a kind.
+The test name and the assertion are not the same rule.
+
+Row (lines 20–24): U 0.6, GU 0.4, GT 0.8, T 0.0.
+
+### `weeklyOverloadDecision`
+
+Both mechanisms. `decide` returns the label (lines 122–136). The service
+stores `selection.key` (lines 130–136). It does not index the label by the
+rationale's winning kind. No comment in the service says the label is the
+highest-influence kind's proposal. Because `select` returns `candidates.first`,
+the live label is the U proposal.
+
+`blend` returns load, reps, sets, and rest (lines 138–172 and 315–327). The
+suggestions and clamps are in the section above. Hold suggestions are 0.
+
+Per-kind label rules (lines 228–301):
+
+- U, `_userProposal` lines 237–258: `increase` when completion is at least 0.8,
+  easy sets outnumber too-hard sets, there are no early stops, and there was
+  no deload stop. `decrease` when too-hard sets are at least 3, early workout
+  stops are at least 2, early exercise stops are at least 3, or a deload stop
+  happened. Otherwise `hold`.
+- T is the constant `'hold'` (line 231). There is no T proposal function.
+- GU, `_generalUserProposal` lines 261–276: `hold` after a deload stop.
+  `increase` when completion is at least 0.85, easy sets are at least too-hard
+  sets, early workout stops are at most 1, and early exercise stops are at
+  most 2. Otherwise `hold`.
+- GT, `_generalTrainerProposal` lines 279–301: `hold` after a deload stop.
+  `increase` when completion is at least 0.9, too-hard sets are at most 1,
+  each early-stop count is at most 1, and there was no deload stop.
+  `decrease` when too-hard sets are at least 3 or either early-stop count is
+  at least 2. Otherwise `hold`.
+
+`suggestedOnly` is `input.hasTrainer` (line 195). Pattern detection is off
+when a trainer is present. Otherwise it needs 3 weekly records in the last 4
+and at least 2 non-increase records that had an early stop or a too-hard set
+(lines 490–516). `WeeklyOverloadPlanApplicationService.apply` does not change
+the plan when `suggestedOnly` is true or the week is a deload week
+(`weekly_overload_plan_application_service.dart` lines 83–91).
+
+This context is also the router mapping for domain `workout` when no workout
+is active (`training_context_mapping.dart` lines 21–22).
+
+Row (lines 26–30): U 0.4, GU 0.5, GT 0.8, T 0.0.
+
+### `planEnvelopeApply`
+
+Unused. The only references are the enum (`mesh_context.dart` line 5) and the
+weight row (lines 32–36): U 0.5, GU 0.6, GT 0.0, T 0.0. No `decide`, `blend`,
+router case, proposal, or clamp. No comment says why the row exists. No
+original decision constraint was found. None is invented.
+
+### `deloadForcedStop`
+
+Categorical gates, then `decide`. No `blend`, no per-kind proposal, no clamp.
+
+`DeloadForcedStopService.evaluate` (`deload_forced_stop_service.dart` lines
+93–178):
+
+- Not a deload week, or strain band `lt100`: log `CONTINUE` and do not call
+  the engine (lines 105–122).
+- Override already used: log `STOP`, return `shouldStop: false` and
+  `allowOverride: false` (lines 125–145).
+- Otherwise candidates are `['STOP', 'CONTINUE']` and `decide` is called
+  (lines 147–152). `shouldStop` is `winner == 'STOP'` (line 169). Because
+  `select` returns the first candidate, that path returns STOP.
+- Availability passed in is always `AccountDescriptor.user()` with no trainer
+  id (line 151), even when `hasTrainer` is true. `hasTrainer` only suppresses
+  pattern detection (line 156).
+- Pattern: U count for this context over 60 days is at least 2 (lines 66–69).
+
+Nothing outside tests calls this service. The live workout screen has a
+separate stop (`live_workout_screen.dart` lines 4650–4661): deload week, daily
+strain score at least 100, and `_enforceStrainStop`, then `_finishWorkout`.
+That path does not mention `MeshContext` or `MeshEngine`.
+
+`wiki/doctrine/Deload enforcement.md` says that when a deload is scheduled or
+required, progression is suppressed. It does not name this candidate list.
+`Alice Journal System.md` says early adapter training should not let deload
+distort the baseline. That is journal doctrine, not this service.
+
+Row (lines 38–42): U 0.9, GU 0.7, GT 0.3, T 0.0.
 
 ### `planCreateMajor`
 
-Table row exists. The same mapper returns this context for domain `planning` or
-`plan`. Code search found no service that calls `decide` or `blend` for it.
-The architecture note describes "creating new workout plans." No original
-categorical constraint was found. None is invented here.
+Adapter-scale only. No `decide`, no `blend`, no proposal, no clamp.
 
-### `planEnvelopeApply` and `planPublishSchedule`
+Router: domain `planning` or `plan` (`training_context_mapping.dart` lines
+23–25; `mesh_router.dart` lines 40–41). The implementation plan calls it
+"Plan creation." That name is not a decision constraint.
 
-Table rows exist. No caller of either name was found outside `mesh_context.dart`
-and `policy_weights.dart`. No original categorical constraint was found in code
-or in the wiki pages read for this pass. None is invented here.
+Row (lines 44–48): T 1.0, GT 0.8, U 0.0, GU 0.0.
 
-### `nutritionAdjust`, `recoveryGuidance`, `generalQuery`
+### `planPublishSchedule`
 
-No table row, so base weight is 0.0 for every kind. The mapper routes
-`nutrition`, `recovery`, and every other domain (`generalQuery` is the
-default). `mesh_router.dart` names the contexts. No categorical candidate rule
-was found in code. The wiki lists the names (`EVOLoRA Mesh.md`) and does not
-give a per-category constraint. No constraint is invented. Whether a missing
-row was unfinished or was meant to contribute nothing is open. See the register.
+Unused. Enum line 8 and weight row lines 50–54: T 0.9, GT 0.7, U 0.0, GU 0.0.
+No caller, proposal, or clamp. No comment says why the row exists. No original
+decision constraint was found. None is invented.
+
+### `nutritionAdjust`
+
+Router only. Domain `nutrition` (`training_context_mapping.dart` lines 26–27;
+`mesh_router.dart` lines 42–43). Enum comment: "Nutrition adjustment context."
+No weight row, so `baseWeight` is 0.0 by the `??` at `policy_weights.dart`
+lines 9–10. No `decide`, `blend`, proposal, or clamp. The code and comments
+do not say whether the missing row is unfinished or an explicit zero-influence
+policy. This note does not classify it.
+
+### `recoveryGuidance`
+
+Same shape. Domain `recovery` (mapping lines 28–29; router lines 44–45).
+Enum comment: "Recovery guidance context." No weight row. No `decide`,
+`blend`, proposal, or clamp. The missing row is not classified as a policy.
+
+### `generalQuery`
+
+Router default for any other domain (mapping lines 30–31; router lines 46–47).
+Enum comment: "General query context (default fallback)." That comment names
+the fallback route. It does not say the missing weight row is a zero-influence
+policy. No weight row. No `decide`, `blend`, proposal, or clamp. `baseWeight`
+is 0.0 through the same `??`.
 
 ## Other application constraints, not this table
 
@@ -351,7 +459,8 @@ User preference and safety remain priorities. They are not coefficients.
 ## Not copied into a canonical rule
 
 - Final approval of three factors versus two.
-- The relevance-count lock.
+- The relevance-count lock, and `candidates.first` as a selection rule.
 - Making the authority table adaptive.
+- Treating a missing weight row as an explicit zero-influence policy.
 - ENF, VOICE, META, GGUF paths, and llama.cpp scales.
 - A numeric definition of sufficient user data.

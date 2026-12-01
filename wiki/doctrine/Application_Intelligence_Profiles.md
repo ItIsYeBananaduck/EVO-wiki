@@ -61,11 +61,30 @@ The eventual engine must be independently testable without a language model.
 Deterministic weighting must require no inference. That is a requirement on
 the engine. It is not an implementation, and this page does not write one.
 
-Categorical decisions are a separate mechanism from numeric weighted averages.
-`MeshEngine.select` returns `candidates.first`. `packages/mesh`
-`WeightedSelection` requires weighted selection. That gap is a defect. It does
-not make "highest weight" the rule for every category. Each recovered category
-constraint is in the notes for review.
+Categorical `decide` is used only by safety substitution, the weekly-overload
+label, and deload forced stop. Numeric `blend` is used only by weekly
+overload. `select` is called only from `decide`, and it assigns
+`candidates.first` on both sides of the influence check. The comment says a
+later version would be candidate-specific. The highest-influence kind is
+written into the rationale only. `WeightedSelection` does not say how a
+candidate is scored. The older test does not assert a choice between two
+candidate strings. `candidates.first` is not canonical. Highest weight is not
+assumed to be the rule for every category.
+
+There are exactly ten `MeshContext` values. A missing weight row returns base
+weight 0.0. The code does not say whether that absence is unfinished or an
+explicit zero-influence policy. This page does not decide that.
+`planEnvelopeApply` and `planPublishSchedule` have rows and no caller.
+`nutritionAdjust`, `recoveryGuidance`, and `generalQuery` are router-only and
+have no row. `executionMicroadjust` and `planCreateMajor` are adapter-scale
+routing only. No production construction of `MeshRouter` was found.
+Adapter-scale routing must not become a LoRA or GGUF dependency. The
+empty-history test expects every influence to be 0. That is the lock, not
+`Cold Start Safety.md`. EVOtraining StrainSync playlist cold start is not a
+mesh rule.
+
+The full per-category recovery is
+`wiki/reconciliation/phase-one/EVOLORA_MESH_WIKI_RECOVERY_NOTES.md`.
 
 In short:
 
