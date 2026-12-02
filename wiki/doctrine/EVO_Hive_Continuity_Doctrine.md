@@ -26,13 +26,21 @@ It is not collaboration between independently owned EVOs.
 - Nodes may communicate internally when necessary.
 - Only one node delivers the response for a given user interaction.
 - Main Node assignment follows active user interaction.
-- The Anchor Node is a persistent computational resource intended to remain
-  available for demanding inference and background workloads.
+- An Anchor Node is not required for an ordinary user. When one is
+  configured, its intended role is persistent availability for demanding
+  inference and background workloads. Availability is an operational
+  objective, not an unconditional guarantee. Clarification 1, 7:58 AM CT,
+  2 December 2026.
 - Supplementary nodes may contribute computation or assume the Main Node role.
 - The Anchor Node may simultaneously serve as the Main Node.
 - Changing the Main Node does not inherently interrupt or transfer background
   work.
-- Swarm distributes computation without fragmenting EVO's identity.
+- Swarm is an approved architectural capability for distributing computation
+  across authorized nodes without fragmenting EVO's identity. Its
+  implementation mechanisms, effectiveness, scalability, and performance
+  benefits remain research. Architectural approval is not implementation
+  readiness. Clarification 3, 7:58 AM CT, 2 December 2026. The audit found
+  no Swarm implementation.
 
 The intended experience resembles Apple Handoff and, in time, extends across
 authorized devices regardless of manufacturer or operating system.
@@ -53,18 +61,19 @@ historical engineering candidates. They are not architectural contracts:
 
 This page does not pick among those four.
 
-## Recorded contradiction, not resolved
+## Resolved by owner clarification, 7:58 AM CT, 2 December 2026
 
-Decision 23 says the Anchor Node is a persistent computational resource
-intended to remain available. The 5:23 PM CT decision on
-`EVO_Selective_Participation_Doctrine.md` says an Anchor Node improves
-availability and is not mandatory for an ordinary user. Both sentences stay.
-This page does not choose between them.
+Clarification 1. An Anchor is optional for an ordinary user. When configured,
+persistent availability for demanding inference and background work is the
+intended role. That availability is an operational objective, not an
+unconditional guarantee. The earlier pair of sentences, "intended to remain
+available" and "not mandatory," are this statement.
 
-Decision 23 includes Swarm as the way computation is distributed without
-fragmenting identity. Decision 21 says Swarm remains a research candidate for
-professional workload execution. The audit found no Swarm implementation.
-Those statements are recorded together and are not reconciled here.
+Clarification 3. Swarm is approved architecture. Mechanisms, effectiveness,
+scalability, and performance benefit stay research. The audit's finding that
+Swarm is not implemented is an implementation gap, not a rejection of the
+architecture. Collaborative client programming remains a separate research
+candidate under Decision 21.
 
 ## Related
 

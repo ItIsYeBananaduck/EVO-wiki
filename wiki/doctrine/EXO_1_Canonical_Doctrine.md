@@ -21,15 +21,22 @@ root, the same role `Echo_1_Canonical_Philosophy.md` plays for ECHO.
 EXO is a specialized intelligence **created within EVO OS** — not a peer of EVO,
 not a second personal intelligence, and not derived from a person the way ECHO is.
 Where EVO is the one persistent, evolving, personally-knowledgeable intelligence a
-human owns, an EXO is a bounded, purpose-built intelligence EVO creates and
-oversees.
+human owns, an EXO is a bounded, purpose-built intelligence.
+
+Clarification 4, 7:58 AM CT, 2 December 2026. The individual who creates an EXO
+owns that instance. Their EVO may coordinate and oversee its authorized
+delegated work. Ownership, orchestration, and execution authority are separate.
+The earlier wording on this page that EVO creates and oversees the EXO is that
+oversight relationship. It is not a claim that EVO owns the instance. Creation,
+external-inference authorization, and revocation remain the open questions
+below.
 
 ## Relationship to EVO
 
-- **Not a peer.** EVO oversees every authorized EXO and protects the user's
-  interests with respect to it — an EXO does not act as an independent party the
-  user deals with directly and unsupervised; EVO's oversight is the governing
-  relationship.
+- **Not a peer.** The owner's EVO may coordinate and oversee every authorized
+  EXO and protects the user's interests with respect to it — an EXO does not
+  act as an independent party the user deals with directly and unsupervised.
+  Oversight is not ownership and is not execution authority. Clarification 4.
 - **Not a knowledge peer either.** An EXO accumulates **domain competence** over
   time (it gets better at what it is for), but never **intimate personal
   knowledge** — the same boundary that keeps EVO's cumulative personal knowledge

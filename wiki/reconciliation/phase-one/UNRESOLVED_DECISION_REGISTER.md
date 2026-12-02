@@ -62,8 +62,9 @@ Also closed by the owner at 5:23 PM CT, 1 December 2026:
   `EVO_Selective_Participation_Doctrine.md`. Transport protocols, background
   execution mechanisms, permission schemas, and direct professional knowledge
   base access are not decided.
-- An Anchor Node improves availability. It is not mandatory for an ordinary
-  user.
+- An Anchor Node is not required for an ordinary user. When configured,
+  persistent availability is an operational objective, not an unconditional
+  guarantee. Clarification 1.
 - Apple Private Cloud Compute is not an approved architectural dependency and
   not an approved exception to intelligence sovereignty.
 
@@ -84,53 +85,70 @@ above are the preserved decisions. They are not renumbered.
 | Owner number | Where it is recorded | Category |
 |---|---|---|
 | 01–20 | Numbering not confirmed by owner. Preserved in the closed lists above. | Not assigned |
-| 21 | `EVO_Selective_Participation_Doctrine.md`, this register | Approved doctrine for the trainer's own portfolio work. Research for the single-Anchor benchmark, Swarm, and collaborative client programming. PCC stays an unapproved research candidate. |
+| 21 | `EVO_Selective_Participation_Doctrine.md`, this register | Approved architecture for the trainer's own portfolio work, not unrestricted client-data access. Clarification 6: P6 stays open. Clarification 3: Swarm is approved architecture; its mechanisms and benefits stay research. Collaborative client programming and the single-Anchor benchmark stay research. PCC stays an unapproved research candidate. |
 | 22 | `EVOmind_Aggregation_Exclusion.md` | Approved doctrine. Does not change EVE's organizational aggregation. |
 | 23 | `EVO_Hive_Continuity_Doctrine.md`, `HISTORICAL_DISTRIBUTED_AND_EVO_OS_RECOVERY.md` | Approved doctrine for Hive, Main, Anchor, and supplementary roles, and for one identity across nodes. Engineering for ordering, synchronization, offline reconciliation, simultaneous interactions, leases, duplicate-response prevention, and recovery. The four historical lease descriptions are engineering candidates, not contracts. |
 | 24 | `Application_Intelligence_Profiles.md`, `EVOLORA_MESH_WIKI_RECOVERY_NOTES.md` | Approved doctrine for the corrected U, GU, GT, and T meanings, which programming set uses which sources, Mesh only for substantial programming decisions, Dynamic Rest, eligibility before retrieval, and safety staying independent. Research and historical for the recovered tables, relevance formula, first-candidate resolution, and numeric constants, including increase sets U 1.0, GU 0.5, GT 0.9, T 0.0. Proposed commercial policy for gating GT behind Plus. P1 stays open for authority values per category and the formula. |
 | 25 | `Smart_Context_Storage_Boundaries.md` | Approved doctrine that storage is defined by logical responsibility. Engineering for physical database organization. Physical separation is not required merely to match the names. |
-| 26 | `EVO_Identity_Doctrine.md`, `EVO_Intelligence_Harness_Doctrine.md` | Approved doctrine for one owner per instance and the four ownership statements. Engineering for authentication-provider selection and the physical identity schema. Contradictions with the earlier EXO and ECHO sentences are listed below and are not resolved. |
+| 26 | `EVO_Identity_Doctrine.md`, `EVO_Intelligence_Harness_Doctrine.md` | Approved doctrine for one owner per instance. Clarification 4: the creator owns the EXO and their EVO may oversee delegated work, with ownership, orchestration, and execution authority kept separate. Clarification 5: ECHO knowledge is authorized at creation only. P4 and P5 stay open. |
 | 26A | `Smart_Context_Storage_Boundaries.md` | Approved doctrine for on-device essential intelligence, a local Context Archive, and optional user-authorized cloud storage that is not primary inference. Engineering for retention periods, compression thresholds, synchronization, key recovery, provider selection, and eviction. |
 | 26B | `Smart_Context_Storage_Boundaries.md` | Approved doctrine for the six canonical logical names. Not authorization to rename packages, interfaces, tables, or databases. |
 | 26C | `Smart_Context_Storage_Boundaries.md`, `EVO_Dynamic_Knowledge_Bases_Doctrine.md` | Approved doctrine that preservation is the default, optimization may be automatic, and permanent deletion needs explicit authorization. Engineering for durations, eligibility, and storage thresholds. |
 | 27 | `RECOMMENDED_IMPLEMENTATION_SEQUENCE.md` | Approved in direction only. Implementation is not authorized. The foundation impact assessment is outside this wiki and was not modified. |
 
-## Contradictions recorded for the owner
+## Resolved by owner clarification, 7:58 AM CT, 2 December 2026
 
-Not resolved.
+These were recorded as contradictions. The owner resolved them. They are not
+still unresolved.
 
-- **Anchor.** Decision 23: the Anchor is a persistent computational resource
-  intended to remain available. 5:23 PM CT: an Anchor improves availability and
-  is not mandatory for an ordinary user.
-- **Aggregate user knowledge.** Decision 22: cross-user behavioral, mood,
-  workplace, and relationship aggregation is no longer required, and aggregate
-  user evidence is excluded from personalized EVOmind interpretation before
-  weighting. Decision 24: personal fitness programming uses GU, defined as
-  aggregated user knowledge. The owner did not say these are one pool or two.
-  This register does not invent a scope that separates them and does not
-  declare them the same rule.
-- **Swarm.** Decision 23 includes Swarm as distributing computation without
-  fragmenting one EVO's identity. Decision 21 says Swarm remains a research
-  candidate for professional workload execution. The audit found no Swarm
-  implementation.
-- **EXO.** Decision 26: individually owned per instance. Earlier current
-  sentences: a delegated specialist created within EVO OS and overseen by EVO.
-- **ECHO.** Decision 26: individually owned per instance, with independently
-  authorized knowledge. Earlier current sentences: a preserved legacy without
-  ongoing knowledge acquisition.
-- **Professional work and P6.** Decision 21 approves a trainer's EVO doing its
-  own authorized work across a client portfolio, and says that is not hosting
-  client EVOs. Decision 24 says clients receive instructions and programming
-  boundaries rather than the trainer's professional Knowledge Base. P6 still
-  leaves transport, background execution, permission schemas, the grant
-  mechanism beyond narrowly scoped revocable authorization, and any explicit
-  cross-person professional grant unfinished. Decision 21 does not close P6.
-- **Context Archive residency.** Decision 26A: the Context Archive database
-  remains local. The 1:17 PM storage page left physical location, including
-  the compressed-topic store, as engineering with no residency requirement.
-  Decision 26A narrows that for the Context Archive only. Remotely archived
-  datasets are a different thing. No earlier sentence in this wiki said the
-  Context Archive must live in the cloud.
+1. **Anchor.** An Anchor is not required for an ordinary user. When
+   configured, persistent availability for demanding inference and background
+   work is the intended role. Availability is an operational objective, not
+   an unconditional guarantee.
+2. **Aggregation.** EVOtraining's use of GU and GT does not extend to
+   EVOmind. Eligibility is application-specific and purpose-specific. EVOmind
+   still structurally excludes aggregate user evidence. No shared pool is
+   inferred, and no aggregation infrastructure is selected.
+3. **Swarm.** Swarm is approved architecture for distributing computation
+   across authorized nodes. Mechanisms, effectiveness, scalability, and
+   performance benefit remain research. Approval is not implementation
+   readiness. Collaborative client programming stays a separate research
+   candidate.
+4. **EXO.** The creator owns the instance. Their EVO may coordinate and
+   oversee authorized delegated work. Ownership, orchestration, and execution
+   authority are separate. P4 stays open.
+5. **ECHO.** Independently authorized knowledge is granted at creation. There
+   is no acquisition after activation. Lifecycle restrictions stay. P5 stays
+   open.
+6. **Professional workload.** Decision 21 approves the architecture, not
+   unrestricted client-data access. Professional grants, transport, permission
+   schemas, background execution, and cross-owner authorization stay
+   unresolved. P6 stays open.
+7. **Context Archive.** It must remain locally available. Physical database
+   organization stays engineering, subject to residency, security, ownership,
+   atomicity, provenance, and recoverability.
+
+## Documentation status, not a doctrine conflict
+
+Clarification 8. The shared intelligence harness is approved doctrine in this
+wiki. Foundation ADR 0019 remains Proposed on the foundation revision this
+wiki used. That Proposed status is a documentation-status item for
+`ItIsYeBananaduck/EVO-foundation`. This wiki does not edit that repository.
+
+The historical one-way Therapy Mode description lived on
+`wiki/doctrine/EVOmind_Therapy_Mode_and_Research_Hypothesis.md`. The authority
+map marks that description superseded by the restricted bidirectional session
+model on the same page. The page was not restored to the one-way text, and no
+other historical file was rewritten for it.
+
+Clarification 9. The original assessment baseline for EVO-foundation is
+`90fe93ea90ae83247e5f3449807e14581a6cd355`. Foundation `main`, read on
+2 December 2026 and not modified, is
+`ff6be4a6db75195e22fbf114fb633c8aa43d2fcf`. Its parent is the baseline. The
+intervening commit is not assessed here.
+
+Clarification 10. Decisions 01–20 stay **numbering not confirmed by owner**.
+No number in that range is invented.
 
 ## 1. Product doctrine requiring owner decisions
 

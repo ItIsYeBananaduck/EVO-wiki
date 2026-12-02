@@ -79,17 +79,12 @@ encryption key recovery, provider selection, eviction policies, retention
 durations, eligibility criteria, and storage thresholds remain engineering.
 This page does not set them.
 
-An earlier statement on this page left every physical location, including the
-compressed-topic store, as an open engineering choice. Decision 26A now says
-the Context Archive database remains local. Other physical organization stays
-engineering. That narrowing is recorded in the decision register and is not
-given a further exception here.
-
-Existing atomicity, ownership, authorization, persistence, and recovery stay.
-Physical storage organization is an engineering evaluation, recorded under
-technical architecture in
-`wiki/reconciliation/phase-one/UNRESOLVED_DECISION_REGISTER.md`. This page
-does not split a database, migrate data, or change a runtime contract.
+Clarification 7, 7:58 AM CT, 2 December 2026. The Context Archive must remain
+locally available. Physical database organization remains an engineering
+decision, subject to residency, security, ownership, atomicity, provenance,
+and recoverability. Local availability is the residency requirement. It does
+not require a separate database merely to match the name. This page does not
+split a database, migrate data, or change a runtime contract.
 
 ## Implementations already using these words
 

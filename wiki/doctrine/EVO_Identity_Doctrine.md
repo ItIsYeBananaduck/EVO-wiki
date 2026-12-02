@@ -77,12 +77,19 @@ deployment boundaries. Sharing the harness does not give them identical
 capabilities or unrestricted access.
 
 - **EVO** remains individual-owned. Always local. This page.
-- **EXO** remains a delegated specialist, created within EVO OS and overseen by
-  EVO. `EXO_1_Canonical_Doctrine.md`. Permanent orb. No character evolution.
-- **ECHO** remains a preserved legacy intelligence without ongoing knowledge
-  acquisition or execution authority. `Echo_1_Canonical_Philosophy.md` and
-  `Echo_5_Visual_and_Execution_Supplement.md`. It reflects. It does not evolve
-  and it does not continue the living EVO.
+- **EXO** belongs to the individual who creates it. That person's EVO may
+  coordinate and oversee the EXO's authorized delegated work. Ownership,
+  orchestration, and execution authority are separate. Clarification 4,
+  7:58 AM CT, 2 December 2026. Creation, external-inference authorization, and
+  revocation stay unresolved. `EXO_1_Canonical_Doctrine.md`. Permanent orb.
+  No character evolution.
+- **ECHO** receives independently authorized knowledge when it is created.
+  That does not authorize knowledge acquisition after activation.
+  Clarification 5. Established lifecycle restrictions stay: no execution
+  authority, it reflects, it does not evolve, and it does not continue the
+  living EVO. Activation triggers stay unresolved.
+  `Echo_1_Canonical_Philosophy.md` and
+  `Echo_5_Visual_and_Execution_Supplement.md`.
 - **EVE** remains organization-owned and operates within authorized
   organizational infrastructure.
   `ADR-002 - Authority Separation Doctrine (Alice vs EVE).md` (Status:
@@ -90,10 +97,13 @@ capabilities or unrestricted access.
   ADR-002 authority separation stay. No unrestricted access to an individual's
   EVO identity or private knowledge. No visual form is defined for EVE here.
 
-The earlier disagreement between the three-class harness text and foundation
-ADR 0019 is closed. ADR 0019's status on the foundation revision is still
-Proposed. The product decision is this section. ECHO's limits and EVE's
-separation are not weakened by the shared harness.
+The shared harness in this section is approved product doctrine. Foundation
+ADR 0019 remains Proposed on the foundation revision that this wiki read.
+Clarification 8, 7:58 AM CT, 2 December 2026: that Proposed status is a
+documentation-status item for the foundation repository. It is not an open
+product conflict with the approved harness. This wiki does not edit
+foundation. ECHO's limits and EVE's separation are not weakened by the
+shared harness.
 
 ## Ownership
 
@@ -101,10 +111,13 @@ Decision 26, 2 December 2026. Every intelligence instance has exactly one
 owner.
 
 - **EVO** is individually owned. One persistent EVO per individual.
-- **EXO** is individually owned per instance. An individual may own more than
-  one EXO.
-- **ECHO** is individually owned per instance, with independently authorized
-  knowledge. An individual may own more than one ECHO.
+- **EXO** is individually owned by the person who creates that instance. An
+  individual may own more than one EXO. Their EVO may coordinate and oversee
+  authorized delegated work. Ownership is not orchestration and is not
+  execution authority.
+- **ECHO** is individually owned per instance. An individual may own more than
+  one ECHO. Independently authorized knowledge is granted at creation and is
+  not ongoing acquisition after activation.
 - **EVE** is organizationally owned. Direct human interaction with EVE is
   restricted to authorized organizational administration. An individual's EVO
   may communicate with EVE within authorized boundaries. ADR-002's anonymity,
@@ -122,18 +135,16 @@ isolation between independently authenticated owners.
 This page does not select an authentication provider and does not finalize a
 physical identity schema. Those are engineering.
 
-## Contradictions with the class sentences above, not resolved
+## Resolved by owner clarification, 7:58 AM CT, 2 December 2026
 
-The class list above still says EXO is a delegated specialist created within
-EVO OS and overseen by EVO. Decision 26 says EXO is individually owned per
-instance. Both sentences are on this page. This page does not decide whether
-individual ownership replaces oversight or sits inside it.
+Clarification 4. The earlier "delegated specialist" sentence and Decision 26's
+individual ownership are one statement: the creator owns the EXO, and that
+person's EVO may coordinate and oversee authorized delegated work. Ownership,
+orchestration, and execution authority stay separate. P4 stays open.
 
-The class list above still says ECHO is a preserved legacy without ongoing
-knowledge acquisition. Decision 26 says ECHO has independently authorized
-knowledge. Both sentences stay. This page does not decide whether that
-knowledge is only the already compiled legacy or knowledge ECHO may still
-acquire.
+Clarification 5. Independently authorized knowledge is what an ECHO receives
+at creation. It does not authorize acquisition after activation. The
+no-ongoing-acquisition limit stays. P5 stays open.
 
 ## Related
 

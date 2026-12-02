@@ -69,9 +69,10 @@ unnecessary evidence retrieval or weighting.
 Gating GT behind Plus is a proposed commercial policy. It is not finalized
 pricing or access policy, and it is not approved doctrine.
 
-Personal programming's use of GU is recorded beside EVOmind's exclusion of
-aggregate behavioral evidence. Whether those are different scopes or one
-contradiction is not decided here. See the decision register.
+Clarification 2, 7:58 AM CT, 2 December 2026. This page's use of GU and GT is
+EVOtraining programming. It does not extend to EVOmind. Eligibility is
+application-specific and purpose-specific. Do not infer a shared aggregate
+pool, and do not select aggregation infrastructure.
 
 ## Evidence governance
 

@@ -26,11 +26,11 @@ develops through personal evidence, observations, corrections, and authorized
 professional feedback. This does not alter EVE's separately governed
 organizational aggregation.
 
-Decision 24 says personal fitness programming uses GU, aggregated user
-knowledge. This page's exclusion is about EVOmind's interpretation of
-behavior, mood, workplace, and relationships. The owner did not say those two
-uses of aggregate user knowledge are the same pool. The register records the
-tension and does not resolve it.
+Clarification 2, 7:58 AM CT, 2 December 2026. EVOtraining's authorized use of
+GU and GT does not extend to EVOmind. Aggregation eligibility is
+application-specific and purpose-specific. This page's structural exclusion
+stands. Do not infer that the applications share an aggregate pool, and do
+not select an aggregation infrastructure.
 
 Approved on 5:23 PM CT, 1 December 2026, in addition to that exclusion:
 

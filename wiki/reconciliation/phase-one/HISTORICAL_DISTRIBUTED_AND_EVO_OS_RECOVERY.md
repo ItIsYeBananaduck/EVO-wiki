@@ -65,10 +65,12 @@ Hive, Main Node, Anchor Node, and supplementary-node roles are doctrine in
 `wiki/doctrine/EVO_Hive_Continuity_Doctrine.md`. Message ordering,
 synchronization, offline reconciliation, simultaneous interactions, execution
 leases, duplicate-response prevention, and recovery stay engineering. This
-note does not pick a lease. Decision 23 also says the Anchor is a persistent
-computational resource intended to remain available. The 5:23 PM decision says
-an Anchor is not mandatory for an ordinary user. Both stay. They are not
-reconciled here.
+note does not pick a lease. Clarification 1, 7:58 AM CT, 2 December 2026:
+an Anchor is not required for an ordinary user. When configured, persistent
+availability for demanding work is an operational objective, not an
+unconditional guarantee. Clarification 3: Swarm is approved architecture.
+Its mechanisms, effectiveness, scalability, and performance benefit remain
+research. Approval is not implementation readiness.
 
 1. `Execution Lease Rule.md`: one Hive member executes at a time.
 2. `EVOconnect — Hive Node Architecture.md`: a leaseholder can be task-scoped,
@@ -216,8 +218,9 @@ machine, and "the primary operational compute backbone of the Hive." The
 audit cited in-repo copies of those pages and did not open the wiki files.
 This note keeps the wiki lines.
 
-Current doctrine, which does not edit those pages: an Anchor improves
-availability and is not mandatory for an ordinary user.
+Current doctrine, which does not edit those pages: an Anchor is not required
+for an ordinary user. When configured, persistent availability is an
+operational objective, not an unconditional guarantee. Clarification 1.
 
 Implemented functionality. The persistent desktop Anchor Node runtime is not
 implemented. No LaunchAgent, systemd unit, or anchor supervisor was found.

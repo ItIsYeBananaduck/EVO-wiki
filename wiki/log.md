@@ -60,3 +60,9 @@ updated: 2026-07-20
 - Decision 26B replaces Credential Store, the bare name Vault for turns, and the bare name Archive with Vault, Context Vault, and Context Archive. No package was renamed.
 - Decision 27 is approved in direction only. Implementation is not authorized. The foundation impact assessment was not modified.
 - Contradictions among aggregation, EXO ownership, ECHO knowledge, professional authorization, and Context Archive residency are recorded and not resolved.
+
+## 2026-12-02 update | Clarifications at 7:58 AM CT
+- Resolved the seven recorded contradictions by the owner's clarifications: Anchor is optional and availability is an operational objective; aggregation eligibility is application- and purpose-specific with no shared pool inferred; Swarm is approved architecture while its mechanisms and benefits stay research; EXO ownership, oversight, and execution authority are separate and P4 stays open; ECHO knowledge is authorized at creation only and P5 stays open; Decision 21 is architecture, not unrestricted client access, and P6 stays open; the Context Archive stays locally available while physical organization stays engineering under the stated requirements.
+- Clarification 8: the authority map names `wiki/doctrine/EVOmind_Therapy_Mode_and_Research_Hypothesis.md` as the page whose one-way description is superseded by the restricted bidirectional session. Foundation ADR 0019 remains Proposed; the shared harness is approved doctrine. That status difference is a documentation item for the foundation repository.
+- Clarification 9: original EVO-foundation baseline `90fe93ea90ae83247e5f3449807e14581a6cd355`; foundation main `ff6be4a6db75195e22fbf114fb633c8aa43d2fcf`. The intervening commit was not assessed. Foundation was not edited.
+- Clarification 10: Decisions 01–20 remain numbering not confirmed by owner.

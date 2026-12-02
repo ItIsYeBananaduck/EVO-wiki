@@ -34,6 +34,11 @@ disposition below, and the historical files are not edited:
 - `EVOmind — Adapter Behavior.md` silence counted as confirmation yields to
   `EVO_Journal_Doctrine.md`.
 
+The earlier one-way Therapy Mode description on
+`wiki/doctrine/EVOmind_Therapy_Mode_and_Research_Hypothesis.md` is superseded
+by the restricted bidirectional session model on that same page. Clarification
+8, 7:58 AM CT, 2 December 2026. The historical row cells are unchanged.
+
 Decision 24 corrects the current reading of U, GU, GT, and T on
 `Application_Intelligence_Profiles.md`. Historical mesh pages are not edited.
 Decision 23 makes the historical lease pages engineering candidates rather

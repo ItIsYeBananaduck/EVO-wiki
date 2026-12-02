@@ -50,8 +50,10 @@ to all physical RAM. Whether cooperative suspension can be built, and what
 benefit it actually yields, is engineering validation and empirical research.
 See the decision register.
 
-An Anchor Node can improve availability. It is not mandatory for an ordinary
-user (`EVO_Selective_Participation_Doctrine.md`). Apple Private Cloud Compute
+An Anchor Node is not required for an ordinary user. When configured,
+persistent availability for demanding work is an operational objective, not
+an unconditional guarantee. Clarification 1, 7:58 AM CT, 2 December 2026
+(`EVO_Selective_Participation_Doctrine.md`). Apple Private Cloud Compute
 is not a resource this page depends on.
 
 ## Related

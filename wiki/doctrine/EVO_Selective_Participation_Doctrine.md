@@ -63,23 +63,27 @@ Deterministic queries and App Talents should satisfy a request when they are
 sufficient.
 
 The individual's EVO remains responsible for protecting personal knowledge.
-An Anchor Node can improve availability. It is not mandatory for an ordinary
-user. Decision 23, on `EVO_Hive_Continuity_Doctrine.md`, also calls the Anchor
-a persistent computational resource intended to remain available. Both
-sentences stay. They are not reconciled on this page.
+An Anchor Node is not required for an ordinary user. When configured, its
+intended role is persistent availability for demanding inference and
+background workloads. Availability is an operational objective, not an
+unconditional guarantee. Clarification 1, 7:58 AM CT, 2 December 2026.
 
-Decision 21. A trainer's EVO performs its own authorized professional work
-across its client portfolio. That work may include deterministic execution and
-generative inference. It is not hosting or operating a client's EVO. Benchmark
-a single Anchor's capacity before evaluating distributed execution. Swarm and
-collaborative client programming remain research candidates. Apple Private
-Cloud Compute remains an unapproved research candidate, not an authorized
-sovereignty exception or dependency. Direct professional knowledge-base
-access, permission schemas, and the rest of the unfinished professional
-authorization in the decision register stay open beside this decision. They
-are not closed by it. Decision 24 separately says a trainer-linked client
-receives authorized instructions and programming boundaries rather than access
-to the trainer's professional Knowledge Base.
+Decision 21 approves the professional workload architecture. A trainer's EVO
+performs its own authorized professional work across its client portfolio.
+That work may include deterministic execution and generative inference. It is
+not hosting or operating a client's EVO, and it is not unrestricted access to
+client information. Clarification 6. Benchmark a single Anchor's capacity
+before evaluating distributed execution. Collaborative client programming
+remains a research candidate. Apple Private Cloud Compute remains an
+unapproved research candidate, not an authorized sovereignty exception or
+dependency. Professional grants, transport, permission schemas, background
+execution, and cross-owner authorization stay unresolved. P6 stays open.
+Decision 24 says a trainer-linked client receives authorized instructions and
+programming boundaries rather than access to the trainer's professional
+Knowledge Base.
+
+Swarm's architectural approval is on `EVO_Hive_Continuity_Doctrine.md`.
+Clarification 3. That approval does not make Swarm ready to implement.
 
 This page does not finalize transport protocols, background execution
 mechanisms, permission schemas, or direct professional access to a knowledge

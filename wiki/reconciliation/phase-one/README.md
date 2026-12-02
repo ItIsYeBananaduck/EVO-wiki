@@ -2,7 +2,7 @@
 title: "Phase One reconciliation records"
 type: page
 tags: ['evo', 'reconciliation']
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Phase One reconciliation records
@@ -23,5 +23,10 @@ under `wiki/doctrine/` named by [[RECONCILIATION_MATRIX.md]].
 - [[RECOMMENDED_IMPLEMENTATION_SEQUENCE.md]] — foundation requirements, then later application work
 - [[EVOLORA_MESH_WIKI_RECOVERY_NOTES.md]] — recovered formulas and the authority table, historical only; Decision 24 corrects U, GU, GT, and T without approving the numbers
 
-`EVO-foundation` was read at the pinned revision and was not modified. Code-level
-recovery of EVOLoRA Mesh algorithms is a separate pass.
+`EVO-foundation` was not modified. The original assessment baseline is
+`90fe93ea90ae83247e5f3449807e14581a6cd355`. Foundation `main` on 2 December
+2026 is `ff6be4a6db75195e22fbf114fb633c8aa43d2fcf`. The intervening commit is
+not assessed here. Code-level recovery of EVOLoRA Mesh algorithms is a
+separate pass. The seven recorded contradictions were resolved by the
+7:58 AM CT clarifications in [[UNRESOLVED_DECISION_REGISTER.md]]. Decisions
+01–20 remain numbering not confirmed by owner.

@@ -12,8 +12,10 @@ impact assessment and the code-level EVOLoRA Mesh recovery are separate passes.
 `EVO-foundation` was not modified.
 
 Pinned product doctrine is the new Phase One pages in `wiki/doctrine/`.
-Technical contracts stay in `EVO-foundation` at
-`90fe93ea90ae83247e5f3449807e14581a6cd355` until that pass updates them.
+The original EVO-foundation assessment baseline is
+`90fe93ea90ae83247e5f3449807e14581a6cd355`. Foundation `main` has since moved
+to `ff6be4a6db75195e22fbf114fb633c8aa43d2fcf`. This wiki does not modify
+foundation and does not assess that commit.
 
 ## Immediate foundation requirements
 
@@ -59,9 +61,9 @@ them.
    and deterministic weighting must not require inference. Categorical policies
    stay separate from numeric blends until each recovered constraint is
    reviewed. EVOmind's exclusion of aggregate user data is approved and is a
-   filter, not a coefficient. Decision 22 keeps that exclusion structural and
-   before weighting. It does not decide whether fitness-programming GU is the
-   same aggregate. Do not add an EVOmind evidence source to close that.
+   filter, not a coefficient. Clarification 2: EVOtraining GU and GT do not
+   extend to EVOmind, and no shared aggregate pool is inferred. Do not add an
+   EVOmind evidence source to import that programming aggregate.
 7. **Shared harness, different boundaries.** EVO, EXO, ECHO, and EVE share one
    harness. Do not give EVE EVO's capabilities, knowledge, or deployment, and
    do not weaken ECHO. No EVE visual form is specified.

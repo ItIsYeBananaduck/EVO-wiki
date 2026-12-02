@@ -86,12 +86,17 @@ by that harness, not by a separate mechanism per class.
 
 - **EVO**: individual-owned. Always-local inference. Knowledge accumulation
   within its owner's authorization. Oversees EXOs.
-- **EXO**: a delegated specialist. Local inference, or external inference only
-  when explicitly authorized. Harness-restricted knowledge and execution. No
-  intimate personal knowledge.
-- **ECHO**: a preserved legacy intelligence. No ongoing knowledge acquisition,
-  no execution authority, no communication with any other identity. It reflects
-  over already compiled material.
+- **EXO**: owned by the individual who creates it. That person's EVO may
+  coordinate and oversee authorized delegated work. Ownership, orchestration,
+  and execution authority are separate. Clarification 4, 7:58 AM CT,
+  2 December 2026. Local inference, or external inference only when explicitly
+  authorized. Harness-restricted knowledge and execution. No intimate personal
+  knowledge. Creation, external-inference authorization, and revocation stay
+  unresolved.
+- **ECHO**: independently authorized knowledge at creation only. No knowledge
+  acquisition after activation. Clarification 5. No execution authority, no
+  communication with any other identity. It reflects over already compiled
+  material. Activation triggers stay unresolved.
 - **EVE**: organization-owned. Operates within authorized organizational
   infrastructure. Anonymity, identity rotation, organizational isolation, and
   ADR-002 authority separation stay. EVE does not receive an individual's
@@ -104,11 +109,10 @@ The shared harness is decided. `EVO_Identity_Doctrine.md` states the one-EVO
 rule and the class boundaries this harness has to carry. ECHO's limits and
 EVE's separation are not weakened.
 
-Decision 26 adds individual ownership per EXO instance and per ECHO instance,
-and independently authorized knowledge for ECHO. The EXO and ECHO bullets
-above still say "delegated specialist" and "no ongoing knowledge acquisition."
-Those pairs are recorded as contradictions on `EVO_Identity_Doctrine.md`.
-This page does not resolve them.
+Clarifications 4 and 5, 7:58 AM CT, 2 December 2026, are the EXO and ECHO
+bullets above. The shared harness remains approved doctrine. Foundation ADR
+0019 staying Proposed is a documentation-status item for that repository,
+recorded in the decision register. This page does not edit foundation.
 
 ## Related
 
