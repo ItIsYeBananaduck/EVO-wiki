@@ -29,11 +29,57 @@ them into coefficients.
 Personality still does not confer execution authority
 (`EVO_Permanent_Context_and_Navigation_Doctrine.md`).
 
+## Evidence sources
+
+Decision 24, 2 December 2026, corrects the meaning of the four sources. The
+historical pages that called T a trainer adapter were not edited. Their
+reading is superseded for current doctrine. The recovered tables, relevance
+formula, categorical first-candidate behavior, and numeric constants stay
+research and historical evidence. They are not approved.
+
+- **U.** Knowledge acquired from the individual's personal experiences.
+- **GU.** Aggregated user knowledge.
+- **GT.** Aggregated professional trainer knowledge.
+- **T.** Knowledge acquired from the individual's own professional training
+  methodology and experience.
+
+Personal programming uses U, GU, and GT, subject to eligibility and
+entitlement. Professional programming uses T and GT. A trainer's personal
+fitness profile stays distinct from that trainer's professional programming
+profile inside the same EVO. T is not an assigned trainer's evidence source
+inside a client's Mesh. Trainer-linked clients receive authorized professional
+instructions and programming boundaries. They do not receive access to the
+trainer's professional Knowledge Base.
+
+Mesh is primarily for substantial programming decisions. Routine adaptive
+operations do not require Mesh. The feature previously easy to misname as
+Adaptive Rest is Dynamic Rest. This wiki contains no page that spells the old
+name. Historical pages were not rewritten because none of them contained it.
+
+Trainer-linked users generally do not require GU or GT for prescribed
+programming, because their trainer provides the program. The client's EVO may
+adapt workouts within authorized programming boundaries. Substantial changes
+outside those boundaries require trainer involvement. Safety constraints stay
+independently enforced.
+
+Authority is defined by decision category. Relevance evolves according to
+applicable knowledge. Eligibility and applicability are established before
+unnecessary evidence retrieval or weighting.
+
+Gating GT behind Plus is a proposed commercial policy. It is not finalized
+pricing or access policy, and it is not approved doctrine.
+
+Personal programming's use of GU is recorded beside EVOmind's exclusion of
+aggregate behavioral evidence. Whether those are different scopes or one
+contradiction is not decided here. See the decision register.
+
 ## Evidence governance
 
 The model-independent weighting engine is to be preserved. It must not depend
 on LoRA adapters, model-weight modification, GGUF layouts, or ENF, VOICE, and
-META.
+META. The owner did not approve a formula. Authority values per category and
+the formula remain open. The three-factor product remains a lean, not
+approval.
 
 The wiki states `effective_weight = authority_weight × relevance` in
 `Effective Weight.md` and `EVOLoRA Mesh.md`. The legacy engine at

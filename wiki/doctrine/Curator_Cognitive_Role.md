@@ -18,7 +18,7 @@ Curator runtime exists.
 ## Original responsibility
 
 The Curator was conceived as a separate local model that can work at the same
-time as the primary EVO, compressing topics and maintaining the Archive
+time as the primary EVO, compressing topics and maintaining the Context Archive
 (`Smart_Context_Storage_Boundaries.md`). That responsibility is preserved.
 
 ## What else it may do

@@ -99,7 +99,7 @@ Records, not doctrine: this folder.
 | Affected | `wiki/doctrine/EVO Vault Architecture.md`, `EVO — MemoryBrief and Conversation Memory.md`, `EVO_Permanent_Context_and_Navigation_Doctrine.md` |
 | Conflict | Three implementations use "vault" for different jobs. The historical page uses Vault for secrets. |
 | Superseded | Nothing by rename. Packages stay named as they are. `EVO Vault Architecture.md` is not renamed. |
-| Retained | Logical responsibilities: Vault is original turns, Archive is hot-loadable compressed topics, Credential Store is secrets and authentication material, execution storage is records, outputs, manifests, and evidence. Atomicity, ownership, authorization, persistence, and recovery stay. Journal and knowledge bases are not those components. |
+| Retained | Decision 26B canonical names: Vault is credentials (supersedes Credential Store), Context Vault is original turns (supersedes the bare name Vault for turns), Context Archive is compressed conversational context (supersedes the bare name Archive), Knowledge Bases stay structured knowledge, Knowledge Archive is archived structured knowledge, Execution Storage is outputs, manifests, and evidence. Decision 26A: essential inference stays on device and the Context Archive database stays local. Decision 26C: preservation is the default. Journal and knowledge bases are not Smart Context stores. Packages are not renamed. |
 | Evidence | Legacy `packages/core/lib/src/vault/evo_vault.dart` stores encrypted credentials, not turns. Foundation `RecordKind` is `TURN`, `STEP_OUTPUT`, and `DERIVED_ARTIFACT` (audit: unused by the conversation runtime), plus `ContextManifest` and `StepExecutionEvidence`. Smart-Context-System `db.js` calls raw segments the vault and reads checkpoints as the archive. |
 | Not an owner question | Physical database organization. Technical evaluation. The earlier U4 is that item. |
 
@@ -131,7 +131,7 @@ Records, not doctrine: this folder.
 | Conflict | Wiki: two factors. Code: three factors, a static table, a relevance counter that stays at 0, `blend` only on weekly overload, and `select` assigning `candidates.first`. `WeightedSelection` does not say how a candidate is scored. Cold Start Safety is not what the empty-history test does. No production `MeshRouter` was found. |
 | Superseded | Nothing numeric. The relevance-count lock is a defect and is not a requirement. ENF, VOICE, META, GGUF paths, and llama.cpp scales are not the model-independent engine. Fly.io is not required. |
 | Retained | Profiles do not create a second EVO or personality. User preference and safety are priorities and are not coefficients. The authority table is not made adaptive. The full recovered table and each category's original constraint are in `EVOLORA_MESH_WIKI_RECOVERY_NOTES.md`, labeled historical recovered values. Intended cold start stays the wiki pages: global systems dominate until sufficient user data exists, and a silent source contributes zero. EVOlearn template thresholds, Swarm shard precedence, the readiness scorer, and MemoryBrief 70/30 stay in their own places. The engine must be testable without a language model. Deterministic weighting must require no inference. |
-| Not decided | Final approval of the three-factor formula. The owner is leaning toward it. Each categorical policy, reviewed one at a time. Whether a missing weight row is unfinished or an explicit zero. P1. |
+| Not decided | Final approval of the formula and of authority values per category. P1. Decision 24 corrects U, GU, GT, and T and does not approve the recovered table. Gating GT behind Plus is proposed commercial policy, not decided. |
 
 ## 11. EVOmind aggregation
 
@@ -159,7 +159,7 @@ Not resolved. Listed so a later technical review can see them.
 - Cold start lets global sources dominate. The relevance lock zeroes GU and GT.
 - EVOmind excludes aggregate user data. `availability.dart` still enables GU.
 - `WeightedSelection` requires a weighted choice. `MeshEngine.select` returns the first candidate.
-- Credential Store is the product name for secrets. The historical page and the legacy package still say Vault.
+- Decision 26B names credentials Vault. The 1:17 PM name was Credential Store. The historical page and the legacy package still say Vault for that job, which now matches the canonical name, and they were not renamed. The package still also holds turns in foundation code. That mismatch stays.
 - The audit of EVO at `845047c3` did not find an Anchor Node runtime as a persistent desktop process, a Swarm implementation, bidding, crash-resume of hive tickets, or Pane Packs and cooperative suspend/restore. `AliceAnchorResolver` is avatar pixel geometry. Those gaps are recorded in the recovery note. They are not resolved.
 
 ## Index

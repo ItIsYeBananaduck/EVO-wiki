@@ -104,6 +104,12 @@ The shared harness is decided. `EVO_Identity_Doctrine.md` states the one-EVO
 rule and the class boundaries this harness has to carry. ECHO's limits and
 EVE's separation are not weakened.
 
+Decision 26 adds individual ownership per EXO instance and per ECHO instance,
+and independently authorized knowledge for ECHO. The EXO and ECHO bullets
+above still say "delegated specialist" and "no ongoing knowledge acquisition."
+Those pairs are recorded as contradictions on `EVO_Identity_Doctrine.md`.
+This page does not resolve them.
+
 ## Related
 
 - [[MOC Intelligence Identity.md]]

@@ -43,8 +43,13 @@ Reversible transitions among these states may be automated inside an authorized
 retention policy. Permanent deletion requires explicit authorization, or a
 retention rule the individual has already authorized that covers that deletion.
 
-Knowledge-base archival is not the Smart Context Archive. The Archive is
-compressed conversational topics (`Smart_Context_Storage_Boundaries.md`).
+Archived structured knowledge is the Knowledge Archive. It is not the Context
+Archive. The Context Archive is compressed conversational context
+(`Smart_Context_Storage_Boundaries.md`). Extracting knowledge does not make
+the original conversation disposable. Preservation is the default. Permanent
+deletion still requires explicit authorization, including a deletion policy
+the individual has configured. Retention, residency, and whether a record
+participates in the current inference stay three different questions.
 
 ## Ownership and relationships
 

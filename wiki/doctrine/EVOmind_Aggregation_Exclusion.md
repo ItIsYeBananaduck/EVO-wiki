@@ -17,6 +17,21 @@ individual's personal patterns, observations, context, history, and feedback.
 Aggregate user data is excluded from personalized behavioral, physiological,
 and emotional interpretation. It is not admitted at a reduced weight.
 
+Decision 22, 2 December 2026. Cross-user behavioral, mood, workplace, and
+relationship aggregation is no longer required. Aggregate user evidence must
+be structurally excluded from personalized EVOmind interpretation before
+evidence weighting. Established psychological knowledge remains available for
+appropriate educational and supportive purposes. Individual understanding
+develops through personal evidence, observations, corrections, and authorized
+professional feedback. This does not alter EVE's separately governed
+organizational aggregation.
+
+Decision 24 says personal fitness programming uses GU, aggregated user
+knowledge. This page's exclusion is about EVOmind's interpretation of
+behavior, mood, workplace, and relationships. The owner did not say those two
+uses of aggregate user knowledge are the same pool. The register records the
+tension and does not resolve it.
+
 Approved on 5:23 PM CT, 1 December 2026, in addition to that exclusion:
 
 - EVOmind establishes an initial personal baseline through extensive

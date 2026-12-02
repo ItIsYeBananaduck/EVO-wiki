@@ -64,7 +64,22 @@ sufficient.
 
 The individual's EVO remains responsible for protecting personal knowledge.
 An Anchor Node can improve availability. It is not mandatory for an ordinary
-user.
+user. Decision 23, on `EVO_Hive_Continuity_Doctrine.md`, also calls the Anchor
+a persistent computational resource intended to remain available. Both
+sentences stay. They are not reconciled on this page.
+
+Decision 21. A trainer's EVO performs its own authorized professional work
+across its client portfolio. That work may include deterministic execution and
+generative inference. It is not hosting or operating a client's EVO. Benchmark
+a single Anchor's capacity before evaluating distributed execution. Swarm and
+collaborative client programming remain research candidates. Apple Private
+Cloud Compute remains an unapproved research candidate, not an authorized
+sovereignty exception or dependency. Direct professional knowledge-base
+access, permission schemas, and the rest of the unfinished professional
+authorization in the decision register stay open beside this decision. They
+are not closed by it. Decision 24 separately says a trainer-linked client
+receives authorized instructions and programming boundaries rather than access
+to the trainer's professional Knowledge Base.
 
 This page does not finalize transport protocols, background execution
 mechanisms, permission schemas, or direct professional access to a knowledge
@@ -79,6 +94,7 @@ Apple Private Cloud Compute is not a dependency of this communication. See
 - [[EVO_Visual_Evolution_Doctrine.md]]
 - [[EVO_Intelligence_Sovereignty_and_Ecosystem_Services.md]]
 - [[EVO — Subscription & Capability Philosophy.md]]
+- [[EVO_Hive_Continuity_Doctrine.md]]
 - [[EVO_OS_Resource_Coordination_Doctrine.md]]
 - [[EVO_Journal_Doctrine.md]]
 - [[EVO Wiki — One Alice, Many Rooms.md]]

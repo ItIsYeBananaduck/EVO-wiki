@@ -42,6 +42,11 @@ EVE-map, and Therapy Mode commits already on this wiki.
    sources for them.
 5. `wiki/log.md` has append-only entries after the submodule pin. A coordinated
    update can append the same entries. It should not rewrite older log lines.
+6. Later still, and not performed: append `EVO_Hive_Continuity_Doctrine.md` as
+   a current row, and carry Decision 26B's canonical storage names and
+   Decision 24's corrected U, GU, GT, and T meanings. Do not copy those pages
+   into `wiki/source-materials/mirrors/doctrine/`. Do not rewrite historical
+   mesh or vault pages in the mirror to rename Adaptive Rest, T, or Vault.
 
 `wiki/doctrine/index.md` in this PR now diverges from the lsctech-wiki pin on
 purpose: the owner asked for the authority distinction in this pull request,

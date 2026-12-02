@@ -13,10 +13,14 @@ modification, GGUF adapter layouts, or the historical ENF, VOICE, and META
 adapters.
 
 Numbers copied from legacy code are **historical recovered values**. They are
-not an approved formula and they are not approved constants. The owner is
-leaning toward the three-factor product because role and evidence eligibility
-matter for application profiles. That lean is not final approval. The authority
-table is not made adaptive.
+not an approved formula and they are not approved constants. Decision 24
+corrects what U, GU, GT, and T mean. This note's tables were recovered under
+the older reading, including T as a column in the client mesh and increase
+sets U 1.0, GU 0.5, GT 0.9, T 0.0. Those figures stay research and historical
+evidence. They are not approved under the corrected meanings. Authority values
+per category and the formula remain open. The three-factor product remains a
+lean, not approval. The authority table is not made adaptive. Gating GT behind
+Plus is a proposed commercial policy, not a decision recorded in these tables.
 
 The eventual engine must be independently testable without a language model.
 Deterministic weighting must require no inference. That is a requirement. It

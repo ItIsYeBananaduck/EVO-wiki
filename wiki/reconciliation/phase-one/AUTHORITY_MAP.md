@@ -28,6 +28,7 @@ lsctech-wiki source file.
 - `wiki/doctrine/Curator_Cognitive_Role.md`
 - `wiki/doctrine/Application_Intelligence_Profiles.md`
 - `wiki/doctrine/EVOmind_Aggregation_Exclusion.md`
+- `wiki/doctrine/EVO_Hive_Continuity_Doctrine.md`
 - `wiki/doctrine/EVO_OS_Resource_Coordination_Doctrine.md`
 
 Also current, and already on `main` before this branch: the Intelligence
@@ -58,8 +59,9 @@ In particular, these stay in force as written:
   The legacy relevance-count lock is a defect against those pages. It is not a
   replacement for them.
 - `wiki/doctrine/EVO Vault Architecture.md`. It used "Vault" for secrets and
-  disclosure. The current name for that responsibility is Credential Store, in
-  `Smart_Context_Storage_Boundaries.md`. The historical page is not renamed.
+  disclosure. Decision 26B confirms that job's canonical name is Vault.
+  The 1:17 PM name Credential Store is superseded. The historical page is not
+  renamed, and no package is renamed.
 - Soul, Personality, and Navigation in
   `EVO_Permanent_Context_and_Navigation_Doctrine.md`.
 - ADR-002 authority separation, EVE anonymity, identity rotation, and
@@ -78,6 +80,9 @@ The files are not edited. Only these sentences yield to the current page.
 | `Alice-Evolution-Spec.md` | Cosmetic only. No structural mutation. Change triggered by an adaptive-phase milestone. | `EVO_Visual_Evolution_Doctrine.md` |
 | `EVOmind — Adapter Behavior.md` | A valid pattern is one "confirmed or unchallenged by the user," where unchallenged is read as confirmed. | `EVO_Journal_Doctrine.md`. Silence is not confirmation. |
 | `User Journal System.md` and `Work Journal System.md` | Their status as separate current architectural components. The pages stay. They are not deleted. | `EVO_Journal_Doctrine.md`. Functionality is preserved in the shared EVO Journal, associated knowledge bases, Methods and Talents, and execution evidence. The EVOmind Journal stays separate. |
+| `EVOLoRA Mesh.md` and `EVOLORA_MESH_ARCHITECTURE.md` | Reading U as a user adapter, GU as population trends, GT as cross-trainer patterns, and T as an assigned trainer's adapter inside the client's mesh. The pages stay. | `Application_Intelligence_Profiles.md`, Decision 24. U, GU, GT, and T have the corrected meanings there. T is not an assigned trainer's source inside a client Mesh. Recovered numeric tables stay historical and are not approved. |
+| `Execution Lease Rule.md`, `Lease Transfer Protocol.md`, `Offline Lease Holder Rule.md`, and the leaseholder sentences in `EVOconnect — Hive Node Architecture.md` | Their status as current architectural contracts. The pages stay. | `EVO_Hive_Continuity_Doctrine.md`, Decision 23. They are historical engineering candidates. Hive, Main, Anchor, and supplementary roles are doctrine. Lease mechanisms stay engineering. |
+| The string "Adaptive Rest", if it appears outside this wiki | The old feature name. | Dynamic Rest. A search of this wiki found no page that contains "Adaptive Rest". No historical body was rewritten for that rename. |
 | Therapy Mode page, earlier one-way sentence | Strictly one-way reporting. | `EVOmind_Therapy_Mode_and_Research_Hypothesis.md`. Restricted asymmetric bidirectional communication inside an authorized local session. Effectiveness of prediction and regulation assessment stays research. |
 
 `User Journal System.md` and `Work Journal System.md` yield as architecture.

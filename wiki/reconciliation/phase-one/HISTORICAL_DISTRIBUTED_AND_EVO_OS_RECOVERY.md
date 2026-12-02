@@ -59,7 +59,16 @@ approved dependency and was absent from EVO; transport, background execution
 mechanisms, permission schemas, and direct professional knowledge-base access
 are not finalized.
 
-Four lease descriptions stay distinct. This note does not pick among them.
+Four lease descriptions stay distinct. Decision 23, 2 December 2026, says
+they are historical engineering candidates, not architectural contracts.
+Hive, Main Node, Anchor Node, and supplementary-node roles are doctrine in
+`wiki/doctrine/EVO_Hive_Continuity_Doctrine.md`. Message ordering,
+synchronization, offline reconciliation, simultaneous interactions, execution
+leases, duplicate-response prevention, and recovery stay engineering. This
+note does not pick a lease. Decision 23 also says the Anchor is a persistent
+computational resource intended to remain available. The 5:23 PM decision says
+an Anchor is not mandatory for an ordinary user. Both stay. They are not
+reconciled here.
 
 1. `Execution Lease Rule.md`: one Hive member executes at a time.
 2. `EVOconnect — Hive Node Architecture.md`: a leaseholder can be task-scoped,

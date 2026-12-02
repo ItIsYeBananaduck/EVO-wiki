@@ -18,7 +18,8 @@ table rows are unchanged, including their status. A historical status of
 current rule.
 
 The current rows appended at the end of the table, status `current`, are the
-Phase One pages, including `EVO_OS_Resource_Coordination_Doctrine.md`. They are
+Phase One pages, including `EVO_OS_Resource_Coordination_Doctrine.md` and
+`EVO_Hive_Continuity_Doctrine.md`. They are
 the current statement of the subjects they name.
 Precedence when a sentence conflicts is
 `wiki/reconciliation/phase-one/AUTHORITY_MAP.md`.
@@ -32,6 +33,12 @@ disposition below, and the historical files are not edited:
   phase-milestone trigger yield to `EVO_Visual_Evolution_Doctrine.md`.
 - `EVOmind — Adapter Behavior.md` silence counted as confirmation yields to
   `EVO_Journal_Doctrine.md`.
+
+Decision 24 corrects the current reading of U, GU, GT, and T on
+`Application_Intelligence_Profiles.md`. Historical mesh pages are not edited.
+Decision 23 makes the historical lease pages engineering candidates rather
+than current contracts. Their row cells are unchanged. The feature name is
+Dynamic Rest. This index contains no row titled Adaptive Rest.
 
 `User Journal System.md` and `Work Journal System.md` are historical. They are
 superseded as separate architectural components. Their table cells are
@@ -523,6 +530,7 @@ EVOmind Journal remains separate. See `EVO_Journal_Doctrine.md` and
 | [[Application_Intelligence_Profiles.md]] | intelligence | — | 2026-12-01 | current |
 | [[EVOmind_Aggregation_Exclusion.md]] | evomind | — | 2026-12-01 | current |
 | [[EVO_OS_Resource_Coordination_Doctrine.md]] | resources | — | 2026-12-01 | current |
+| [[EVO_Hive_Continuity_Doctrine.md]] | hive | — | 2026-12-02 | current |
 
 ## Not doctrine — ingested artifacts
 

@@ -45,11 +45,12 @@ them.
    execution authority. Personal, professional, client-specific, and
    organizational knowledge stay separated. No numeric relevance score.
 5. **Name the logical stores in contracts** without renaming `EVOVault` or
-   migrating data. Vault is original turns. Archive is hot-loadable compressed
-   topics. Credential Store is secrets and authentication material. Execution
-   storage is records, outputs, manifests, and evidence
-   (`wiki/doctrine/Smart_Context_Storage_Boundaries.md`). Physical layout is
-   technical evaluation, not an owner decision.
+   migrating data. Decision 26B: Vault is credentials, Context Vault is
+   original turns, Context Archive is compressed conversational context,
+   Knowledge Archive is archived structured knowledge, and Execution Storage
+   is outputs, manifests, and evidence
+   (`wiki/doctrine/Smart_Context_Storage_Boundaries.md`). Physical layout stays
+   engineering. The Context Archive database remains local.
 6. **Evidence governance after the formula is approved.** The owner is leaning
    toward `base × relevance × availability` and has not approved it. Do not
    declare it canonical. Do not copy the recovered authority table in as an
@@ -58,8 +59,9 @@ them.
    and deterministic weighting must not require inference. Categorical policies
    stay separate from numeric blends until each recovered constraint is
    reviewed. EVOmind's exclusion of aggregate user data is approved and is a
-   filter, not a coefficient. Hold the open EVOmind evidence questions before
-   any new EVOmind evidence source is specified.
+   filter, not a coefficient. Decision 22 keeps that exclusion structural and
+   before weighting. It does not decide whether fitness-programming GU is the
+   same aggregate. Do not add an EVOmind evidence source to close that.
 7. **Shared harness, different boundaries.** EVO, EXO, ECHO, and EVE share one
    harness. Do not give EVE EVO's capabilities, knowledge, or deployment, and
    do not weaken ECHO. No EVE visual form is specified.
@@ -102,7 +104,30 @@ be written.
   weighting engine does not depend on LoRA. EVOmind still excludes aggregate
   user data.
 
+## Decision 27 — next native slice, direction only
+
+Approved on 2 December 2026 as the next implementation milestone, in direction
+only. This page does not authorize implementation. The foundation technical
+impact assessment is not in this wiki and was not modified.
+
+The intended slice is a native SwiftUI EVOtraining application, a shared
+EVOTrainingCore application-specific integration boundary, a minimal typed
+personal fitness profile, the existing validated deterministic nutrition App
+Talent, and the existing foundation identity, persistence, execution, and
+evidence guarantees. It is meant to show local identity recovery, typed
+personal knowledge, nutrition Talent execution from that knowledge, results
+and evidence across restarts, a corrected profile changing the next
+calculation, and offline operation without generative inference or cloud
+dependencies. The nutrition calculation engine is not rebuilt.
+
+Hive, multi-cloud storage, full Smart Context, EVOLoRA Mesh, avatar
+generation, professional accounts, Watch integration, and the complete EVO
+Journal are not prerequisites for this slice. The foundation gaps listed above
+stay real. They do not block this direction, and this direction does not
+implement them.
+
 ## Explicitly out of this sequence
 
-Package renames, database migrations, model downloads, new infrastructure, and
-any change to legacy `EVO` or `Smart-Context-System`.
+Package renames, database migrations, model downloads, new infrastructure,
+implementation of Decision 27, and any change to legacy `EVO` or
+`Smart-Context-System`.

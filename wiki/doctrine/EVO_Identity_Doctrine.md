@@ -95,6 +95,46 @@ ADR 0019 is closed. ADR 0019's status on the foundation revision is still
 Proposed. The product decision is this section. ECHO's limits and EVE's
 separation are not weakened by the shared harness.
 
+## Ownership
+
+Decision 26, 2 December 2026. Every intelligence instance has exactly one
+owner.
+
+- **EVO** is individually owned. One persistent EVO per individual.
+- **EXO** is individually owned per instance. An individual may own more than
+  one EXO.
+- **ECHO** is individually owned per instance, with independently authorized
+  knowledge. An individual may own more than one ECHO.
+- **EVE** is organizationally owned. Direct human interaction with EVE is
+  restricted to authorized organizational administration. An individual's EVO
+  may communicate with EVE within authorized boundaries. ADR-002's anonymity,
+  identity rotation, and organizational isolation stay. This page does not
+  design that boundary.
+
+Intelligence identity is independent of device, application installation,
+authentication provider, and model provider. A shared application installation
+does not imply shared intelligence access. The ecosystem identity is
+platform-independent and may be linked to more than one verified
+authentication provider. Authentication resolves ownership. Device
+authorization establishes Hive participation. A shared computer keeps strict
+isolation between independently authenticated owners.
+
+This page does not select an authentication provider and does not finalize a
+physical identity schema. Those are engineering.
+
+## Contradictions with the class sentences above, not resolved
+
+The class list above still says EXO is a delegated specialist created within
+EVO OS and overseen by EVO. Decision 26 says EXO is individually owned per
+instance. Both sentences are on this page. This page does not decide whether
+individual ownership replaces oversight or sits inside it.
+
+The class list above still says ECHO is a preserved legacy without ongoing
+knowledge acquisition. Decision 26 says ECHO has independently authorized
+knowledge. Both sentences stay. This page does not decide whether that
+knowledge is only the already compiled legacy or knowledge ECHO may still
+acquire.
+
 ## Related
 
 - [[MOC Intelligence Identity.md]]

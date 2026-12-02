@@ -21,8 +21,11 @@ Closed by the owner on 1:17 PM CT, 1 December 2026, and still closed:
   names Fly.io. That file was not edited.
 - EVOmind excludes aggregate user data from personalized behavioral
   interpretation. Exclude, do not down-weight.
-- Vault, Archive, Credential Store, and execution storage are logical
-  responsibilities. They are not approved physical databases or package names.
+- Storage responsibilities are logical, not approved physical databases or
+  package names. Decision 26B later names them Vault, Context Vault, Context
+  Archive, Knowledge Bases, Knowledge Archive, and Execution Storage. The
+  1:17 PM names Credential Store, bare Vault for turns, and bare Archive are
+  superseded by that decision.
 - The relevance-count lock is a defect, not a requirement.
 - Adaptive intelligence does not depend on LoRA, GGUF layouts, or ENF, VOICE,
   and META.
@@ -65,9 +68,69 @@ Also closed by the owner at 5:23 PM CT, 1 December 2026:
   not an approved exception to intelligence sovereignty.
 
 Conflicts between these decisions and the code are listed at the end. They are
-not resolved. Approved doctrine, research hypotheses, and implementation
-candidates stay in the three sections below. A research item is not an
-approved mechanism.
+not resolved. From 2 December 2026 every item is also placed in one of four
+categories: approved doctrine, proposed commercial policy, engineering
+decision, or research question. A research item is not an approved mechanism.
+The older P, T, and R identifiers stay so earlier notes still point at them.
+
+## Decisions 01–20 and 21–27
+
+The owner text says preserve approved Decisions 01–20. This register never
+used that numbering, and the 2 December text does not restate what 01 through
+20 are. No closed item from 1:17 PM or 5:23 PM CT is mapped onto a number in
+01–20. That mapping is **numbering not confirmed by owner**. The closed lists
+above are the preserved decisions. They are not renumbered.
+
+| Owner number | Where it is recorded | Category |
+|---|---|---|
+| 01–20 | Numbering not confirmed by owner. Preserved in the closed lists above. | Not assigned |
+| 21 | `EVO_Selective_Participation_Doctrine.md`, this register | Approved doctrine for the trainer's own portfolio work. Research for the single-Anchor benchmark, Swarm, and collaborative client programming. PCC stays an unapproved research candidate. |
+| 22 | `EVOmind_Aggregation_Exclusion.md` | Approved doctrine. Does not change EVE's organizational aggregation. |
+| 23 | `EVO_Hive_Continuity_Doctrine.md`, `HISTORICAL_DISTRIBUTED_AND_EVO_OS_RECOVERY.md` | Approved doctrine for Hive, Main, Anchor, and supplementary roles, and for one identity across nodes. Engineering for ordering, synchronization, offline reconciliation, simultaneous interactions, leases, duplicate-response prevention, and recovery. The four historical lease descriptions are engineering candidates, not contracts. |
+| 24 | `Application_Intelligence_Profiles.md`, `EVOLORA_MESH_WIKI_RECOVERY_NOTES.md` | Approved doctrine for the corrected U, GU, GT, and T meanings, which programming set uses which sources, Mesh only for substantial programming decisions, Dynamic Rest, eligibility before retrieval, and safety staying independent. Research and historical for the recovered tables, relevance formula, first-candidate resolution, and numeric constants, including increase sets U 1.0, GU 0.5, GT 0.9, T 0.0. Proposed commercial policy for gating GT behind Plus. P1 stays open for authority values per category and the formula. |
+| 25 | `Smart_Context_Storage_Boundaries.md` | Approved doctrine that storage is defined by logical responsibility. Engineering for physical database organization. Physical separation is not required merely to match the names. |
+| 26 | `EVO_Identity_Doctrine.md`, `EVO_Intelligence_Harness_Doctrine.md` | Approved doctrine for one owner per instance and the four ownership statements. Engineering for authentication-provider selection and the physical identity schema. Contradictions with the earlier EXO and ECHO sentences are listed below and are not resolved. |
+| 26A | `Smart_Context_Storage_Boundaries.md` | Approved doctrine for on-device essential intelligence, a local Context Archive, and optional user-authorized cloud storage that is not primary inference. Engineering for retention periods, compression thresholds, synchronization, key recovery, provider selection, and eviction. |
+| 26B | `Smart_Context_Storage_Boundaries.md` | Approved doctrine for the six canonical logical names. Not authorization to rename packages, interfaces, tables, or databases. |
+| 26C | `Smart_Context_Storage_Boundaries.md`, `EVO_Dynamic_Knowledge_Bases_Doctrine.md` | Approved doctrine that preservation is the default, optimization may be automatic, and permanent deletion needs explicit authorization. Engineering for durations, eligibility, and storage thresholds. |
+| 27 | `RECOMMENDED_IMPLEMENTATION_SEQUENCE.md` | Approved in direction only. Implementation is not authorized. The foundation impact assessment is outside this wiki and was not modified. |
+
+## Contradictions recorded for the owner
+
+Not resolved.
+
+- **Anchor.** Decision 23: the Anchor is a persistent computational resource
+  intended to remain available. 5:23 PM CT: an Anchor improves availability and
+  is not mandatory for an ordinary user.
+- **Aggregate user knowledge.** Decision 22: cross-user behavioral, mood,
+  workplace, and relationship aggregation is no longer required, and aggregate
+  user evidence is excluded from personalized EVOmind interpretation before
+  weighting. Decision 24: personal fitness programming uses GU, defined as
+  aggregated user knowledge. The owner did not say these are one pool or two.
+  This register does not invent a scope that separates them and does not
+  declare them the same rule.
+- **Swarm.** Decision 23 includes Swarm as distributing computation without
+  fragmenting one EVO's identity. Decision 21 says Swarm remains a research
+  candidate for professional workload execution. The audit found no Swarm
+  implementation.
+- **EXO.** Decision 26: individually owned per instance. Earlier current
+  sentences: a delegated specialist created within EVO OS and overseen by EVO.
+- **ECHO.** Decision 26: individually owned per instance, with independently
+  authorized knowledge. Earlier current sentences: a preserved legacy without
+  ongoing knowledge acquisition.
+- **Professional work and P6.** Decision 21 approves a trainer's EVO doing its
+  own authorized work across a client portfolio, and says that is not hosting
+  client EVOs. Decision 24 says clients receive instructions and programming
+  boundaries rather than the trainer's professional Knowledge Base. P6 still
+  leaves transport, background execution, permission schemas, the grant
+  mechanism beyond narrowly scoped revocable authorization, and any explicit
+  cross-person professional grant unfinished. Decision 21 does not close P6.
+- **Context Archive residency.** Decision 26A: the Context Archive database
+  remains local. The 1:17 PM storage page left physical location, including
+  the compressed-topic store, as engineering with no residency requirement.
+  Decision 26A narrows that for the Context Archive only. Remotely archived
+  datasets are a different thing. No earlier sentence in this wiki said the
+  Context Archive must live in the cloud.
 
 ## 1. Product doctrine requiring owner decisions
 
@@ -80,10 +143,13 @@ authority table is shown for review in
 `EVOLORA_MESH_WIKI_RECOVERY_NOTES.md` as historical recovered values. It is not
 approved as the canonical table, and it is not to be made adaptive.
 
-Still for the owner, after that review:
+Decision 24 decides what U, GU, GT, and T mean, which set personal and
+professional programming use, and that eligibility comes before retrieval.
+It does not approve a formula or a number. Still for the owner:
 
 - Whether the three-factor product becomes the canonical rule.
-- Whether the recovered table, unchanged, becomes the authority table.
+- Authority values per decision category. The recovered table does not become
+  the authority table by surviving as historical evidence.
 - Each categorical policy in that note, one at a time. Highest weight is not
   assumed to be the right rule for every category. Weekly overload's live
   label, safety's similarity sort, and deload's STOP/CONTINUE path are
@@ -99,6 +165,11 @@ Deterministic weighting must require no inference. That requirement is decided.
 The implementation is not.
 
 ### P6. Remaining professional authorization
+
+Decision 21 approves a trainer's EVO performing its own portfolio work, and
+Decision 24 says a client does not receive the trainer's professional
+Knowledge Base. The items below are still not finalized. See the contradiction
+list. They are not closed.
 
 Governed EVO-to-EVO communication is approved as principles: necessity-driven,
 resource-aware, narrowly scoped, revocable, and protective of personal
@@ -132,14 +203,17 @@ The trigger remains the open question in
 
 ### T1. Physical storage
 
-Vault (original turns), Archive (hot-loadable compressed topics), Credential
-Store (secrets and authentication material), and execution storage (records,
-outputs, inference manifests, evidence) are logical responsibilities.
-`Smart_Context_Storage_Boundaries.md`. Whether they become separate databases,
-namespaces, or stay inside the existing `EVOVault` package is an engineering
-evaluation. This register does not authorize a rename, a migration, or a
-contract change. Atomicity, ownership, authorization, persistence, and recovery
-stay.
+Decision 26B names are logical only: Vault (credentials), Context Vault
+(original turns), Context Archive (compressed conversational context),
+Knowledge Bases, Knowledge Archive, and Execution Storage. They supersede the
+1:17 PM names Credential Store, bare Vault for turns, bare Archive, and
+"execution storage." Decision 25: physical organization is engineering.
+Physical separation is not required merely to match the names. Decision 26A:
+the Context Archive database remains local. Whether the other logical stores
+share a database or a package is still engineering.
+`Smart_Context_Storage_Boundaries.md`. This register does not authorize a
+rename, a migration, or a contract change. Ownership, security, atomicity,
+provenance, and recoverability stay.
 
 The earlier U4, as an owner question about physical split, is closed by moving
 here.
@@ -206,6 +280,12 @@ The code that exists is one EVO coordinating its own devices. Collaboration
 across independently owned EVOs is not implemented. The audit is evidence of
 what the code does. It is not approval that the code matches the wiki, and it
 is not an owner decision.
+
+Decision 23 makes Hive, Main, Anchor, and supplementary roles doctrine, and
+makes the four lease descriptions historical engineering candidates rather
+than contracts. T8 does not choose a candidate. Ordering, synchronization,
+offline reconciliation, simultaneous interactions, leases,
+duplicate-response prevention, and recovery stay in this item.
 
 Still open as engineering, not closed by the audit:
 
@@ -306,8 +386,9 @@ Recorded for the later technical review. Not resolved here.
 - Categorical decisions have their own constraints. `decide` still returns the
   first candidate, so weekly overload's live label is the U rule even when GU
   or GT proposed something else.
-- Credential Store is the product name for secrets. The historical page and
-  the legacy package still say Vault. They were not renamed.
+- Decision 26B names credentials Vault. The legacy package was not renamed.
+  Foundation code still stores turns in a type named for a vault. That
+  mismatch is not resolved by the new logical names.
 - Against intent already recorded for Hive, Swarm, and EVO OS, the audit of
   EVO at `845047c3` did not find an Anchor Node runtime as a persistent
   desktop process, a Swarm implementation, bidding, crash-resume of hive
