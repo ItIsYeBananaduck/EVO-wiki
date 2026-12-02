@@ -90,14 +90,18 @@ curated from actually lives. See `EVOmind_Canonical_Definition.md` and
 `EVOmind_Echo_Compiler_Architecture.md`.
 
 **This reflective material is the user-owned EVOmind Journal — not the same
-system as the system-wide, cross-application EVO Journal.** The EVO Journal
+system as the system-wide, cross-application EVO Journal, and not the historical
+User Journal.** The EVO Journal
 (`EVO-foundation/docs/adr/0003-shared-journal-contracts.md`; `IdNamespace.journal`
 in code) is EVO's own cumulative knowledge store, user-keyed and contributed to by
-every EVO application. The EVOmind Journal is a distinct, EVOmind-specific
-conversational/traditional journaling feature (`User Journal System.md`,
-`Journal Entry Schema.md`, and the conversational-journaling specification). ECHO
-draws on the latter. The two systems are not interchangeable, and no document in
-this wiki or in `EVO-foundation` should conflate them.
+every EVO application. It now also holds the understanding of the individual and
+EVO's learning about its own behavior that `User Journal System.md` and
+`Work Journal System.md` specified as separate components. Those two pages are
+historical. They are superseded as separate architecture. Their text is not
+rewritten. The EVOmind Journal is the individual's own conversational and
+traditional journal. ECHO draws on that journal. It does not draw on the
+historical User Journal as if that page were still the current store. The EVO
+Journal and the EVOmind Journal are not interchangeable.
 
 ## Relationships between the four classes
 
@@ -130,19 +134,37 @@ this wiki or in `EVO-foundation` should conflate them.
 
 ## Shared architectural foundation
 
-All three classes operate through the **same harness** — the same identity
-architecture, governance primitives, and deterministic operational guarantees —
-with different capability boundaries layered on top, never three separate
-mechanisms. See `EVO_Intelligence_Harness_Doctrine.md (this wiki; EVO-foundation/EVO_INTELLIGENCE_HARNESS_DOCTRINE.md holds only its technical implications)` (model-
-independent intelligence identity; model replacement must not replace identity,
-invalidate acquired Talents, or expand execution authority) and
-`EVO_Permanent_Context_and_Navigation_Doctrine.md (this wiki; EVO-foundation/EVO_PERMANENT_CONTEXT_AND_NAVIGATION_DOCTRINE.md holds only its technical implications)` (the three
-permanently resident context components — Soul, Personality, Navigation — every
-one of the three classes carries, each within its own boundary; Soul's EVO-specific
-content includes protecting the user from inappropriate EXO actions, the
-concrete mechanism behind this document's own "EVO oversees authorized EXOs"
-relationship above). Both are canonical doctrine, not implementation records —
-no code implements either document yet.
+EVO, EXO, ECHO, and EVE operate through one underlying harness — the same
+identity architecture, governance primitives, and deterministic operational
+guarantees — with each class keeping its own governed ownership, capability,
+authorization, knowledge, and deployment boundaries. Sharing the harness does
+not imply identical capabilities or unrestricted access. EVE remains
+organization-owned, with anonymity, identity rotation, organizational
+isolation, and ADR-002 authority separation. No visual form for EVE is
+established. See `EVO_Intelligence_Harness_Doctrine.md` and
+`EVO_Identity_Doctrine.md`. See `EVO_Permanent_Context_and_Navigation_Doctrine.md` for Soul, Personality,
+and Navigation. Soul's EVO-specific content includes protecting the user from
+inappropriate EXO actions, which is the mechanism behind "EVO oversees
+authorized EXOs" above. A model swap does not replace identity, invalidate
+Talents, or expand execution authority. These pages are canonical doctrine.
+The harness page says no code implements that harness yet.
+
+## Phase One
+
+`EVO_Identity_Doctrine.md`, `EVO_Visual_Evolution_Doctrine.md`, and the other
+pages named from `wiki/reconciliation/phase-one/RECONCILIATION_MATRIX.md` record
+the current product direction beside this map. They do not replace this map.
+
+## Related
+
+- [[EVO_Identity_Doctrine.md]]
+- [[EVO_Intelligence_Harness_Doctrine.md]]
+- [[EVO_Permanent_Context_and_Navigation_Doctrine.md]]
+- [[EXO_1_Canonical_Doctrine.md]]
+- [[Echo_1_Canonical_Philosophy.md]]
+- [[ADR-002 - Authority Separation Doctrine (Alice vs EVE).md]]
+
+^[wiki/reconciliation/phase-one/RECONCILIATION_MATRIX.md]
 
 ## What this document does not do
 

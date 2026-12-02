@@ -82,18 +82,32 @@ feed the weekly federated-aggregation step. This is a real, preserved boundary �
 **raw individual data does not become collective data**; only derived,
 already-trained deltas do.
 
-**Conflict, reported not resolved**: the recovered doctrine names a specific
-external cloud backend (**Fly.io**) for the GU/GT aggregation step — in the same
-tension category this research program already flagged for ECHO's
-Qwen-plus-LoRA stack (`EVO_ECHO_FOUNDATION_CONFLICTS.md` §1). §2 of this document
-already anticipates this: "governed collective knowledge development" is named
-as a legitimate LSC Tech cloud service category specifically because EVOLoRA
-Mesh's own established design already requires one. **What is not decided**:
-whether Fly.io specifically remains the backend, whether the aggregation
-mechanism itself (LoRA weight-delta federation) is what ships, or whether it is
-superseded by something built against the harness doctrine
-(`EVO_INTELLIGENCE_HARNESS_DOCTRINE.md`)'s model-independent design. Recorded as
-an open decision (`EVO_ARCHITECTURAL_DECISIONS_PENDING.md`), not resolved here.
+**Owner decision, 1 December 2026:** Fly.io is not needed. Whether Fly.io
+remains the backend is not an open question. `EVOLORA_MESH_ARCHITECTURE.md`
+still names Fly.io. That historical page was not edited. LoRA weight-delta
+federation is not the weighting engine. Adaptive intelligence must not depend
+on LoRA. If a later mechanism aggregates derived signals for applications other
+than EVOmind's behavioral understanding, that mechanism is an engineering
+evaluation (`wiki/reconciliation/phase-one/UNRESOLVED_DECISION_REGISTER.md`).
+The on-device boundary for raw personal material, quoted above, stays the
+historical privacy statement until that evaluation proposes something else.
+EVOmind's exclusion of aggregate user data is approved and is not a down-weight
+(`EVOmind_Aggregation_Exclusion.md`). The audit found `availability.dart` still
+enabling GU. That conflict is recorded and not resolved here.
+
+Apple Private Cloud Compute is not an approved architectural dependency and
+not an approved exception to the local sovereignty stated above. Eligibility,
+user-paid allowances, quotas, throughput, privacy boundaries, authorization,
+background execution, and local fallback are a later technical evaluation.
+Nothing in this wiki treats it as required.
+
+## Related
+
+- [[EVOmind_Aggregation_Exclusion.md]]
+- [[EVO_Selective_Participation_Doctrine.md]]
+- [[EVOLoRA Mesh.md]]
+
+^[wiki/reconciliation/phase-one/RECONCILIATION_MATRIX.md]
 
 Other named collective-learning artifacts found by filename but not read in
 full during this round's recovery — `Shard Confidence Weighting.md`, `Template

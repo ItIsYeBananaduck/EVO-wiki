@@ -53,7 +53,9 @@ authority** — it governs how EVO communicates, never what it is permitted to d
 conflating the two was exactly the kind of error
 `EVO_IDENTITY_ARCHITECTURE.md` §8 already named for identity/authentication/
 authorization/execution-permission (keeping Personality out of the authority
-question is the same discipline applied here).
+question is the same discipline applied here). A chosen display name is an
+attribute of the one EVO, not a second personality
+(`EVO_Identity_Doctrine.md`).
 
 ### Navigation
 
@@ -166,3 +168,11 @@ frozen without supporting evidence — this is itself a decision item, see
 algorithm. It does not implement a graph database, a navigation engine, a Soul
 runtime, a Personality runtime, or a capability registry. It establishes what
 each of these must be true to, once designed.
+
+## Related
+
+- [[EVO_Identity_Doctrine.md]]
+- [[EVO_Knowledge_Reconciliation_Doctrine.md]]
+- [[MOC Intelligence Identity.md]]
+
+^[wiki/reconciliation/phase-one/RECONCILIATION_MATRIX.md]

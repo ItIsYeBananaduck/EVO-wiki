@@ -3,12 +3,55 @@ type: index
 title: "Doctrine Index"
 description: "OKF pointer index for wiki/doctrine. Lists every sibling page. Not doctrine content."
 tags: [lsctech, evo, okf]
-updated: 2026-08-28
+updated: 2026-12-01
 ---
 
 # Doctrine
 
 Pointer index only. [[wikilinks]] include the `.md` basename. `source_path` is `EVO/smartdocs/...` when already known; otherwise em-dash. Wiki copies: `wiki/doctrine/<file>`.
+
+## Authority
+
+Current product doctrine and historical pages are both listed below. Existing
+table rows are unchanged, including their status. A historical status of
+`active` or `unmatched` does not mean every sentence in that file is the
+current rule.
+
+The current rows appended at the end of the table, status `current`, are the
+Phase One pages, including `EVO_OS_Resource_Coordination_Doctrine.md` and
+`EVO_Hive_Continuity_Doctrine.md`. They are
+the current statement of the subjects they name.
+Precedence when a sentence conflicts is
+`wiki/reconciliation/phase-one/AUTHORITY_MAP.md`.
+
+Historical pages remain in force except for these sentences and the journal
+disposition below, and the historical files are not edited:
+
+- `Alice Identity Doctrine.md` reflection sentences ("you, but clearer" and the
+  related reflection lines) yield to `EVO_Identity_Doctrine.md`.
+- `Alice-Evolution-Spec.md` cosmetic-only, no structural mutation, and
+  phase-milestone trigger yield to `EVO_Visual_Evolution_Doctrine.md`.
+- `EVOmind — Adapter Behavior.md` silence counted as confirmation yields to
+  `EVO_Journal_Doctrine.md`.
+
+The earlier one-way Therapy Mode description on
+`wiki/doctrine/EVOmind_Therapy_Mode_and_Research_Hypothesis.md` is superseded
+by the restricted bidirectional session model on that same page. Clarification
+8, 7:58 AM CT, 2 December 2026. The historical row cells are unchanged.
+
+Decision 24 corrects the current reading of U, GU, GT, and T on
+`Application_Intelligence_Profiles.md`. Historical mesh pages are not edited.
+Decision 23 makes the historical lease pages engineering candidates rather
+than current contracts. Their row cells are unchanged. The feature name is
+Dynamic Rest. This index contains no row titled Adaptive Rest.
+
+`User Journal System.md` and `Work Journal System.md` are historical. They are
+superseded as separate architectural components. Their table cells are
+unchanged. Their page text is not rewritten and they are not deleted. Their
+functionality is preserved in the shared EVO Journal, associated knowledge
+bases, Methods and Talents, and execution evidence. The individual-owned
+EVOmind Journal remains separate. See `EVO_Journal_Doctrine.md` and
+`wiki/reconciliation/phase-one/AUTHORITY_MAP.md`.
 
 | file | topic | source_path | last_checked | status |
 |---|---|---|---|---|
@@ -481,6 +524,18 @@ Pointer index only. [[wikilinks]] include the `.md` basename. `source_path` is `
 | [[Note Lifecycle — Connect.md]] |  | — | 2026-08-28 | unmatched |
 | [[Scratch → Living Note Promotion System.md]] |  | — | 2026-08-28 | unmatched |
 | [[talent-template-system.md]] |  | — | 2026-08-28 | unmatched |
+| [[EVO_Identity_Doctrine.md]] | identity | — | 2026-12-01 | current |
+| [[EVO_Visual_Evolution_Doctrine.md]] | visual | — | 2026-12-01 | current |
+| [[EVO_Selective_Participation_Doctrine.md]] | participation | — | 2026-12-01 | current |
+| [[EVO_Journal_Doctrine.md]] | journal | — | 2026-12-01 | current |
+| [[EVO_Knowledge_Reconciliation_Doctrine.md]] | knowledge | — | 2026-12-01 | current |
+| [[EVO_Dynamic_Knowledge_Bases_Doctrine.md]] | knowledge | — | 2026-12-01 | current |
+| [[Smart_Context_Storage_Boundaries.md]] | smart-context | — | 2026-12-01 | current |
+| [[Curator_Cognitive_Role.md]] | curator | — | 2026-12-01 | current |
+| [[Application_Intelligence_Profiles.md]] | intelligence | — | 2026-12-01 | current |
+| [[EVOmind_Aggregation_Exclusion.md]] | evomind | — | 2026-12-01 | current |
+| [[EVO_OS_Resource_Coordination_Doctrine.md]] | resources | — | 2026-12-01 | current |
+| [[EVO_Hive_Continuity_Doctrine.md]] | hive | — | 2026-12-02 | current |
 
 ## Not doctrine — ingested artifacts
 
